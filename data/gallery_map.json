@@ -1,0 +1,377 @@
+{
+ "source": {
+  "name": "Clio Style Library · gallery (clio-style-preview)",
+  "page": "https://lumenastrum.github.io/clio-style-preview/gallery/",
+  "repo": "https://github.com/lumenastrum/clio-style-preview",
+  "code_license": "MIT（仓库 LICENSE）；风格描述文字来自 Reddit u/Dear-Spend-2865，作者声明不在 MIT 下主张",
+  "image_license": "未声明。样图为作者以固定测试主体渲染，许可状态未知；本项目不下载、不复制，仅外链引用并逐条注明来源",
+  "subject": "a playful young woman with long pink hair in a ponytail and gold eyes, wearing a loose, baggy white shirt slipping off a shoulder, sparkle manicure, smug knowing grin, standing in a low-lit cute bedroom, mid shot, looking at viewer",
+  "seed": 1997
+ },
+ "match_levels": {
+  "同风格": "与条目描述的画风相同",
+  "近似参考": "同一方向但不是同一风格，仅供参考"
+ },
+ "map": {
+  "cel-shaded-anime": {
+   "style": "Cel Shading",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cel%20Shading.jpg"
+  },
+  "chibi-kawaii-sticker": {
+   "style": "Chibi Anime",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Chibi%20Anime.jpg"
+  },
+  "semi-realistic-anime": {
+   "style": "Crisp Semi-Realistic Anime Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Crisp%20Semi-Realistic%20Anime%20Illustration.jpg"
+  },
+  "toon-shaded-3d": {
+   "style": "Toon Shader",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Toon%20Shader.jpg"
+  },
+  "dark-fantasy-digital": {
+   "style": "Dark Fantasy Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Dark%20Fantasy%20Illustration.jpg"
+  },
+  "low-poly-voxel": {
+   "style": "Low Poly",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Low%20Poly.jpg"
+  },
+  "flat-vector-illustration": {
+   "style": "Flat Illustration",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Flat%20Illustration.jpg"
+  },
+  "pixel-art-16bit": {
+   "style": "8-Bit Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/8-Bit%20Style.jpg"
+  },
+  "wet-on-wet-watercolor": {
+   "style": "Wet-on-Wet Watercolor Ink Painting",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Wet-on-Wet%20Watercolor%20Ink%20Painting.jpg"
+  },
+  "charcoal-tonal-drawing": {
+   "style": "Charcoal Rendering",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Charcoal%20Rendering.jpg"
+  },
+  "woodcut-relief-print": {
+   "style": "Woodcut",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Woodcut.jpg"
+  },
+  "etching-intaglio": {
+   "style": "Etching",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Etching.jpg"
+  },
+  "chinese-ink-freehand": {
+   "style": "Chinese Ink Drawing",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Chinese%20Ink%20Drawing.jpg"
+  },
+  "ukiyo-e-woodblock": {
+   "style": "Contemporary Ukiyo-E",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Contemporary%20Ukiyo-E.jpg"
+  },
+  "cubist-fragmentation": {
+   "style": "Cubism",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cubism.jpg"
+  },
+  "pop-art-screenprint": {
+   "style": "Pop Art",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Pop%20Art.jpg"
+  },
+  "layered-paper-cut": {
+   "style": "Paper Cutout",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Paper%20Cutout.jpg"
+  },
+  "mixed-media-collage": {
+   "style": "Collage",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Collage.jpg"
+  },
+  "stained-glass-mosaic": {
+   "style": "Stained Glass Flat Art",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Stained%20Glass%20Flat%20Art.jpg"
+  },
+  "impasto-oil-technique": {
+   "style": "Thick Brushstrokes Painting",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Thick%20Brushstrokes%20Painting.jpg"
+  },
+  "impressionist-broken-color": {
+   "style": "Monet Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Monet%20Style.jpg"
+  },
+  "neoclassical-academic": {
+   "style": "Academic Precision Realism",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Academic%20Precision%20Realism.jpg"
+  },
+  "drip-action-painting": {
+   "style": "Jackson Pollock Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Jackson%20Pollock%20Style.jpg"
+  },
+  "fauvist-flat-brush-painting": {
+   "style": "Henri Matisse Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Henri%20Matisse%20Style.jpg"
+  },
+  "minimalist-geometric-painting": {
+   "style": "Minimalism",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Minimalism.jpg"
+  },
+  "op-art-swirl-painting": {
+   "style": "Op-Art Style",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Op-Art%20Style.jpg"
+  },
+  "bauhaus-geometric-illustration": {
+   "style": "Bauhaus",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bauhaus.jpg"
+  },
+  "art-deco-decorative": {
+   "style": "Art Deco Gold Highlights",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Art%20Deco%20Gold%20Highlights.jpg"
+  },
+  "art-nouveau-ornamental": {
+   "style": "Alphonse Mucha Masterwork",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Alphonse%20Mucha%20Masterwork.jpg"
+  },
+  "spray-paint-mural": {
+   "style": "Graffiti Painting",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Graffiti%20Painting.jpg"
+  },
+  "mosaic-tile-art": {
+   "style": "Mosaic Art",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Mosaic%20Art.jpg"
+  },
+  "constructivist-propaganda-poster": {
+   "style": "Soviet Propaganda Poster",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Soviet%20Propaganda%20Poster.jpg"
+  },
+  "isometric-room-render": {
+   "style": "Isometric 3D Graphic",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Isometric%203D%20Graphic.jpg"
+  },
+  "steampunk-victorian-industrial": {
+   "style": "Steampunk",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Steampunk.jpg"
+  },
+  "ghibli-line-softness": {
+   "style": "Ghibli Style",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Ghibli%20Style.jpg"
+  },
+  "dry-layered-watercolor": {
+   "style": "Watercolor Painting",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Watercolor%20Painting.jpg"
+  },
+  "anime-watercolor-bloom": {
+   "style": "Watercolor Anime Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Watercolor%20Anime%20Illustration.jpg"
+  },
+  "anime-marker-render": {
+   "style": "Traditional Marker Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Traditional%20Marker%20Illustration.jpg"
+  },
+  "hazard-striped-mecha": {
+   "style": "Mecha Anime Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Mecha%20Anime%20Style.jpg"
+  },
+  "theatrical-high-detail": {
+   "style": "Cinematic Anime",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cinematic%20Anime.jpg"
+  },
+  "cinematic-matte-painting": {
+   "style": "Atmospheric Matte Painting",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Atmospheric%20Matte%20Painting.jpg"
+  },
+  "monochrome-manga-screentone": {
+   "style": "Manga Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Manga%20Style.jpg"
+  },
+  "bold-comic-book": {
+   "style": "Bold Contour Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bold%20Contour%20Style.jpg"
+  },
+  "graphic-novel-realism": {
+   "style": "Graphic Novel",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Graphic%20Novel.jpg"
+  },
+  "webtoon-soft-render": {
+   "style": "Manhwa Ultradetailed Art",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Manhwa%20Ultradetailed%20Art.jpg"
+  },
+  "ligne-claire-comic": {
+   "style": "Bande Dessinée (Hergé/Goscinny Tradition)",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bande%20Dessin%C3%A9e%20%28Herg%C3%A9Goscinny%20Tradition%29.jpg"
+  },
+  "halftone-pop-comic": {
+   "style": "Variable-Size Ben-Day Dots Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Variable-Size%20Ben-Day%20Dots%20Illustration.jpg"
+  },
+  "rubberhose-vintage-cartoon": {
+   "style": "Rubber Hose Cartoon",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Rubber%20Hose%20Cartoon.jpg"
+  },
+  "thick-outline-cartoon": {
+   "style": "Cartoon Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cartoon%20Style.jpg"
+  },
+  "stylized-3d-cartoon": {
+   "style": "Pixar  Animation",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Pixar%20%20Animation.jpg"
+  },
+  "high-key-studio-photography": {
+   "style": "High-Key Lighting Photography",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/High-Key%20Lighting%20Photography.jpg"
+  },
+  "low-key-studio-photography": {
+   "style": "Low-Key Photography",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Low-Key%20Photography.jpg"
+  },
+  "documentary-photojournalism-art": {
+   "style": "Black And White Documentary",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Black%20And%20White%20Documentary.jpg"
+  },
+  "underwater-photography": {
+   "style": "Underwater Photography",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Underwater%20Photography.jpg"
+  },
+  "fashion-editorial-photography": {
+   "style": "Editorial Photography",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Editorial%20Photography.jpg"
+  },
+  "motion-blur-action-art": {
+   "style": "Motion Blur Photography",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Motion%20Blur%20Photography.jpg"
+  },
+  "astrophotography-night-sky": {
+   "style": "Night Photography",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Night%20Photography.jpg"
+  },
+  "hdr-exposure-art": {
+   "style": "HDR Photography",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/HDR%20Photography.jpg"
+  },
+  "vaporwave-retrowave": {
+   "style": "Hyper Synthwave",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Hyper%20Synthwave.jpg"
+  },
+  "cyberpunk-neon-noir": {
+   "style": "Neon Photography",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Neon%20Photography.jpg"
+  },
+  "graphite-pencil-sketch": {
+   "style": "Sketch",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Sketch.jpg"
+  },
+  "soft-pastel-drawing": {
+   "style": "Conté Pastel",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cont%C3%A9%20Pastel.jpg"
+  },
+  "uniform-line-doodle-print": {
+   "style": "Doodle",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Doodle.jpg"
+  },
+  "ink-on-paper-print": {
+   "style": "Ink Pen Drawing",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Ink%20Pen%20Drawing.jpg"
+  },
+  "crosshatch-ink-print": {
+   "style": "Crosshatched Graphic Novel",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Crosshatched%20Graphic%20Novel.jpg"
+  },
+  "blueprint-technical-print": {
+   "style": "Blueprint",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Blueprint.jpg"
+  },
+  "crayon-children-illustration": {
+   "style": "Children's Book Drawing",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Childrens%20Book%20Drawing.jpg"
+  },
+  "memphis-pattern-illustration": {
+   "style": "Playful Retro Pop",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Playful%20Retro%20Pop.jpg"
+  },
+  "felt-stop-motion-scene": {
+   "style": "Coraline Stop-Motion Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Coraline%20Stop-Motion%20Style.jpg"
+  },
+  "clay-texture-stop-motion-rendering": {
+   "style": "Claymation",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Claymation.jpg"
+  },
+  "victorian-gothic-painting": {
+   "style": "Bernie Wrightson Gothic",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bernie%20Wrightson%20Gothic.jpg"
+  },
+  "surreal-collage-painting": {
+   "style": "Salvador Dalí Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Salvador%20Dal%C3%AD%20Style.jpg"
+  }
+ }
+}

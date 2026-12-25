@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Build the single-file site (index.html) from data/styles.json + data/taxonomy.json.
+
+Usage:
+    python3 build/build.py            # validate, sync taxonomy counts, write index.html
+    python3 build/build.py --check    # validate only, write nothing
+
+Standard library only. taxonomy.json is the structural source of truth
+(branch / subgroup / family names and order, labels and notes); this script
+recomputes all counts from styles.json and writes them back into taxonomy.json.
+
+Errors block the build. Warnings are printed and do not block.
+"""
+import argparse
+import collections
+import copy
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+STYLES = ROOT / "data" / "styles.json"
+TAXONOMY = ROOT / "data" / "taxonomy.json"
+TEMPLATE = ROOT / "build" / "template.html"
+OUT = ROOT / "index.html"
+
+REQUIRED = ("id", "name_zh", "name_en", "impression_zh", "texture_phrase_en")
+ORIGINS = {"常识补全", "MegaStyle 筛选改写", "项目补写"}
+ARCHIVE_DISPOSITIONS = {"variant", "merged", "tag_alias"}
+TAG_GROUPS = {"游戏与手游", "角色与吉祥物", "机甲与科幻", "漫画与出版", "动画与影视", "婚礼与时尚"}
+MOD_GROUPS = {"光影色调", "材质", "复古劣化"}
+VISUAL_KEYS = ("构图", "色彩", "光线", "质感")
+GALLERY_PATH = ROOT / "data" / "gallery_map.json"
+GALLERY_BASE = "https://lumenastrum.github.io/clio-style-preview/gallery/"
+MATCH_LEVELS = {"同风格", "近似参考"}
+# colour words that should not appear in a style name_en (B5: downgraded to warning)
+COLOR_WORDS = re.compile(r"\b(red|blue|green|yellow|pink|purple|golden|gold|silver|black|white|neon|teal|orange)\b", re.I)
+
+
+def load_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate_and_sync(data, taxonomy):
+    """Return (fresh_taxonomy, errors, warnings). fresh_taxonomy has recomputed counts."""
+    errors, warnings = [], []
+    entries = data.get("entries", [])
+    modifiers = data.get("modifiers", [])
+    tags = data.get("content_tags", [])
+    archive = data.get("variant_archive", [])
+
+    # --- field completeness + id uniqueness across all pools ---
+    seen = {}
+    for pool_name, pool in (("entries", entries), ("modifiers", modifiers),
+                            ("content_tags", tags), ("variant_archive", archive)):
+        for rec in pool:
+            for f in REQUIRED:
+                if not rec.get(f):
+                    errors.append(f"{pool_name}/{rec.get('id', '?')}: missing {f}")
+            rid = rec.get("id")
+            if rid in seen:
+                errors.append(f"duplicate id: {rid} (in {seen[rid]} and {pool_name})")
+            seen[rid] = pool_name
+            if pool_name != "variant_archive" and not rec.get("aliases"):
+                warnings.append(f"{pool_name}/{rid}: no aliases (search recall weaker)")
+            if rec.get("origin") not in ORIGINS:
+                errors.append(f"{pool_name}/{rid}: origin {rec.get('origin')!r} not in {sorted(ORIGINS)}")
+    entry_ids = {e["id"] for e in entries}
+    tag_ids = {t["id"] for t in tags}
+    for rec in archive:
+        if rec["id"] in entry_ids:
+            errors.append(f"variant_archive id also present as entry: {rec['id']}")
+        disp = rec.get("disposition")
+        host = rec.get("host_id")
+        if disp not in ARCHIVE_DISPOSITIONS:
+            errors.append(f"variant_archive/{rec['id']}: disposition {disp!r} not in {sorted(ARCHIVE_DISPOSITIONS)}")
+        elif disp in ("variant", "merged") and host not in entry_ids:
+            errors.append(f"variant_archive/{rec['id']}: host_id {host!r} is not an entry (disposition={disp})")
+        elif disp == "tag_alias" and host not in tag_ids:
+            errors.append(f"variant_archive/{rec['id']}: host_id {host!r} is not a content_tag (disposition=tag_alias)")
+
+    # --- taxonomy structure: family -> (branch, subgroup) membership ---
+    fam_home = {}
+    for b in taxonomy.get("branches", []):
+        for sg in b.get("subgroups", []):
+            for fam in sg.get("families", []):
+                fam_home[fam["name"]] = (b, sg)
+    for b in taxonomy.get("branches", []):
+        fam_names = {f["name"] for f in b.get("families", [])}
+        sg_fams = {f["name"] for sg in b.get("subgroups", []) for f in sg.get("families", [])}
+        if fam_names != sg_fams:
+            errors.append(f"branch {b['id']}: families list and subgroups disagree")
+
+    fam_counter = collections.Counter()
+    for e in entries:
+        fam_counter[(e.get("branch"), e.get("family"))] += 1
+        home = fam_home.get(e.get("family"))
+        if home is None:
+            errors.append(f"entry {e['id']}: family not in taxonomy: {e.get('family')}")
+            continue
+        b, sg = home
+        if e.get("branch") != b["id"]:
+            errors.append(f"entry {e['id']}: branch {e.get('branch')} != taxonomy branch {b['id']}")
+        if e.get("sub_id") != sg["id"]:
+            errors.append(f"entry {e['id']}: sub_id {e.get('sub_id')} != taxonomy subgroup {sg['id']}")
+        if COLOR_WORDS.search(e.get("name_en", "")):
+            warnings.append(f"entry {e['id']}: name_en contains a colour word (check it is not a subject/finish): {e['name_en']}")
+        vz = e.get("visual_zh")
+        if not isinstance(vz, dict) or any(not isinstance(vz.get(k), str) or not vz.get(k).strip() for k in VISUAL_KEYS):
+            errors.append(f"entry {e['id']}: visual_zh must have non-empty {VISUAL_KEYS}")
+
+    for (bid, fname), n in fam_counter.items():
+        if n < 4:
+            errors.append(f"family {bid}/{fname} has only {n} entries (<4); merge or fill it")
+
+    # --- modifiers and content tags: group enum + from_family must be real or empty ---
+    for m in modifiers:
+        if m.get("group") not in MOD_GROUPS:
+            errors.append(f"modifier {m['id']}: group {m.get('group')!r} not in {sorted(MOD_GROUPS)}")
+        ff = m.get("from_family", "")
+        if ff and ff not in fam_home:
+            errors.append(f"modifier {m['id']}: from_family {ff!r} is not a taxonomy family")
+    for t in tags:
+        if t.get("group") not in TAG_GROUPS:
+            errors.append(f"content_tag {t['id']}: group {t.get('group')!r} not in {sorted(TAG_GROUPS)}")
+        ff = t.get("from_family", "")
+        if ff and ff not in fam_home:
+            errors.append(f"content_tag {t['id']}: from_family {ff!r} is not a taxonomy family")
+
+    # --- fresh taxonomy with recomputed counts (structure/order preserved) ---
+    fresh = copy.deepcopy(taxonomy)
+    for b in fresh.get("branches", []):
+        b_total = 0
+        for sg in b.get("subgroups", []):
+            sg_total = 0
+            for fam in sg.get("families", []):
+                n = fam_counter.get((b["id"], fam["name"]), 0)
+                fam["count"] = n
+                sg_total += n
+            sg["count"] = sg_total
+            b_total += sg_total
+        b["count"] = b_total
+        b["families"] = [
+            {"name": fam["name"], "count": fam["count"]}
+            for sg in b.get("subgroups", []) for fam in sg.get("families", [])
+        ]
+    return fresh, errors, warnings
+
+
+def validate_gallery(gallery, entry_ids):
+    """Gallery map is optional. If present: ids exist, match enum, URLs only from the declared source."""
+    errors = []
+    if not gallery:
+        return errors
+    for eid, v in gallery.get("map", {}).items():
+        if eid not in entry_ids:
+            errors.append(f"gallery_map: unknown entry {eid}")
+        if v.get("match") not in MATCH_LEVELS:
+            errors.append(f"gallery_map/{eid}: match {v.get('match')!r} not in {sorted(MATCH_LEVELS)}")
+        if not str(v.get("url", "")).startswith(GALLERY_BASE):
+            errors.append(f"gallery_map/{eid}: url outside declared source {GALLERY_BASE}")
+        if not v.get("style"):
+            errors.append(f"gallery_map/{eid}: missing style name")
+    return errors
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--check", action="store_true", help="validate only; write nothing")
+    args = ap.parse_args(argv)
+
+    data = load_json(STYLES)
+    taxonomy = load_json(TAXONOMY)
+    fresh, errors, warnings = validate_and_sync(data, taxonomy)
+    gallery = load_json(GALLERY_PATH) if GALLERY_PATH.exists() else None
+    errors += validate_gallery(gallery, {e["id"] for e in data.get("entries", [])})
+    for w in warnings:
+        print("WARN:", w, file=sys.stderr)
+    if errors:
+        print("VALIDATION FAILED:", file=sys.stderr)
+        for err in errors:
+            print(" -", err, file=sys.stderr)
+        return 1
+
+    entries = data.get("entries", [])
+    payload = {
+        "meta": {
+            "counts": {
+                "entries": len(entries),
+                "modifiers": len(data.get("modifiers", [])),
+                "content_tags": len(data.get("content_tags", [])),
+                "variant_aliases": sum(len(e.get("variants", [])) for e in entries),
+                "variant_archive": len(data.get("variant_archive", [])),
+            },
+            "by_branch": dict(sorted(collections.Counter(e["branch"] for e in entries).items())),
+        },
+        "taxonomy": fresh,
+        "entries": entries,
+        "modifiers": data.get("modifiers", []),
+        "content_tags": data.get("content_tags", []),
+        "gallery": (gallery or {}).get("map", {}),
+        "gallery_source": (gallery or {}).get("source", {}),
+    }
+    template = TEMPLATE.read_text(encoding="utf-8")
+    if "__DATA_JSON__" not in template:
+        print("template missing __DATA_JSON__ placeholder", file=sys.stderr)
+        return 1
+    html = template.replace(
+        "__DATA_JSON__",
+        json.dumps(payload, ensure_ascii=False).replace("</", "<\\/"),
+    )
+    if args.check:
+        print(f"check OK: {payload['meta']['counts']} by_branch={payload['meta']['by_branch']} warnings={len(warnings)}")
+        return 0
+    TAXONOMY.write_text(json.dumps(fresh, ensure_ascii=False, indent=1), encoding="utf-8")
+    OUT.write_text(html, encoding="utf-8")
+    print(f"built index.html: {payload['meta']['counts']} by_branch={payload['meta']['by_branch']} warnings={len(warnings)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

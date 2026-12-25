@@ -1,0 +1,127 @@
+# 路线图与状态记录
+
+> 本文件是仓库内的长期计划与决策日志。每项写明状态、证据与验证命令。完成一项就更新它的状态，不另起文档。
+> 更早的审读与证据原文保留在仓库外（作者本地），这里只记录结论与可复现的命令。
+
+## 0. 当前快照（2026-12-25）
+
+| 项 | 数值 | 复现命令 |
+|---|---|---|
+| 条目 / 家族 | 315 / 43 | `python3 build/build.py --check` |
+| 大类分布 | A 151 · B 45 · C 100 · D 19 | 同上 |
+| 修饰 / 题材标签 | 65 / 67 | 同上 |
+| 变体别名 / 变体档案 | 76 / 77 | `python3 tests/smoke.py` |
+| 来源（条目） | 常识补全 142 · MegaStyle 筛选改写 110 · 项目补写 63 | `python3 tests/audit_data.py` |
+| MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
+| 覆盖率探针（90 个社区常用说法） | 83 / 90（92.2%），达到 90% 目标 | `python3 tests/coverage_probe.py` |
+| 搜索基准 | 48 / 48（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 参考图图库映射 | 72 / 314 条目（同风格 28 · 近似参考 44），72 个图片 URL 全部 HTTP 200 | `python3 build/build.py --check` |
+| 浏览器检查 | UI 31 / 31；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
+| Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
+
+## 1. 已完成
+
+| 编号 | 内容 | 结果 |
+|---|---|---|
+| P0-1 ~ P0-3 | 顶栏偏移、家族吸顶（去掉 `.fam` 的 `overflow:hidden`）、搜索态收起与回顶 | 浏览器实测通过 |
+| P0-4 | 审计脚本转正进仓库（`tests/`）；冒烟测试与 CI | 冒烟测试本地通过；CI 尚未在 GitHub 实跑 |
+| P1-1 | 检索：分词 AND、同义词、复合词切分、自有字段优先、家族名回退、高亮、拼音可搜 | 「水彩 透明」11 条、「日系动画」10 条、「shuicai」7 条 |
+| P1-1 余项（覆盖） | 覆盖率由 78/90 提到 83/90：为 13 个条目补 16 个别名（黏土定格、孟菲斯设计、无描线、丁达尔光、浮世绘风景、墨比斯、儿童绘本、矢量扁平、swiss style、rembrandt、ghibli、pixar 等） | 无碰撞；只改别名，不新增条目、不改结构（2026-12-25 由 agent 判定，见第 5 节） |
+| P1-1 余项（基准） | 搜索基准集 `tests/search_cases.json`，46 条（计划原为 60 条，已建 48 条，待补至 60） | 46 / 46 通过 |
+| P1-2 | 别名：51 条无别名条目全部补齐；主流叫法补进别名；全部条目补拼音 | 无别名条目 0 |
+| P1-3 | 悬空 `from_family` 117 → 0；近义对 6 组合并（3 组保留并写明理由）；25 个画风化标签裁决 | `audit_data.py` 悬空引用 0 |
+| P1-4 | 补写 11 条（蒸汽朋克、白描、唐卡、羊毛毡、衍纸、景泰蓝、湿版、锡版、色域、硬边、至上主义） | 条目 303 → 314 |
+| P1.5 / ⑤ 许可 | 原「可商用」表述删除；125 条 MegaStyle 来源记录标注为仅研究与教育用途 | 用户决定：不商用（见第 3 节） |
+| ② 题材分组 | 题材标签新增 `group`（6 个题材域） | 67 条全覆盖 |
+| ④ 视觉要素（c） | 314 条写入 `visual_zh`（构图/色彩/光线/质感） | 构建必填校验通过 |
+| ③ 分类 | 数字原生（像素/故障/复古）移入 A 支为 A4；D 改为「平面装饰与图形」独立大类；D 并入开关删除；bucket_map 4 条路由修正 | 页面检查 31/31 |
+| 构建硬化 | 来源、变体处置、题材/修饰分组、from_family、visual_zh、图库映射的枚举与引用校验 | `build.py --check`：OK，6 条非阻断警告 |
+| P2-1(b) 外链参考图 | 详情页可选显示 clio-style-preview 图库的参考图（72 条），带图源与「图片许可未声明」说明；页面开关默认开启，断网或加载失败自动隐藏 | `browser_p2.py` 通过（含断网降级、移动端无横向溢出） |
+| P2-2 轻持久化 | localStorage `se.memo.v1`：收藏（≤200）、最近复制（≤8）、参考图开关；URL 深链 `#e=<id>` | `browser_p2.py` 通过 |
+| P2-3 无障碍与分享 | h1、meta description、og 标签、toast aria-live；本地 Lighthouse 三项 1.0（修复 `.etag` 对比度） | `lighthouse_gate.py` 通过（本地） |
+
+## 2. 未完成与待复核
+
+| 编号 | 缺口 | 证据（复现命令） | 下一步 |
+|---|---|---|---|
+| 覆盖 | 仍未命中的真实缺口：中文 乐高、琉璃、青绿山水、渐变网格、纸箱手工、浮世绘师；英文 lego 等 | `coverage_probe.py` | 逐项判断映射到哪个条目（只进别名）；无对应条目的可列为候选新增，需单独确认 |
+| 覆盖 | 探针中 `criança`（葡萄牙语「儿童」）与 `脏辫`（发型）不是画风词，按口径应剔除，剔除后为 83/88（94.3%） | 同上 | 调整探针口径时再改；目前仍报告 83/90 |
+| 基准 | 搜索基准 46 条，计划为 60 条 | `tests/search_cases.json` | 补充 14 条（建议覆盖更多英文叫法与修饰词） |
+| P1-3 余项 | 同族高重叠对 3 组（名称词元 Jaccard 0.5） | `audit_data.py` 第 10 节 | 人工复核，不机械合并 |
+| P1-3 余项 | 题材标签 `light-novel-illustration` 的 name_en 仍被标记为含画风词 | `audit_data.py` 第 7 节 | 复核后决定是否改写 |
+| 构建警告（已清零） | 6 条 name_en 色彩词已去掉：cyberpunk-neon-noir、neon-grid-vaporwave-art、neon-particle-urban-art、lacquer-painting、high-key-studio-photography、albumen-print；旧名写入 aliases，搜索基准 46/46 不变 | `build.py --check` 警告 0 | 无 |
+| P0-4 余项 | CI 的浏览器任务与 Lighthouse 任务尚未在 GitHub 实跑 | 推送后查看 `browser`、`lighthouse` 任务 | 失败则修正依赖安装步骤；Lighthouse 的 CHROME_PATH 方式未在 CI 验证 |
+| P0-4 余项 | 仓库尚无提交历史，CI 中的 `git diff --exit-code` 对首次提交没有意义 | `git log` 为空 | 首次提交后确认该步骤有效 |
+
+## 3. 许可决定（已定）
+
+- 用户决定（2026-12-25）：项目仅用于个人兴趣与研究教育，不商用，也不会用于商用。
+- MegaStyle 来源的 125 条记录，官方条款限定为「研究与教育用途、不得用于商业或生产用途」。项目现在的用途不涉及商用，因此不需要改写数据。
+- 外链参考图（P2-1）的范围：
+  - 来源仅限 clio-style-preview 图库（`data/gallery_map.json` 声明）。该仓库代码为 MIT，但样图未声明许可，且 styles.json 描述归原作者所有、不在 MIT 范围内。
+  - 只做热链接，不下载、不复制进仓库；每张图的说明文字注明图源与「图片许可未声明」；页面可关闭。
+  - 未采用 civitai 的 ray-style-switching-extension 样图：社区反馈多条预览链接 404（未经本项目核实）、图片无许可声明、风格集不同（397 或 3549 条，与 clio 的 414 条不一致）、下载接口返回 307。
+- 仍需保留：README「许可」与 `docs/provenance.md` 第 1 节的范围说明。若将来改变用途，三条路径见 `docs/provenance.md`。
+
+## 4. 后续阶段
+
+### P2 · 产品跃迁
+
+| 编号 | 内容 | 状态 | 说明 |
+|---|---|---|---|
+| P2-1(c) | 结构化视觉要素 `visual_zh` | **已完成** | — |
+| P2-1(b) | 可选外链参考图（clio 图库，72 条） | **已完成** | 见第 1 节与第 3 节；用户已接受外链 |
+| P2-1(a) | 每条配 1 张自有样图（约 +3–5MB，WebP base64 内嵌） | 未开始 | 样图来源未定：AI 生成（有「用哪个模型定义画风」的偏置）还是人工拍摄；是否接受体积 |
+| P2-2 | 轻持久化：收藏、最近复制、深链 `#e=<id>`、参考图开关 | **已完成** | 见第 1 节 |
+| P2-3 | 无障碍与分享，Lighthouse 进 CI | **已完成（CI 待实跑）** | `.github/workflows/ci.yml` 的 `lighthouse` 任务，门槛 ≥0.9；本地三项 1.0 |
+
+### P3 · 维护与资产化
+
+| 编号 | 内容 | 状态 | 说明 |
+|---|---|---|---|
+| P3-1 | 生产链归档：`scripts/` 的一次性导入脚本移入 `research/` | 未开始 | 归档后是否还需要保留重跑能力 |
+| P3-2 | 移除 neat-freak 技能目录（`.agents/skills/neat-freak/`） | **延后**（用户：不急） | **删除性操作**，需要用户明确同意后再做 |
+| P3-3 | 数据资产化：以受控词表发布（HF dataset / Zenodo） | 未开始 | 发布渠道；是否公开仓库 |
+| P3-4 | 两个事实源（`styles.json`、`taxonomy.json`）加 JSON Schema，并进 CI | 未开始 | 无 |
+
+## 5. 决策日志
+
+| 日期 | 决策 | 依据 |
+|---|---|---|
+| 2026-12-25 | 近义对合并 6 组、保留 3 组，理由写入审读记录 | 逐条读全文后判定；Jaccard 为假阳性的两组保留 |
+| 2026-12-25 | 25 个画风化标签：题材标签改为用途名词短语；保留 `tag` 池 | AGENTS 教义：tag name_en = 题材/用途名词短语 |
+| 2026-12-25 | 视觉样本层先做 (c) 结构化文字 | 零成本，不依赖外部资源 |
+| 2026-12-25 | D 支并入开关删除；像素/故障/复古归入 A4 | 用户同意；D 的配方由版式与平面构成定义 |
+| 2026-12-25 | MegaStyle 125 条：暂不商用，保留范围说明 | 用户选择；项目非商用 |
+| 2026-12-25 | 覆盖率缺口先于 P2 处理，且只用别名补齐（不新增条目、不改结构）；达到 83/90 后再开 P2 | agent 判定：16 个别名零结构风险，且 P2 的参考图与搜索都依赖别名质量；缺口中真正的新条目候选仍待确认 |
+| 2026-12-25 | 接受外链参考图（clio 图库），AGENTS 与 README 的「零外链」承诺改为「仅可选外链参考图」 | 用户明确接受；默认开启、可关闭、断网降级；civitai 来源不用（见第 3 节） |
+| 2026-12-25 | 确认 P2-2（轻持久化）与 P2-3（Lighthouse 进 CI）；P3-2 延后 | 用户指示 |
+| 2026-12-25 | 参考图新增图源规则：Wikimedia Commons 等带明确许可元数据的公共库，仅限 CC0、公有领域、CC-BY、CC-BY-SA；热链接（不下载、不复制）；每张图记录作者、许可、来源页与署名；逐张核对图片体现该画风且链接可访问；图库数据结构须支持多图源 | 用户接受（第二轮）；搜索结果直接取第一张图不符合规则 |
+| 2026-12-25 | 新增 `pvc-collectible-rendering`（手办收藏光泽，A3，origin 项目补写，tags 补写）：用户确认；现有玩具类条目未覆盖带底座的 PVC/树脂收藏手办质感；无图 | 用户确认；别名含 手办、公仔、figure |
+| 2026-12-25 | 3549 图源暂不采用（用户要求重新斟酌后复核）：两者都是为 Krea 2 Turbo 做的提示词库。clio：414 条，固定主体与种子，可直接对照，图片由 clio 作者用 Krea 2 Turbo 渲染，代码 MIT，描述文字归 u/Dear-Spend-2865。3549：Krea AI 公开 moodboard 目录的缩略图（CDN optim-images.krea.ai），主题各不相同，无法统一对照；文字由 Andro-Meta 重写（声明非官方）；图片无许可声明。按标题词元只能与 242 条无图条目中的 8 条对上，补充价值有限。结论：clio 仍是唯一外链图源；3549 若要用，须逐条人工核对。
+| 2026-12-25 | Lighthouse 门槛 ≥0.9（无障碍、最佳实践、SEO）；修复 `.etag` 对比度 | 本地实测三项 1.0 |
+
+## 6. 验证命令（统一入口）
+
+```bash
+python3 build/build.py --check        # 结构与引用校验（失败即阻断）
+python3 build/build.py                # 生成 index.html 并同步分类计数
+python3 tests/smoke.py                # 文档计数、许可范围、产物同步、内联 JS 语法
+python3 tests/audit_data.py           # 数据审计（报告）
+python3 tests/coverage_probe.py       # 覆盖率探针（报告）
+# 浏览器与 Lighthouse 检查（需先：python3 -m http.server 8010 --bind 127.0.0.1，在仓库根目录执行）
+pip install playwright && python3 -m playwright install chromium
+python3 tests/browser_ui.py
+python3 tests/browser_search.py
+python3 tests/browser_p2.py           # P2：参考图、收藏、最近复制、深链、断网降级、移动端
+python3 tests/browser_search_cases.py # 搜索基准（46 条，门槛 90%）
+CHROME_PATH=/path/to/chrome python3 tests/lighthouse_gate.py   # 需要 npx 与 Chrome
+```
+
+## 7. 维护规则提醒
+
+- 分类结构只在 `data/taxonomy.json` 定义；计数由构建生成，不手改。
+- 合并、删除、大类调整须用户确认。
+- 新增条目必须写明 `origin`，且与实际来源一致；IP/品牌/艺术家名只进别名。
+- 外链图片只允许 `data/gallery_map.json` 声明的来源；新增图源须用户确认。
+- 每次数据变更后同步：README 计数、`docs/provenance.md`、`AGENTS.md`、本文件第 0 节。

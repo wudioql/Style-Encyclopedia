@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "description": "显式路由映射：归一化桶名（小写、连字符转空格）-> [大类, 家族]。未列出的桶一律进入 unrouted，不自动猜分类；新增映射须人工确认。映射仅为筛选中 Spec 建议的归属，成条时以规格里确认的家族为准。",
+  "buckets": {
+    "19th century daguerreotype": [
+      "B",
+      "暗房与古典工艺"
+    ],
+    "19th century genre painting": [
+      "C",
+      "古典油画与学院"
+    ],
+    "3d cartoon mascot": [
+      "D",
+      "海报·矢量·绘本图形"
+    ],
+    "3d cartoon rendering": [
+      "A",
+      "写实PBR与产品渲染"
+    ],
+    "3d paper collage": [
+      "D",
+      "装饰艺术与平面构成"
+    ],
+    "3d rendered toy": [
+      "A",
+      "风格化3D卡通"
+    ],
+    "abstract calligraphy": [
+      "C",
+      "中国水墨与工笔"
+    ],
+    "abstract expressionism": [
+      "C",
+      "现代艺术运动"
+    ],
+    "art deco": [
+      "D",
+      "装饰艺术与平面构成"
+    ],
+    "art nouveau": [
+      "D",
+      "装饰艺术与平面构成"
+    ],
+    "baroque": [
+      "C",
+      "古典油画与学院"
+    ],
+    "bauhaus graphic design": [
+      "D",
+      "装饰艺术与平面构成"
+    ],
+    "blue and white porcelain": [
+      "C",
+      "陶瓷·玻璃·雕刻"
+    ],
+    "cel shaded animation": [
+      "A",
+      "风格化3D卡通"
+    ],
+    "charcoal sketch": [
+      "C",
+      "素描·速写·钢笔"
+    ],
+    "childlike crayon drawing": [
+      "C",
+      "色粉·彩铅·干媒材"
+    ],
+    "children's book illustration": [
+      "D",
+      "海报·矢量·绘本图形"
+    ],
+    "chinese fantasy art": [
+      "A",
+      "数字绘画与概念设定"
+    ],
+    "chinese gongbi": [
+      "C",
+      "中国水墨与工笔"
+    ],
+    "colored pencil sketch": [
+      "C",
+      "色粉·彩铅·干媒材"
+    ],
+    "contemporary sculpture": [
+      "A",
+      "微缩·雕塑·数字立体物"
+    ],
+    "cubism": [
+      "C",
+      "现代艺术运动"
+    ],
+    "cyanotype": [
+      "B",
+      "暗房与古典工艺"
+    ],
+    "dark fantasy digital art": [
+      "A",
+      "暗黑与机甲"
+    ],
+    "dark victorian gothic": [
+      "C",
+      "古典油画与学院"
+    ],
+    "detailed pen and ink": [
+      "C",
+      "素描·速写·钢笔"
+    ],
+    "digital fractal art": [
+      "A",
+      "材质特效与生成渲染"
+    ],
+    "digital glitch art": [
+      "A",
+      "复古数字与故障美学"
+    ],
+    "digital origami art": [
+      "C",
+      "纸艺·拼贴·织物"
+    ],
+    "digital painting": [
+      "A",
+      "半写实二次元·角色渲染"
+    ],
+    "digital watercolor": [
+      "C",
+      "色粉·彩铅·干媒材"
+    ],
+    "documentary photojournalism": [
+      "B",
+      "纪实·时尚·光学实验"
+    ],
+    "double exposure silhouette": [
+      "B",
+      "暗房与古典工艺"
+    ],
+    "dramatic hdr": [
+      "B",
+      "胶片与颗粒"
+    ],
+    "dynamic motion blur": [
+      "B",
+      "长曝光与运动"
+    ],
+    "early netherlandish": [
+      "C",
+      "古典油画与学院"
+    ],
+    "east asian ink wash painting": [
+      "C",
+      "细密·宗教·民间"
+    ],
+    "embroidery art": [
+      "C",
+      "纸艺·拼贴·织物"
+    ],
+    "etching": [
+      "C",
+      "版画与印刷"
+    ],
+    "expressionism": [
+      "C",
+      "现代艺术运动"
+    ],
+    "fantasy concept art": [
+      "A",
+      "数字绘画与概念设定"
+    ],
+    "fauvism": [
+      "C",
+      "现代艺术运动"
+    ],
+    "fluid acrylic pour": [
+      "C",
+      "水粉·丙烯·不透明媒材"
+    ],
+    "folk art": [
+      "C",
+      "细密·宗教·民间"
+    ],
+    "geometric origami": [
+      "C",
+      "纸艺·拼贴·织物"
+    ],
+    "grainy documentary": [
+      "B",
+      "胶片与颗粒"
+    ],
+    "holographic blueprint": [
+      "A",
+      "材质特效与生成渲染"
+    ],
+    "impasto oil painting": [
+      "A",
+      "数字绘画与概念设定"
+    ],
+    "impressionism": [
+      "C",
+      "现代艺术运动"
+    ],
+    "intricate mandala art": [
+      "C",
+      "细密·宗教·民间"
+    ],
+    "japanese ink painting": [
+      "C",
+      "日本传统·浮世绘与琳派"
+    ],
+    "japanese ink wash": [
+      "C",
+      "日本传统·浮世绘与琳派"
+    ],
+    "japanese ukiyo e": [
+      "C",
+      "日本传统·浮世绘与琳派"
+    ],
+    "knitted miniature": [
+      "A",
+      "微缩·雕塑·数字立体物"
+    ],
+    "knitted plush toy": [
+      "C",
+      "纸艺·拼贴·织物"
+    ],
+    "layered paper cutout": [
+      "C",
+      "纸艺·拼贴·织物"
+    ],
+    "line drawing": [
+      "C",
+      "素描·速写·钢笔"
+    ],
+    "long exposure nature": [
+      "B",
+      "长曝光与运动"
+    ],
+    "long exposure night": [
+      "B",
+      "长曝光与运动"
+    ],
+    "loose watercolor": [
+      "C",
+      "水彩与透明系"
+    ],
+    "low poly 3d render": [
+      "A",
+      "低多边形·等距·体素"
+    ],
+    "medieval illuminated manuscript": [
+      "C",
+      "古典油画与学院"
+    ],
+    "memphis design": [
+      "D",
+      "装饰艺术与平面构成"
+    ],
+    "minimalist 3d render": [
+      "A",
+      "写实PBR与产品渲染"
+    ],
+    "minimalist calligraphy": [
+      "C",
+      "中国水墨与工笔"
+    ],
+    "mixed media collage": [
+      "C",
+      "纸艺·拼贴·织物"
+    ],
+    "modern minimalist": [
+      "C",
+      "现代艺术运动"
+    ],
+    "monochrome ink wash": [
+      "C",
+      "色粉·彩铅·干媒材"
+    ],
+    "mosaic art": [
+      "C",
+      "陶瓷·玻璃·雕刻"
+    ],
+    "neoclassical": [
+      "C",
+      "古典油画与学院"
+    ],
+    "neon cyberpunk": [
+      "A",
+      "复古数字与故障美学"
+    ],
+    "origami sculpture": [
+      "A",
+      "低多边形·等距·体素"
+    ],
+    "paper cutout diorama": [
+      "A",
+      "微缩·雕塑·数字立体物"
+    ],
+    "pencil sketch": [
+      "C",
+      "素描·速写·钢笔"
+    ],
+    "persian miniature": [
+      "C",
+      "细密·宗教·民间"
+    ],
+    "pixel art": [
+      "A",
+      "像素艺术"
+    ],
+    "pop art": [
+      "C",
+      "现代艺术运动"
+    ],
+    "post impressionism": [
+      "C",
+      "现代艺术运动"
+    ],
+    "psychedelic pop art": [
+      "C",
+      "现代艺术运动"
+    ],
+    "renaissance fresco": [
+      "C",
+      "古典油画与学院"
+    ],
+    "romanticism": [
+      "C",
+      "古典油画与学院"
+    ],
+    "sci fi concept art": [
+      "A",
+      "数字绘画与概念设定"
+    ],
+    "selective color": [
+      "B",
+      "纪实·时尚·光学实验"
+    ],
+    "sketch": [
+      "C",
+      "素描·速写·钢笔"
+    ],
+    "soft focus": [
+      "B",
+      "纪实·时尚·光学实验"
+    ],
+    "soft pastel painting": [
+      "C",
+      "色粉·彩铅·干媒材"
+    ],
+    "soft watercolor": [
+      "C",
+      "水彩与透明系"
+    ],
+    "stained glass": [
+      "C",
+      "陶瓷·玻璃·雕刻"
+    ],
+    "stop motion animation": [
+      "A",
+      "微缩·雕塑·数字立体物"
+    ],
+    "surreal botanical illustration": [
+      "C",
+      "现代艺术运动"
+    ],
+    "surreal collage": [
+      "C",
+      "现代艺术运动"
+    ],
+    "technical blueprint": [
+      "A",
+      "数字绘画与概念设定"
+    ],
+    "ukiyo e": [
+      "C",
+      "日本传统·浮世绘与琳派"
+    ],
+    "vaporwave aesthetic": [
+      "A",
+      "复古数字与故障美学"
+    ],
+    "vector illustration": [
+      "D",
+      "海报·矢量·绘本图形"
+    ],
+    "vintage polaroid": [
+      "B",
+      "胶片与颗粒"
+    ],
+    "vintage screen print": [
+      "C",
+      "版画与印刷"
+    ],
+    "vintage travel poster": [
+      "D",
+      "海报·矢量·绘本图形"
+    ],
+    "voxel art": [
+      "A",
+      "低多边形·等距·体素"
+    ],
+    "watercolor": [
+      "C",
+      "水彩与透明系"
+    ],
+    "watercolor painting": [
+      "C",
+      "水彩与透明系"
+    ],
+    "watercolor sketch": [
+      "C",
+      "水彩与透明系"
+    ],
+    "watercolor splatter": [
+      "C",
+      "水彩与透明系"
+    ],
+    "whimsical watercolor": [
+      "C",
+      "水彩与透明系"
+    ],
+    "wood carving": [
+      "C",
+      "陶瓷·玻璃·雕刻"
+    ],
+    "woodcut print": [
+      "C",
+      "版画与印刷"
+    ]
+  },
+  "dropped": {}
+}
