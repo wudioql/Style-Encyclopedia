@@ -91,14 +91,14 @@
     },
     {
      "name": "复古数字与故障美学",
-     "count": 11
+     "count": 12
     },
     {
      "name": "像素艺术",
      "count": 7
     }
    ],
-   "count": 155,
+   "count": 156,
    "subgroups": [
     {
      "id": "A1",
@@ -208,11 +208,11 @@
     {
      "id": "A4",
      "label": "A4 · 数字原生（像素/故障/复古）",
-     "count": 18,
+     "count": 19,
      "families": [
       {
        "name": "复古数字与故障美学",
-       "count": 11
+       "count": 12
       },
       {
        "name": "像素艺术",

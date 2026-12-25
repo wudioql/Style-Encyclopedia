@@ -671,6 +671,8 @@
    "texture_phrase_en": "silky light streaks, smoothed flowing surfaces, motion averaged mist, sharp static elements, luminous long-duration glow",
    "origin": "常识补全",
    "aliases": [
+    "time-lapse",
+    "延时摄影",
     "长曝光",
     "光轨",
     "慢门",
@@ -4878,6 +4880,39 @@
         "色彩": "有限上色",
         "光线": "简洁明暗",
         "质感": "粗犷墨线"
+     }
+  },
+  {
+     "id": "retrofuturism-illustration",
+     "name_zh": "复古未来主义",
+     "name_en": "retrofuturism illustration",
+     "impression_zh": "五六十年代想象中的未来：流线机身、霓虹与金属感并存，画面带着过去对明天的乐观幻想。",
+     "texture_phrase_en": "streamlined retro machinery, chrome and enamel surfaces, optimistic future-past palette, airbrushed gradients, vintage sci-fi illustration finish",
+     "origin": "项目补写",
+     "aliases": [
+        "retrofuturism",
+        "retro-futurism",
+        "retro futurism",
+        "复古未来",
+        "柴油朋克",
+        "dieselpunk",
+        "原子朋克",
+        "atompunk"
+     ],
+     "branch": "A",
+     "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+     "family": "复古数字与故障美学",
+     "sub_id": "A4",
+     "sub_label": "A4 · 数字原生（像素/故障/复古）",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "未来机械居中",
+        "色彩": "复古金属与霓虹",
+        "光线": "明亮乐观的天空光",
+        "质感": "喷笔渐变与金属"
      }
   },
   {
@@ -10027,6 +10062,36 @@
  ],
  "modifiers": [
   {
+     "id": "lofi-low-fidelity-texture",
+     "name_zh": "低保真质感",
+     "name_en": "lo-fi low fidelity texture",
+     "impression_zh": "画面带有压缩与噪点的粗粝感，色彩发灰、细节被吞掉，像老录音带的听感搬到了画面上。",
+     "texture_phrase_en": "compressed low fidelity texture, grainy noise, muted washed colors, soft lost detail, lo-fi print finish",
+     "origin": "项目补写",
+     "aliases": [
+        "lo-fi",
+        "lofi",
+        "低保真"
+     ],
+     "group": "复古劣化",
+     "from_family": "胶片与颗粒"
+  },
+  {
+     "id": "blue-hour-twilight-lighting",
+     "name_zh": "蓝调时刻光",
+     "name_en": "blue hour twilight lighting",
+     "impression_zh": "日落后天空残留的深蓝光，冷暖对比柔和，窗灯和路灯成为画面里唯一的暖点。",
+     "texture_phrase_en": "soft deep blue ambient light, cool shadows, warm practical light accents, gentle twilight gradient",
+     "origin": "项目补写",
+     "aliases": [
+        "blue hour",
+        "蓝调时刻",
+        "暮色蓝调"
+     ],
+     "group": "光影色调",
+     "from_family": "人像与棚拍光"
+  },
+  {
    "id": "double-exposure-overlay",
    "name_zh": "双重曝光叠影",
    "name_en": "double exposure overlay print",
@@ -11142,6 +11207,98 @@
    ],
    "from_family": "清透半厚涂与空气感",
    "group": "角色与吉祥物"
+  },
+  {
+     "id": "dark-academia-aesthetic",
+     "name_zh": "暗黑学院风",
+     "name_en": "dark academia aesthetic",
+     "impression_zh": "旧书、木质书架与厚重呢料，克制的棕绿色调，带一点书卷气的忧郁。",
+     "texture_phrase_en": "muted earthy palette, aged paper and wood textures, moody scholarly atmosphere, soft candlelit warmth",
+     "origin": "项目补写",
+     "aliases": [
+        "dark academia",
+        "暗学院",
+        "学院风"
+     ],
+     "from_family": "",
+     "group": "氛围与亚文化"
+  },
+  {
+     "id": "cottagecore-aesthetic",
+     "name_zh": "田园小屋风",
+     "name_en": "cottagecore pastoral aesthetic",
+     "impression_zh": "乡间小屋、花园与手作，柔和的自然光，生活节奏被放慢成一幅田园画。",
+     "texture_phrase_en": "soft pastoral palette, hand-made textures, gentle natural light, cozy rustic finish",
+     "origin": "项目补写",
+     "aliases": [
+        "cottagecore",
+        "田园风",
+        "田园小屋"
+     ],
+     "from_family": "",
+     "group": "氛围与亚文化"
+  },
+  {
+     "id": "fairycore-aesthetic",
+     "name_zh": "仙境精灵风",
+     "name_en": "fairycore whimsical nature aesthetic",
+     "impression_zh": "林间蘑菇、蕨类与光斑，带一点童话里的神秘与轻盈。",
+     "texture_phrase_en": "whimsical woodland textures, dappled light, delicate natural ornaments, soft dreamy glow",
+     "origin": "项目补写",
+     "aliases": [
+        "fairycore",
+        "仙境风",
+        "精灵风"
+     ],
+     "from_family": "",
+     "group": "氛围与亚文化"
+  },
+  {
+     "id": "grunge-aesthetic",
+     "name_zh": "垃圾摇滚风",
+     "name_en": "grunge aesthetic",
+     "impression_zh": "旧衣、涂鸦墙与磨损的质感，灰暗而随性，带一点颓废的叛逆。",
+     "texture_phrase_en": "worn distressed surfaces, gritty raw textures, loose casual energy, faded muted finish",
+     "origin": "项目补写",
+     "aliases": [
+        "grunge",
+        "垃圾摇滚",
+        "颓废风"
+     ],
+     "from_family": "",
+     "group": "氛围与亚文化"
+  },
+  {
+     "id": "dreamcore-aesthetic",
+     "name_zh": "梦核",
+     "name_en": "dreamcore nostalgic surreal aesthetic",
+     "impression_zh": "怀旧的旧影像感与超现实的错位，像是在记忆深处见过却说不清的场景。",
+     "texture_phrase_en": "nostalgic soft-focus textures, dreamlike uncanny composition, faded retro film finish",
+     "origin": "项目补写",
+     "aliases": [
+        "dreamcore",
+        "梦核风",
+        "怀旧梦境"
+     ],
+     "from_family": "",
+     "group": "氛围与亚文化"
+  },
+  {
+     "id": "liminal-space-atmosphere",
+     "name_zh": "废墟过渡空间",
+     "name_en": "liminal space atmosphere",
+     "impression_zh": "空无一人的走廊与过渡空间，灯光单调，带一点不安的寂静。",
+     "texture_phrase_en": "empty transitional architecture, flat fluorescent ambience, quiet unsettling emptiness",
+     "origin": "项目补写",
+     "aliases": [
+        "liminal",
+        "liminal space",
+        "backrooms",
+        "后房间",
+        "过渡空间"
+     ],
+     "from_family": "",
+     "group": "氛围与亚文化"
   },
   {
    "id": "sparkling-shoujo",

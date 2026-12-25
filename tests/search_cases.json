@@ -260,6 +260,50 @@
   [
    "pixel sorting",
    "pixel-glitch-art"
+  ],
+  [
+   "复古未来",
+   "retrofuturism-illustration"
+  ],
+  [
+   "柴油朋克",
+   "retrofuturism-illustration"
+  ],
+  [
+   "延时摄影",
+   "long-exposure-trails"
+  ],
+  [
+   "低保真",
+   "mod:lofi-low-fidelity-texture"
+  ],
+  [
+   "蓝调时刻",
+   "mod:blue-hour-twilight-lighting"
+  ],
+  [
+   "暗黑学院风",
+   "tag:dark-academia-aesthetic"
+  ],
+  [
+   "田园风",
+   "tag:cottagecore-aesthetic"
+  ],
+  [
+   "仙境风",
+   "tag:fairycore-aesthetic"
+  ],
+  [
+   "垃圾摇滚",
+   "tag:grunge-aesthetic"
+  ],
+  [
+   "梦核",
+   "tag:dreamcore-aesthetic"
+  ],
+  [
+   "backrooms",
+   "tag:liminal-space-atmosphere"
   ]
  ]
 }
