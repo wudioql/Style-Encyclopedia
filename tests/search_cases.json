@@ -212,6 +212,54 @@
   [
    "tenebrism",
    "mod:chiaroscuro-lighting"
+  ],
+  [
+   "鱼眼",
+   "fisheye-lens-photography"
+  ],
+  [
+   "交叉冲洗",
+   "cross-process-film-photography"
+  ],
+  [
+   "漂白旁路",
+   "bleach-bypass-photography"
+  ],
+  [
+   "光晕",
+   "halation-glow-photography"
+  ],
+  [
+   "孔版印刷",
+   "risograph-print-texture"
+  ],
+  [
+   "复印机",
+   "photocopy-xerox-texture"
+  ],
+  [
+   "PS1",
+   "low-res-retro-3d-rendering"
+  ],
+  [
+   "乐高",
+   "interlocking-brick-toy-rendering"
+  ],
+  [
+   "太阳朋克",
+   "solarpunk-eco-futurism"
+  ],
+  [
+   "前拉斐尔",
+   "pre-raphaelite-painting"
+  ],
+  [
+   "夸张漫画",
+   "caricature-illustration"
+  ],
+  [
+   "pixel sorting",
+   "pixel-glitch-art"
   ]
  ]
 }

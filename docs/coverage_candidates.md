@@ -16,7 +16,7 @@
 
 ### 2.1 摄影技法与镜头（最大缺口，三方都出现）
 候选：fisheye / 鱼眼、chromatic aberration / 色差、lens distortion / 镜头畸变、low-angle / high-angle 仰拍与俯拍、wide-angle / 广角、intentional camera movement / 主动相机移动、shutter drag / 快门拖影、backlighting / 逆光、halation / 光晕、cross process / 交叉冲洗、bleach bypass / 漂白旁路、kodachrome、Dutch angle / 荷兰角、butterfly lighting / 蝴蝶光、night photography、selfie、cosplay 摄影、vogue 杂志风、sitcom still。
-初判：多数适合**新条目**（技法类）；鱼眼、逆光、仰俯角等也可以拆成修饰（modifiers）。
+状态：A 类 fisheye、cross process、bleach bypass、halation 已入库（光晕与交叉冲洗为 B 类家族）；逆光、仰俯角、荷兰角仍建议作为修饰，未入库。
 
 ### 2.2 复古媒介与数字故障（3549 高频）
 候选：risograph / 孔版印刷（Riso）、xerox / 复印机噪点、lo-fi / 低保真、pixel sorting / 像素排序、CRT scanlines / 显像管扫描线、analog glitch / 模拟故障、distressed / 做旧破损、dreamcore、bioluminescent / 生物发光、mid-century / 中世纪现代、retro-futuristic / 复古未来。
@@ -48,7 +48,7 @@
 
 原则：名称本身不受版权保护，但描述文字受保护。本项目只保留名称与分类结论，不保留第三方描述。
 
-## 4. 第一性原理：什么值得入库（2026-12-25 判断，待用户确认）
+## 4. 第一性原理：什么值得入库（2026-12-25 判断；A 类已于同日入库）
 
 **目标回推。** 本站的价值是让人快速找到一个画风名，确认它的样子，然后复制到生成工具里。条目的价值 = 有人会去找它 × 它能产生一个可辨认的画面 × 它不与已有条目重复。选择不过载是明确目标，因此新增必须有门槛和上限，而不是追求覆盖率数字。
 

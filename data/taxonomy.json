@@ -7,7 +7,7 @@
    "families": [
     {
      "name": "数字绘画与概念设定",
-     "count": 10
+     "count": 11
     },
     {
      "name": "赛璐璐与平涂",
@@ -15,7 +15,7 @@
     },
     {
      "name": "美式漫画与图像小说",
-     "count": 8
+     "count": 9
     },
     {
      "name": "日系厚涂与绘画感",
@@ -75,11 +75,11 @@
     },
     {
      "name": "微缩·雕塑·数字立体物",
-     "count": 7
+     "count": 8
     },
     {
      "name": "低多边形·等距·体素",
-     "count": 6
+     "count": 7
     },
     {
      "name": "材质特效与生成渲染",
@@ -98,16 +98,16 @@
      "count": 7
     }
    ],
-   "count": 151,
+   "count": 155,
    "subgroups": [
     {
      "id": "A1",
      "label": "A1 · 2D 虚拟绘画",
-     "count": 82,
+     "count": 84,
      "families": [
       {
        "name": "数字绘画与概念设定",
-       "count": 10
+       "count": 11
       },
       {
        "name": "赛璐璐与平涂",
@@ -115,7 +115,7 @@
       },
       {
        "name": "美式漫画与图像小说",
-       "count": 8
+       "count": 9
       },
       {
        "name": "日系厚涂与绘画感",
@@ -181,7 +181,7 @@
     {
      "id": "A3",
      "label": "A3 · 3D 虚拟与渲染",
-     "count": 30,
+     "count": 32,
      "families": [
       {
        "name": "写实PBR与产品渲染",
@@ -189,11 +189,11 @@
       },
       {
        "name": "微缩·雕塑·数字立体物",
-       "count": 7
+       "count": 8
       },
       {
        "name": "低多边形·等距·体素",
-       "count": 6
+       "count": 7
       },
       {
        "name": "材质特效与生成渲染",
@@ -229,11 +229,11 @@
    "families": [
     {
      "name": "纪实·时尚·光学实验",
-     "count": 11
+     "count": 12
     },
     {
      "name": "胶片与颗粒",
-     "count": 9
+     "count": 12
     },
     {
      "name": "人像与棚拍光",
@@ -252,20 +252,20 @@
      "count": 4
     }
    ],
-   "count": 45,
+   "count": 49,
    "subgroups": [
     {
      "id": "B",
      "label": "摄影影像",
-     "count": 45,
+     "count": 49,
      "families": [
       {
        "name": "纪实·时尚·光学实验",
-       "count": 11
+       "count": 12
       },
       {
        "name": "胶片与颗粒",
-       "count": 9
+       "count": 12
       },
       {
        "name": "人像与棚拍光",
@@ -310,7 +310,7 @@
     },
     {
      "name": "古典油画与学院",
-     "count": 11
+     "count": 12
     },
     {
      "name": "水彩与透明系",
@@ -341,7 +341,7 @@
      "count": 7
     }
    ],
-   "count": 100,
+   "count": 101,
    "subgroups": [
     {
      "id": "C1",
@@ -365,7 +365,7 @@
     {
      "id": "C2",
      "label": "C2 · 西方古典与近现代",
-     "count": 26,
+     "count": 27,
      "families": [
       {
        "name": "现代艺术运动",
@@ -373,7 +373,7 @@
       },
       {
        "name": "古典油画与学院",
-       "count": 11
+       "count": 12
       }
      ]
     },
@@ -428,23 +428,23 @@
    "families": [
     {
      "name": "装饰艺术与平面构成",
-     "count": 10
+     "count": 12
     },
     {
      "name": "海报·矢量·绘本图形",
      "count": 9
     }
    ],
-   "count": 19,
+   "count": 21,
    "subgroups": [
     {
      "id": "D1",
      "label": "D1 · 平面装饰与图形传达",
-     "count": 19,
+     "count": 21,
      "families": [
       {
        "name": "装饰艺术与平面构成",
-       "count": 10
+       "count": 12
       },
       {
        "name": "海报·矢量·绘本图形",

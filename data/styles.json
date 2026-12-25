@@ -4546,38 +4546,372 @@
     "质感": "毛线针脚"
    }
   },
-  {
-     "id": "pvc-collectible-rendering",
-     "name_zh": "手办收藏光泽",
-     "name_en": "glossy pvc collectible rendering",
-     "impression_zh": "PVC 材质带硬朗亮面高光，轮廓棱角干净，上色平滑，像摆在展示柜里的收藏手办。",
-     "texture_phrase_en": "glossy pvc surface, crisp sculpted edges, smooth hand-painted finish, sharp specular highlights, faint mold seam lines, studio tabletop lighting",
+{
+     "id": "fisheye-lens-photography",
+     "name_zh": "鱼眼镜头摄影",
+     "name_en": "fisheye lens photography",
+     "impression_zh": "超广角让画面中心被放大、边缘向外弯曲，空间像被包进一个圆形视野里。",
+     "texture_phrase_en": "strong barrel distortion, bulging curved edges, ultra-wide perspective, sharp centre, curved straight lines",
      "origin": "项目补写",
      "aliases": [
-    "funko",
-    "funko pop",
-        "手办",
-        "手办风格",
-        "公仔",
-        "收藏模型",
-        "pvc figure",
-        "collectible figure",
-        "figure",
-        "shoubanshoucangguangze"
+        "鱼眼",
+        "鱼眼镜头",
+        "桶形畸变",
+        "fisheye",
+        "fish-eye",
+        "fisheye lens",
+        "yuyanjingtou"
+     ],
+     "branch": "B",
+     "branch_label": "摄影影像",
+     "family": "纪实·时尚·光学实验",
+     "sub_id": "B",
+     "sub_label": "摄影影像",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "中心放大、边缘弯曲",
+        "色彩": "自然饱和",
+        "光线": "日光或闪光",
+        "质感": "镜头畸变"
+     }
+  },
+{
+     "id": "cross-process-film-photography",
+     "name_zh": "交叉冲洗胶片",
+     "name_en": "cross processed film photography",
+     "impression_zh": "胶片用错误的药液冲洗，阴影和高光被染上偏移的色偏，反差强，颜色像不真实的老照片。",
+     "texture_phrase_en": "cross processed color shift, high contrast, shifted color cast in shadows and highlights, grainy film texture",
+     "origin": "项目补写",
+     "aliases": [
+        "交叉冲洗",
+        "交叉显影",
+        "cross process",
+        "cross-processed film",
+        "jiaochachongxi"
+     ],
+     "branch": "B",
+     "branch_label": "摄影影像",
+     "family": "胶片与颗粒",
+     "sub_id": "B",
+     "sub_label": "摄影影像",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "常规取景",
+        "色彩": "偏移色偏",
+        "光线": "强反差",
+        "质感": "胶片颗粒"
+     }
+  },
+{
+     "id": "bleach-bypass-photography",
+     "name_zh": "漂白旁路胶片",
+     "name_en": "bleach bypass film photography",
+     "impression_zh": "保留银盐颗粒，画面低饱和、高反差、带金属光泽，像电影里冷峻灰暗的效果。",
+     "texture_phrase_en": "desaturated tones, harsh high contrast, retained silver grain, metallic sheen, gritty film texture",
+     "origin": "项目补写",
+     "aliases": [
+        "漂白旁路",
+        "bleach bypass",
+        "bypass processing",
+        "piaobaipangluo"
+     ],
+     "branch": "B",
+     "branch_label": "摄影影像",
+     "family": "胶片与颗粒",
+     "sub_id": "B",
+     "sub_label": "摄影影像",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "常规取景",
+        "色彩": "低饱和",
+        "光线": "硬反差",
+        "质感": "金属光泽颗粒"
+     }
+  },
+{
+     "id": "halation-glow-photography",
+     "name_zh": "光晕胶片光",
+     "name_en": "halation glow film photography",
+     "impression_zh": "高光边缘泛出一圈柔和的暖色光晕，像胶片在强光下向四周溢出。",
+     "texture_phrase_en": "soft halation glow around highlights, warm fringe, diffused bloom, grainy film texture",
+     "origin": "项目补写",
+     "aliases": [
+        "光晕",
+        "光晕效果",
+        "halation",
+        "halo effect",
+        "guangyun"
+     ],
+     "branch": "B",
+     "branch_label": "摄影影像",
+     "family": "胶片与颗粒",
+     "sub_id": "B",
+     "sub_label": "摄影影像",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "高光边缘",
+        "色彩": "暖色晕边",
+        "光线": "柔和溢光",
+        "质感": "胶片柔焦"
+     }
+  },
+{
+     "id": "risograph-print-texture",
+     "name_zh": "孔版印刷颗粒",
+     "name_en": "risograph print texture",
+     "impression_zh": "限定几种油墨叠印，套准错位与颗粒明显，带手工印刷的温度。",
+     "texture_phrase_en": "limited ink layers, misregistered overlays, grainy halftone texture, speckled paper, overprint",
+     "origin": "项目补写",
+     "aliases": [
+        "孔版印刷",
+        "荷版印刷",
+        "riso",
+        "risograph",
+        "kongbanyinshua"
+     ],
+     "branch": "D",
+     "branch_label": "D 平面装饰与图形",
+     "family": "装饰艺术与平面构成",
+     "sub_id": "D1",
+     "sub_label": "D1 · 平面装饰与图形传达",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "平面叠层",
+        "色彩": "限定油墨",
+        "光线": "无明显光源",
+        "质感": "颗粒叠印"
+     }
+  },
+{
+     "id": "photocopy-xerox-texture",
+     "name_zh": "复印机噪点",
+     "name_en": "photocopy xerox texture",
+     "impression_zh": "高对比黑白复印，灰阶被压成颗粒，线条发糊，带粗糙的复制感。",
+     "texture_phrase_en": "high contrast photocopy grain, crushed grey tones, rough toner edges, scanner noise texture",
+     "origin": "项目补写",
+     "aliases": [
+        "复印机",
+        "复印噪点",
+        "黑白复印",
+        "xerox",
+        "photocopy",
+        "fuyinjizaodian"
+     ],
+     "branch": "D",
+     "branch_label": "D 平面装饰与图形",
+     "family": "装饰艺术与平面构成",
+     "sub_id": "D1",
+     "sub_label": "D1 · 平面装饰与图形传达",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "平面版式",
+        "色彩": "黑白灰阶",
+        "光线": "无明显光源",
+        "质感": "墨粉噪点"
+     }
+  },
+{
+     "id": "low-res-retro-3d-rendering",
+     "name_zh": "复古低模三维",
+     "name_en": "low-resolution retro 3d rendering",
+     "impression_zh": "低面数模型配低分辨率贴图和抖动顶点，带上世纪末家用游戏机的粗糙质感。",
+     "texture_phrase_en": "low polygon count, low resolution textures, vertex jitter, affine texture warping, dithered shading",
+     "origin": "项目补写",
+     "aliases": [
+        "PS1",
+        "PSX",
+        "N64",
+        "PlayStation 1",
+        "Nintendo 64",
+        "复古低模",
+        "fugudimo"
      ],
      "branch": "A",
      "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-     "family": "风格化3D卡通",
+     "family": "低多边形·等距·体素",
      "sub_id": "A3",
      "sub_label": "A3 · 3D 虚拟与渲染",
-     "tags": ["补写"],
+     "tags": [
+        "补写"
+     ],
      "variants": [],
      "visual_zh": {
-        "构图": "单体居中，桌面展示",
-        "色彩": "饱和但干净的上色",
-        "光线": "棚拍高光",
-        "质感": "PVC 亮面"
+        "构图": "模型居中",
+        "色彩": "有限色板",
+        "光线": "平面着色",
+        "质感": "低分辨率贴图"
      }
+  },
+{
+     "id": "interlocking-brick-toy-rendering",
+     "name_zh": "积木玩具渲染",
+     "name_en": "interlocking brick toy rendering",
+     "impression_zh": "由凸点积木拼成的块面结构，表面微亮，棱边分明，像拼搭好的玩具模型。",
+     "texture_phrase_en": "interlocking stud bricks, glossy plastic bricks, sharp block edges, toy-like 3d rendering, clean studio lighting",
+     "origin": "项目补写",
+     "aliases": [
+        "乐高",
+        "积木",
+        "lego",
+        "brick toy",
+        "jimudawanju"
+     ],
+     "branch": "A",
+     "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+     "family": "微缩·雕塑·数字立体物",
+     "sub_id": "A3",
+     "sub_label": "A3 · 3D 虚拟与渲染",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "模型居中",
+        "色彩": "鲜明块色",
+        "光线": "棚拍柔光",
+        "质感": "塑料积木光泽"
+     }
+  },
+{
+     "id": "solarpunk-eco-futurism",
+     "name_zh": "太阳朋克",
+     "name_en": "solarpunk eco-futurism illustration",
+     "impression_zh": "未来城市被绿植和太阳能板包裹，明亮乐观，是一个可持续的理想化城市。",
+     "texture_phrase_en": "bright optimistic palette, lush greenery built into architecture, clean solar panel surfaces, soft warm daylight, concept art finish",
+     "origin": "项目补写",
+     "aliases": [
+        "solarpunk",
+        "太阳朋克风",
+        "生态未来",
+        "taiyangpengke"
+     ],
+     "branch": "A",
+     "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+     "family": "数字绘画与概念设定",
+     "sub_id": "A1",
+     "sub_label": "A1 · 2D 虚拟绘画",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "城市全景",
+        "色彩": "明亮清新",
+        "光线": "暖色日光",
+        "质感": "干净概念设定"
+     }
+  },
+{
+     "id": "pre-raphaelite-painting",
+     "name_zh": "前拉斐尔派油画",
+     "name_en": "pre-raphaelite painting",
+     "impression_zh": "细致的写实笔触与清晰线条，色彩饱和如宝石，中世纪传说与自然细节交织。",
+     "texture_phrase_en": "meticulous detailed brushwork, crisp linear precision, jewel-like saturated color, luminous glazing, medieval romantic finish",
+     "origin": "项目补写",
+     "aliases": [
+        "前拉斐尔",
+        "pre-raphaelite",
+        "pre raphaelite",
+        "罗塞蒂",
+        "qianlafeierpai"
+     ],
+     "branch": "C",
+     "branch_label": "传统绘画与手作",
+     "family": "古典油画与学院",
+     "sub_id": "C2",
+     "sub_label": "C2 · 西方古典与近现代",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "叙事场景",
+        "色彩": "宝石般饱和",
+        "光线": "柔和透光",
+        "质感": "细致油彩"
+     }
+  },
+{
+     "id": "caricature-illustration",
+     "name_zh": "夸张漫画像",
+     "name_en": "caricature illustration",
+     "impression_zh": "人物五官被放大变形，线条粗犷，表情带讽刺或幽默，是有性格的漫画像。",
+     "texture_phrase_en": "exaggerated facial features, bold ink linework, loose expressive strokes, comic caricature exaggeration",
+     "origin": "项目补写",
+     "aliases": [
+        "漫画像",
+        "讽刺画",
+        "夸张人像",
+        "caricature",
+        "cartoon portrait",
+        "manhuaxiang"
+     ],
+     "branch": "A",
+     "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+     "family": "美式漫画与图像小说",
+     "sub_id": "A1",
+     "sub_label": "A1 · 2D 虚拟绘画",
+     "tags": [
+        "补写"
+     ],
+     "variants": [],
+     "visual_zh": {
+        "构图": "半身特写",
+        "色彩": "有限上色",
+        "光线": "简洁明暗",
+        "质感": "粗犷墨线"
+     }
+  },
+  {
+   "id": "pvc-collectible-rendering",
+   "name_zh": "手办收藏光泽",
+   "name_en": "glossy pvc collectible rendering",
+   "impression_zh": "PVC 材质带硬朗亮面高光，轮廓棱角干净，上色平滑，像摆在展示柜里的收藏手办。",
+   "texture_phrase_en": "glossy pvc surface, crisp sculpted edges, smooth hand-painted finish, sharp specular highlights, faint mold seam lines, studio tabletop lighting",
+   "origin": "项目补写",
+   "aliases": [
+    "funko",
+    "funko pop",
+      "手办",
+      "手办风格",
+      "公仔",
+      "收藏模型",
+      "pvc figure",
+      "collectible figure",
+      "figure",
+      "shoubanshoucangguangze"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "family": "风格化3D卡通",
+   "sub_id": "A3",
+   "sub_label": "A3 · 3D 虚拟与渲染",
+   "tags": ["补写"],
+   "variants": [],
+   "visual_zh": {
+      "构图": "单体居中，桌面展示",
+      "色彩": "饱和但干净的上色",
+      "光线": "棚拍高光",
+      "质感": "PVC 亮面"
+   }
   },
   {
    "id": "matte-vinyl-toy-rendering",
@@ -6129,6 +6463,7 @@
    "texture_phrase_en": "pixel glitch art, pixel glitch 2d digital, glitch effect digital art, pixel 2d digital",
    "origin": "MegaStyle 筛选改写",
    "aliases": [
+    "pixel sorting",
     "pixel glitch",
     "pixel 2d digital",
     "digital glitch art",

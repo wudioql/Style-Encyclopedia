@@ -7,15 +7,15 @@
 
 | 项 | 数值 | 复现命令 |
 |---|---|---|
-| 条目 / 家族 | 315 / 43 | `python3 build/build.py --check` |
-| 大类分布 | A 151 · B 45 · C 100 · D 19 | 同上 |
+| 条目 / 家族 | 326 / 43 | `python3 build/build.py --check` |
+| 大类分布 | A 155 · B 49 · C 101 · D 21 | 同上 |
 | 修饰 / 题材标签 | 65 / 67 | 同上 |
 | 变体别名 / 变体档案 | 76 / 77 | `python3 tests/smoke.py` |
-| 来源（条目） | 常识补全 142 · MegaStyle 筛选改写 110 · 项目补写 63 | `python3 tests/audit_data.py` |
+| 来源（条目） | 常识补全 142 · MegaStyle 筛选改写 110 · 项目补写 74 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
 | 覆盖率探针（90 条，由作者手写，非社区调查，有循环偏差） | 83 / 90（92.2%） | `python3 tests/coverage_probe.py` |
 | 独立广度检查（clio 414 个风格名称，仅名称） | 165 / 414 按词元粗匹配（40%），其余需人工分类 | `python3 tests/independent_coverage.py` |
-| 搜索基准 | 53 / 53（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 搜索基准 | 65 / 65（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
 | 参考图图库映射 | 72 / 314 条目（同风格 28 · 近似参考 44），72 个图片 URL 全部 HTTP 200 | `python3 build/build.py --check` |
 | 浏览器检查 | UI 31 / 31；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
@@ -45,7 +45,7 @@
 
 | 编号 | 缺口 | 证据（复现命令） | 下一步 |
 |---|---|---|---|
-| 覆盖 | 探针未命中：乐高、琉璃、青绿山水、渐变网格、纸箱手工（候选新增，待确认）。浮世绘师、莫奈、梵高、沃霍尔、穆夏、Funko、tenebrism 已补别名（2026-12-25） | `coverage_probe.py` | 见下方「广度缺口」 |
+| 覆盖 | 探针未命中（乐高已入库为积木玩具渲染）：琉璃、青绿山水、渐变网格、纸箱手工（候选新增，待确认）。浮世绘师、莫奈、梵高、沃霍尔、穆夏、Funko、tenebrism 已补别名（2026-12-25） | `coverage_probe.py` | 见下方「广度缺口」 |
 | 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 逐项分类：别名 / 新条目候选（需确认）/ 不收录（IP、人名单独） |
 | 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 决定是否把人工分类结果写入 `tests/search_cases.json` 作为基准 |
 | 覆盖 | 探针中 `criança`（葡萄牙语「儿童」）与 `脏辫`（发型）不是画风词，按口径应剔除，剔除后为 83/88（94.3%） | 同上 | 调整探针口径时再改；目前仍报告 83/90 |
@@ -101,6 +101,9 @@
 | 2026-12-25 | 确认 P2-2（轻持久化）与 P2-3（Lighthouse 进 CI）；P3-2 延后 | 用户指示 |
 | 2026-12-25 | 覆盖缺口：按 agent 判断，对已有条目补别名 8 组（浮世绘师、莫奈、梵高、蒙克、沃霍尔、波洛克、马蒂斯、穆夏、tenebrism、Funko），搜索基准加 5 条；不新增条目 | 画家名与品牌名只进别名（AGENTS）；别名指向的条目需人工判断大致对应，Dalí 与 Corporate Memphis 未补（前者无对应条目，后者与 memphis 不完全等同） |
 | 2026-12-25 | 参考图新增图源规则：Wikimedia Commons 等带明确许可元数据的公共库，仅限 CC0、公有领域、CC-BY、CC-BY-SA；热链接（不下载、不复制）；每张图记录作者、许可、来源页与署名；逐张核对图片体现该画风且链接可访问；图库数据结构须支持多图源 | 用户接受（第二轮）；搜索结果直接取第一张图不符合规则 |
+| 2026-12-25 | 第一批 A 类新增 11 条（项目补写，tags 补写）：鱼眼镜头摄影、交叉冲洗胶片、漂白旁路胶片、光晕胶片光（B）；孔版印刷颗粒、复印机噪点（D1）；复古低模三维（PS1/N64 合并，A3）、积木玩具渲染（乐高为别名，A3）；太阳朋克（A1）；前拉斐尔派油画（C2）；夸张漫画像（A1）。按六项准入标准逐条核对，家族与分支字段从同家族现有条目复制 | 用户确认（按建议执行）；每条都有别名与搜索用例 |
+| 2026-12-25 | B 类比对：pixel sorting 加为 pixel-glitch-art 别名；超写实（hyperrealism）、复古未来（retrofuturism，可吸收柴油、原子、生物朋克）、延时摄影（time-lapse）暂未入库，等待用户决定 | 数据中无干净对应条目；复古未来是父类，应作为一个新条目而不是拆成别名 |
+| 2026-12-25 | C 类氛围与亚文化（暗黑学院风、田园风、仙境风、垃圾摇滚、梦核、氛围词、低保真、废墟风、蓝调时刻）：记录，暂不开类型；后续再定是否进修饰或题材 | 用户指示：先不开，后续再定 |
 | 2026-12-25 | 新增 `pvc-collectible-rendering`（手办收藏光泽，A3，origin 项目补写，tags 补写）：用户确认；现有玩具类条目未覆盖带底座的 PVC/树脂收藏手办质感；无图 | 用户确认；别名含 手办、公仔、figure |
 | 2026-12-25 | 3549 图源暂不采用（用户要求重新斟酌后复核）：两者都是为 Krea 2 Turbo 做的提示词库。clio：414 条，固定主体与种子，可直接对照，图片由 clio 作者用 Krea 2 Turbo 渲染，代码 MIT，描述文字归 u/Dear-Spend-2865。3549：Krea AI 公开 moodboard 目录的缩略图（CDN optim-images.krea.ai），主题各不相同，无法统一对照；文字由 Andro-Meta 重写（声明非官方）；图片无许可声明。按标题词元只能与 242 条无图条目中的 8 条对上，补充价值有限。结论：clio 仍是唯一外链图源；3549 若要用，须逐条人工核对。
 | 2026-12-25 | Lighthouse 门槛 ≥0.9（无障碍、最佳实践、SEO）；修复 `.etag` 对比度 | 本地实测三项 1.0 |
