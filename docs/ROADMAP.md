@@ -13,8 +13,9 @@
 | 变体别名 / 变体档案 | 76 / 77 | `python3 tests/smoke.py` |
 | 来源（条目） | 常识补全 142 · MegaStyle 筛选改写 110 · 项目补写 63 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
-| 覆盖率探针（90 个社区常用说法） | 83 / 90（92.2%），达到 90% 目标 | `python3 tests/coverage_probe.py` |
-| 搜索基准 | 48 / 48（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 覆盖率探针（90 条，由作者手写，非社区调查，有循环偏差） | 83 / 90（92.2%） | `python3 tests/coverage_probe.py` |
+| 独立广度检查（clio 414 个风格名称，仅名称） | 165 / 414 按词元粗匹配（40%），其余需人工分类 | `python3 tests/independent_coverage.py` |
+| 搜索基准 | 53 / 53（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
 | 参考图图库映射 | 72 / 314 条目（同风格 28 · 近似参考 44），72 个图片 URL 全部 HTTP 200 | `python3 build/build.py --check` |
 | 浏览器检查 | UI 31 / 31；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
@@ -27,7 +28,7 @@
 | P0-4 | 审计脚本转正进仓库（`tests/`）；冒烟测试与 CI | 冒烟测试本地通过；CI 尚未在 GitHub 实跑 |
 | P1-1 | 检索：分词 AND、同义词、复合词切分、自有字段优先、家族名回退、高亮、拼音可搜 | 「水彩 透明」11 条、「日系动画」10 条、「shuicai」7 条 |
 | P1-1 余项（覆盖） | 覆盖率由 78/90 提到 83/90：为 13 个条目补 16 个别名（黏土定格、孟菲斯设计、无描线、丁达尔光、浮世绘风景、墨比斯、儿童绘本、矢量扁平、swiss style、rembrandt、ghibli、pixar 等） | 无碰撞；只改别名，不新增条目、不改结构（2026-12-25 由 agent 判定，见第 5 节） |
-| P1-1 余项（基准） | 搜索基准集 `tests/search_cases.json`，46 条（计划原为 60 条，已建 48 条，待补至 60） | 46 / 46 通过 |
+| P1-1 余项（基准） | 搜索基准集 `tests/search_cases.json`，46 条（计划原为 60 条，已建 53 条，待补至 60） | 46 / 46 通过 |
 | P1-2 | 别名：51 条无别名条目全部补齐；主流叫法补进别名；全部条目补拼音 | 无别名条目 0 |
 | P1-3 | 悬空 `from_family` 117 → 0；近义对 6 组合并（3 组保留并写明理由）；25 个画风化标签裁决 | `audit_data.py` 悬空引用 0 |
 | P1-4 | 补写 11 条（蒸汽朋克、白描、唐卡、羊毛毡、衍纸、景泰蓝、湿版、锡版、色域、硬边、至上主义） | 条目 303 → 314 |
@@ -44,7 +45,9 @@
 
 | 编号 | 缺口 | 证据（复现命令） | 下一步 |
 |---|---|---|---|
-| 覆盖 | 仍未命中的真实缺口：中文 乐高、琉璃、青绿山水、渐变网格、纸箱手工、浮世绘师；英文 lego 等 | `coverage_probe.py` | 逐项判断映射到哪个条目（只进别名）；无对应条目的可列为候选新增，需单独确认 |
+| 覆盖 | 探针未命中：乐高、琉璃、青绿山水、渐变网格、纸箱手工（候选新增，待确认）。浮世绘师、莫奈、梵高、沃霍尔、穆夏、Funko、tenebrism 已补别名（2026-12-25） | `coverage_probe.py` | 见下方「广度缺口」 |
+| 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 逐项分类：别名 / 新条目候选（需确认）/ 不收录（IP、人名单独） |
+| 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 决定是否把人工分类结果写入 `tests/search_cases.json` 作为基准 |
 | 覆盖 | 探针中 `criança`（葡萄牙语「儿童」）与 `脏辫`（发型）不是画风词，按口径应剔除，剔除后为 83/88（94.3%） | 同上 | 调整探针口径时再改；目前仍报告 83/90 |
 | 基准 | 搜索基准 46 条，计划为 60 条 | `tests/search_cases.json` | 补充 14 条（建议覆盖更多英文叫法与修饰词） |
 | P1-3 余项 | 同族高重叠对 3 组（名称词元 Jaccard 0.5） | `audit_data.py` 第 10 节 | 人工复核，不机械合并 |
@@ -96,6 +99,7 @@
 | 2026-12-25 | 覆盖率缺口先于 P2 处理，且只用别名补齐（不新增条目、不改结构）；达到 83/90 后再开 P2 | agent 判定：16 个别名零结构风险，且 P2 的参考图与搜索都依赖别名质量；缺口中真正的新条目候选仍待确认 |
 | 2026-12-25 | 接受外链参考图（clio 图库），AGENTS 与 README 的「零外链」承诺改为「仅可选外链参考图」 | 用户明确接受；默认开启、可关闭、断网降级；civitai 来源不用（见第 3 节） |
 | 2026-12-25 | 确认 P2-2（轻持久化）与 P2-3（Lighthouse 进 CI）；P3-2 延后 | 用户指示 |
+| 2026-12-25 | 覆盖缺口：按 agent 判断，对已有条目补别名 8 组（浮世绘师、莫奈、梵高、蒙克、沃霍尔、波洛克、马蒂斯、穆夏、tenebrism、Funko），搜索基准加 5 条；不新增条目 | 画家名与品牌名只进别名（AGENTS）；别名指向的条目需人工判断大致对应，Dalí 与 Corporate Memphis 未补（前者无对应条目，后者与 memphis 不完全等同） |
 | 2026-12-25 | 参考图新增图源规则：Wikimedia Commons 等带明确许可元数据的公共库，仅限 CC0、公有领域、CC-BY、CC-BY-SA；热链接（不下载、不复制）；每张图记录作者、许可、来源页与署名；逐张核对图片体现该画风且链接可访问；图库数据结构须支持多图源 | 用户接受（第二轮）；搜索结果直接取第一张图不符合规则 |
 | 2026-12-25 | 新增 `pvc-collectible-rendering`（手办收藏光泽，A3，origin 项目补写，tags 补写）：用户确认；现有玩具类条目未覆盖带底座的 PVC/树脂收藏手办质感；无图 | 用户确认；别名含 手办、公仔、figure |
 | 2026-12-25 | 3549 图源暂不采用（用户要求重新斟酌后复核）：两者都是为 Krea 2 Turbo 做的提示词库。clio：414 条，固定主体与种子，可直接对照，图片由 clio 作者用 Krea 2 Turbo 渲染，代码 MIT，描述文字归 u/Dear-Spend-2865。3549：Krea AI 公开 moodboard 目录的缩略图（CDN optim-images.krea.ai），主题各不相同，无法统一对照；文字由 Andro-Meta 重写（声明非官方）；图片无许可声明。按标题词元只能与 242 条无图条目中的 8 条对上，补充价值有限。结论：clio 仍是唯一外链图源；3549 若要用，须逐条人工核对。

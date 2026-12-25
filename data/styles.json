@@ -758,6 +758,9 @@
    "texture_phrase_en": "whiplash curvilinear contours, flowing organic linework, decorative floral enclosures, flat patterned fills, elegant uniform outlines",
    "origin": "常识补全",
    "aliases": [
+    "穆夏",
+    "mucha",
+    "alphonse mucha",
     "新艺术",
     "Art Nouveau",
     "穆夏风",
@@ -1481,6 +1484,9 @@
    "texture_phrase_en": "short broken color strokes, feathery unblended edges, visible canvas weave, light filled matte surface, rapid alla prima application",
    "origin": "常识补全",
    "aliases": [
+    "莫奈",
+    "monet",
+    "claude monet",
     "印象派",
     "Impressionism",
     "碎色",
@@ -1600,6 +1606,9 @@
    "texture_phrase_en": "flat bold color blocks, enlarged halftone dot patterns, heavy uniform outlines, crisp screen-print edges, smooth graphic finish",
    "origin": "常识补全",
    "aliases": [
+    "沃霍尔",
+    "warhol",
+    "andy warhol",
     "波普艺术",
     "Pop Art",
     "丝网印刷",
@@ -4545,6 +4554,8 @@
      "texture_phrase_en": "glossy pvc surface, crisp sculpted edges, smooth hand-painted finish, sharp specular highlights, faint mold seam lines, studio tabletop lighting",
      "origin": "项目补写",
      "aliases": [
+    "funko",
+    "funko pop",
         "手办",
         "手办风格",
         "公仔",
@@ -6932,6 +6943,9 @@
    "texture_phrase_en": "broad flat wash, visible brushstrokes oil painting, canvas texture oil painting",
    "origin": "MegaStyle 筛选改写",
    "aliases": [
+    "马蒂斯",
+    "matisse",
+    "henri matisse",
     "fauvist flat brush",
     "broad flat wash",
     "canvas texture oil painting",
@@ -6966,6 +6980,11 @@
    "texture_phrase_en": "irregular brushstrokes, visible brushstrokes oil painting, rough textured brushwork, broad heavy impasto",
    "origin": "MegaStyle 筛选改写",
    "aliases": [
+    "梵高",
+    "van gogh",
+    "蒙克",
+    "munch",
+    "edvard munch",
     "expressive brushstroke",
     "irregular brushstrokes",
     "broad heavy impasto",
@@ -6999,6 +7018,9 @@
    "texture_phrase_en": "drips paint acrylic, splatter paint acrylic painting, broad layered splatter, splatter dots",
    "origin": "MegaStyle 筛选改写",
    "aliases": [
+    "波洛克",
+    "pollock",
+    "jackson pollock",
     "drip action",
     "drips paint acrylic",
     "splatter dots",
@@ -9711,6 +9733,8 @@
    "texture_phrase_en": "single concentrated light and deep shadow contrast, deep enveloping shadows, luminous highlight falloff, sculpted volume, velvety tonal transition",
    "origin": "常识补全",
    "aliases": [
+    "tenebrism",
+    "暗部强对比",
     "明暗对照",
     "chiaroscuro",
     "强明暗",

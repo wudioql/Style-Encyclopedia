@@ -192,6 +192,26 @@
   [
    "公仔",
    "pvc-collectible-rendering"
+  ],
+  [
+   "莫奈",
+   "impressionist-broken-color"
+  ],
+  [
+   "沃霍尔",
+   "pop-art-screenprint"
+  ],
+  [
+   "穆夏",
+   "art-nouveau-ornamental"
+  ],
+  [
+   "funko",
+   "pvc-collectible-rendering"
+  ],
+  [
+   "tenebrism",
+   "mod:chiaroscuro-lighting"
   ]
  ]
 }
