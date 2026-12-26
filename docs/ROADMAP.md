@@ -9,19 +9,19 @@
 |---|---|---|
 | 条目 / 家族 | 360 / 43 | `python3 tools/build.py --check` |
 | 大类分布 | A 151 · B 59 · C 118 · D 32 | 同上 |
-| 修饰 / 题材标签 | 80 / 74 | 同上 |
+| 修饰 / 题材标签 | 85 / 74 | 同上 |
 | 变体别名 / 变体档案 | 85 / 86 | `python3 tests/smoke.py` |
 | 来源（条目） | 常识补全 163 · MegaStyle 筛选改写 110 · 项目补写 87 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
 | 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 88 / 88（100%） | `python3 tests/coverage_probe.py` |
-| 搜索基准 | 170 / 170（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 搜索基准 | 182 例，门槛 90%（2026-12-26 新增 8 例动势/光学修饰查询，本地以页面内嵌搜索脚本复核首位命中；浏览器全量结果以 CI 为准） | `python3 tests/browser_search_cases.py` |
 | 参考图 | 171 / 360 条有图：公有领域原作 94 · clio 渲染 73 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
 | 原作缓存体积 | `img/` 94 个 WebP（400px q72）共 1.1 MB，平均 12 KB/张 | `du -sh img` |
 | 搜索零结果率（332 条基准） | 当前 8%（英文 5% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 17%，2026-12-26 终审复测），门禁上限 15%；P0-1′ 之前为 36% |
 | 首条相关率（57 条人工标注集，P0-A） | Top1 93%（53/57，门禁 ≥85%）· Top3 98%（56/57，门禁 ≥95%）；已知未命中：二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9）。泛词接受集按「条目中文名含查询词」口径扩收（厚涂/漫画，2026-12-26） |
 | 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `tests/independent_coverage.py` |
 | 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |
-| 测试总量 | smoke 14 · UI 44 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条）；dataset/MCP 测试随实现移除（终审 D3） | `tests/` |
+| 测试总量 | smoke 14 · UI 44 · 搜索用例 182 · 零结果+首条门禁 1（332+57 条）；dataset/MCP 测试随实现移除（终审 D3） | `tests/` |
 | 浏览器检查 | UI 32 / 32；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
 
@@ -113,6 +113,7 @@
 
 | 日期 | 决策 | 依据 |
 |---|---|---|
+| 2026-12-26 | 借鉴外部提示词手册 §12 动势与光学效果，横向层新增 5 项修饰：速度线与运动线、残影拖影（构图组）、光学色差、烛光照明、雾气氛围（光影色调组）；修饰总数 80→85；该手册 §11 场景/道具/风险分级与 §12 氛围情绪词不收（场景词与情绪词不构成可叠加技法属性，见准入标准第 4、5 条）；速度线源头条目 `manhwa-speed-action` 为韩漫完整配方，新修饰去题材绑定、只留线条动效本身 | 所有者批准的五项名单；规格 `work_data/motion-optics-modifiers-specs.json`（不入仓）；检索基准新增 8 例 `tests/search_cases.json` |
 | 2026-12-26 | 「构图」组补齐四项修饰：仰拍视角、俯拍视角、对称构图、三分法构图（所有者批准的扩充名单；中心构图/负空间/广角/特写因与对称重叠或已有条目而不收）；修饰总数 76→80；顺带修物化脚本分组白名单缺「构图」（与 build/模板枚举同源） | 规格 `work_data/composition-modifiers-specs.json`（不入仓）；检索基准新增 4 例 `tests/search_cases.json` |
 | 2026-12-26 | 四设计 skill（Vercel / Anthropic frontend-design / taste-skill / ui-ux-pro-max）对照审计并落地无障碍与 UX 批：可见焦点、减动效、跳过链接、条目/标题键盘可达、`aria-expanded` 同步与焦点保持、搜索 srCount 播报、`?q=` URL 同步、缺尺寸图片兜底、触控目标与小字底线；随后 neat-freak 收尾对齐文档 | 审计报告 `docs/reports/Style-Encyclopedia-skills审计与优化-2026-12-26.md`；验证：browser_ui 44/44、搜索基准 170/170、Lighthouse 三项 1.0 |
 | 2026-12-26 | 第一性原理终审 D1–D6 全部采纳并执行：部署改走 Actions artifact；删 dataset/MCP 冻结实现；taxonomy 计数与条目标签退出源文件（payload 派生）；原作图本地优先；移动端截断修复；报告停止双份 html；以真实用户任务测试（上线后）替代自出题基准作为下一把尺子 | 终审报告 §3 实测：线上 404 未部署、原作远程中位 288 KB vs 本地 10 KB、29 提交中文档 churn 量化；逐批提交见 git log（b2dea60 起） |
@@ -159,7 +160,7 @@ pip install playwright && python3 -m playwright install chromium
 python3 tests/browser_ui.py
 python3 tests/browser_search.py
 python3 tests/browser_p2.py           # P2：参考图、收藏、最近复制、深链、断网降级、移动端
-python3 tests/browser_search_cases.py # 搜索基准（170 条，门槛 90%）
+python3 tests/browser_search_cases.py # 搜索基准（182 条，门槛 90%）
 SE_URL=http://127.0.0.1:8010/index.html python3 tests/bench_zero_result.py # 零结果率（≤15%）+ 首条相关率（Top1≥85%/Top3≥95%）
 CHROME_PATH=/path/to/chrome python3 tests/lighthouse_gate.py   # 需要 npx 与 Chrome
 ```
