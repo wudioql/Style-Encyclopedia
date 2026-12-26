@@ -12454,10 +12454,10 @@
   },
   {
    "id": "light-novel-illustration",
-   "name_zh": "轻小说插画风",
-   "name_en": "light novel insert illustration",
-   "impression_zh": "插画集封面那种精致完成度，人物占满画面，光斑和碎粒子飘在前景。",
-   "texture_phrase_en": "polished detailed surface rendering, floating light particles, glossy detailed eyes, soft foreground haze, crisp illustration finish",
+   "name_zh": "轻小说封面插画",
+   "name_en": "light novel cover art",
+   "impression_zh": "轻小说单行本封面的样子：人物占满竖版画幅，留白处预留标题位，前景飘着光斑和碎粒子。",
+   "texture_phrase_en": "light novel cover composition, vertical portrait framing with title space, polished commercial finish, floating light particles, glossy detailed eyes",
    "origin": "常识补全",
    "aliases": [
     "轻小说",

@@ -15,14 +15,14 @@
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
 | 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 88 / 88（100%） | `python3 tests/coverage_probe.py` |
 | 独立广度检查（clio 414 个风格名称，仅名称） | 181 / 414 按词元粗匹配（44%），其余需人工分类 | `python3 tests/independent_coverage.py` |
-| 搜索基准 | 169 / 169（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 搜索基准 | 170 / 170（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
 | 参考图 | 171 / 360 条有图：公有领域原作 94 · clio 渲染 73 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
 | 原作缓存体积 | `img/` 94 个 WebP（400px q72）共 1.1 MB，平均 12 KB/张 | `du -sh img` |
 | 搜索零结果率（332 条基准） | 当前 14%（英文 6% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 45%），门禁上限 15%；P0-1′ 之前为 36% |
 | 首条相关率（57 条人工标注集，P0-A） | Top1 93%（53/57，门禁 ≥85%）· Top3 98%（56/57，门禁 ≥95%）；已知未命中：二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9）。泛词接受集按「条目中文名含查询词」口径扩收（厚涂/漫画，2026-12-26） |
 | 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `python3 tests/bench_zero_result.py`（需 `SE_URL` 指向页面，上限 25%） |
 | 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |
-| 测试总量 | smoke 24 · dataset 19 · mcp 12 · UI 32 · 搜索用例 169 · 零结果+首条门禁 1（332+57 条） | `tests/` |
+| 测试总量 | smoke 24 · dataset 19 · mcp 12 · UI 32 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条） | `tests/` |
 | 浏览器检查 | UI 32 / 32；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
 
@@ -67,13 +67,13 @@
 
 | 编号 | 缺口 | 证据（复现命令） | 下一步 |
 |---|---|---|---|
-| 覆盖 | 探针未命中（乐高已入库为积木玩具渲染）：琉璃、青绿山水、渐变网格、纸箱手工（候选新增，待确认）。浮世绘师、莫奈、梵高、沃霍尔、穆夏、Funko、tenebrism 已补别名（2026-12-25） | `coverage_probe.py` | 见下方「广度缺口」 |
+| 覆盖（已处置） | 探针四词复核结案（2026-12-26）：琉璃、青绿山水、渐变网格、纸箱手工均已有落点条目（glazed-porcelain-ceramic-art、mineral-pigment-painting、flat-vector-illustration、paper-craft-fold-art），无需新增；浮世绘师、莫奈等名人别名已补（2026-12-25） | `coverage_probe.py` | 无。注：渐变网格中文查词首条仍为霓虹网格类条目、英文 gradient mesh 首条直达扁平矢量插画（已知小偏差，不为单个词改检索算法） |
 | 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 已落数据（2026-12-26）：别名 138 + 新条目 7 + 修饰 3（荷兰角单开构图组）；clio 词元覆盖 85%，剩余 61 名以已裁定不收录项为主 |
 | 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 已由 P0-A 首条相关率门禁替代（57 条人工标注）；外部清单 218 条分类已落地（2026-12-26：别名 138 + 新条目 7 + 修饰 3），剩余未覆盖为已裁定不收录项 |
-| 覆盖·方法（已处置） | `criança` 与 `脏辫` 已从探针剔除（探针实现 88 词，2026-12-26 复测 88/88）；该手写探针已退役为历史附件，不再作覆盖门禁，覆盖改看首条相关率（P0-A，`tests/ref/top1_cases.json` 48 条）与外部清单人工分类 | `tests/coverage_probe.py`、`tests/bench_zero_result.py` | 无 |
-| 基准 | 搜索基准 138 条（2026-12-25 补齐 78，2026-12-26 执行轮 +10） | `tests/search_cases.json` | 后续新增条目时同步补用例 |
-| P1-3 余项 | 同族高重叠对 3 组（名称词元 Jaccard 0.5） | `audit_data.py` 第 10 节 | 人工复核，不机械合并 |
-| P1-3 余项 | 题材标签 `light-novel-illustration` 的 name_en 仍被标记为含画风词 | `audit_data.py` 第 7 节 | 复核后决定是否改写 |
+| 覆盖·方法（已处置） | `criança` 与 `脏辫` 已从探针剔除（探针实现 88 词，2026-12-26 复测 88/88）；该手写探针已退役为历史附件，不再作覆盖门禁，覆盖改看首条相关率（P0-A，`tests/ref/top1_cases.json` 57 条）与外部清单人工分类 | `tests/coverage_probe.py`、`tests/bench_zero_result.py` | 无 |
+| 基准 | 搜索基准 170 条（2026-12-26 两轮扩充：新条目/别名落点/新修饰/轻小说标签） | `tests/search_cases.json` | 后续新增条目时同步补用例 |
+| P1-3 余项（已结案） | 同族高重叠对 5 组已人工复核（2026-12-26），全部保留、不合并 | `audit_data.py` 第 10 节 | 无。逐对理由：扁平矢量插画 vs 扁平企业插画（泛类 vs 人物弯肢专用子类）；日系厚涂绘画感 vs 赛璐璐厚涂结合（无描线纯厚涂 vs 平涂底+厚涂点缀）；巴洛克油画 vs 纪实风俗油画（聚光动势 vs 日常写实铺陈）；半写实二次元 vs 国风半写实CG（通用二次元体积 vs 仙侠CG建模质感）；高调棚拍摄影 vs 低调戏剧棚拍（明暗相反，Jaccard 假阳性）。audit §10 保留为报告项，阈值命中不自动触发合并 |
+| P1-3 余项（已结案） | 题材标签 light-novel-illustration 已改写为格式标签：name_zh 轻小说封面插画、name_en light novel cover art、impression/texture 改为格式语义（竖版封面+标题留白），audit §7 复测 0/74 | `audit_data.py` 第 7 节 | 无。判定依据：标签层承载格式+典型完成度（先例：游戏宣传立绘、主视觉图、电视动画风），原字段的"插画风"表述读作越层风格短语，故改写而非删除/升格条目 |
 | 构建警告（已清零） | 6 条 name_en 色彩词已去掉：cyberpunk-neon-noir、neon-grid-vaporwave-art、neon-particle-urban-art、lacquer-painting、high-key-studio-photography、albumen-print；旧名写入 aliases，搜索基准 46/46 不变 | `build.py --check` 警告 0 | 无 |
 | P0-4 余项 | CI 的浏览器任务与 Lighthouse 任务尚未在 GitHub 实跑 | 推送后查看 `browser`、`lighthouse` 任务 | 失败则修正依赖安装步骤；Lighthouse 的 CHROME_PATH 方式未在 CI 验证 |
 | P0-4 余项（已解决） | 仓库已有完整提交历史，CI 的 `git diff --exit-code` 步骤有意义 | `git log --oneline` | 无（GitHub 实跑仍待推送后确认，见上行） |
