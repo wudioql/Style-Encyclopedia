@@ -47,7 +47,9 @@ print("英文未命中:", miss_en)
 
 print("\n== B. 搜索'家族名泛匹配'噪声量化 ==")
 def own_fields(e): return " ".join([e['name_zh'],e['name_en'],e['id']]+e.get('aliases',[])+[v['name_zh']+" "+(v.get('name_en') or "") for v in e.get('variants',[])]+e.get('tags',[])).lower()
-def full_hay(e): return " ".join([own_fields(e), e.get('family',''), e.get('sub_label',''), e.get('from_family','')]).lower()
+_tax = json.load(open(str(ROOT)+'/data/taxonomy.json'))
+_sub_label = {sg['id']: sg.get('label','') for b in _tax['branches'] for sg in b.get('subgroups',[])}
+def full_hay(e): return " ".join([own_fields(e), e.get('family',''), _sub_label.get(e.get('sub_id',''),''), e.get('from_family','')]).lower()
 print("规则：家族/子类名只做加分，不再单独构成命中（2026-12-26 起）；第二列是旧行为，留作对照。")
 for q in ["故障","像素","复古","数字","摄影","漫画"]:
     ql=q.lower()

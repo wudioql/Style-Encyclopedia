@@ -159,8 +159,8 @@ def apply_specs(specs, data, taxonomy):
         }
         if action == "entry":
             bid, sid = fam_home[spec["family"]]
-            rec = {**base, "branch": bid, "branch_label": branch_label[bid],
-                   "family": spec["family"], "sub_id": sid, "sub_label": sub_label[sid],
+            rec = {**base, "branch": bid,
+                   "family": spec["family"], "sub_id": sid,
                    "tags": spec.get("tags") or [], "variants": []}
             out["entries"].append(rec)
             by_id[rec["id"]] = rec

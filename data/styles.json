@@ -1,38 +1,4 @@
 {
- "meta": {
-  "counts": {
-   "entries": 314,
-   "modifiers": 65,
-   "content_tags": 67,
-   "variant_aliases": 76,
-   "variant_archive": 77
-  },
-  "by_branch": {
-   "A": 132,
-   "B": 45,
-   "C": 100,
-   "D": 37
-  },
-  "project": "Style Encyclopedia",
-  "provenance": {
-   "entries": {
-    "常识补全": 142,
-    "MegaStyle 筛选改写": 110,
-    "项目补写": 62
-   },
-   "modifiers": {
-    "常识补全": 58,
-    "MegaStyle 筛选改写": 7
-   },
-   "content_tags": {
-    "常识补全": 67
-   },
-   "variant_archive": {
-    "常识补全": 69,
-    "MegaStyle 筛选改写": 8
-   }
-  }
- },
  "entries": [
   {
    "id": "cel-shaded-anime",
@@ -53,10 +19,8 @@
     "cyberpunk: edgerunners"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -128,10 +92,8 @@
     "breath of the wild"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "日系厚涂与绘画感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -201,10 +163,8 @@
     "gainax"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "复古年代"
    ],
@@ -233,10 +193,8 @@
     "pastel-toned cute illustration"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "Q版与萌系",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -298,10 +256,8 @@
     "heibaimanhuawangdian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "黑白漫画与网点",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -386,10 +342,8 @@
     "ilya kuvshinov"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "半写实二次元·角色渲染",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [
     {
@@ -442,10 +396,8 @@
     "street fighter iv"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "三渲二",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -474,10 +426,8 @@
     "huanjingguangzhebishangse"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "柔光二次元3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [
     {
@@ -508,10 +458,8 @@
     "guofengbanxieshiCG"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "半写实二次元·角色渲染",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [
     "国风"
    ],
@@ -537,10 +485,8 @@
     "shouhuibichu3D"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘贴图风格化3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [
     {
@@ -571,10 +517,8 @@
     "shuzihoutuhuihua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -609,10 +553,8 @@
     "boris vallejo"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "暗黑与机甲",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "题材:暗黑奇幻"
    ],
@@ -640,10 +582,8 @@
     "kehuangainiansheding"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "概念设定"
    ],
@@ -678,10 +618,8 @@
     "animal crossing"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "风格化3D卡通",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -707,10 +645,8 @@
     "diduobianxinglengmian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -741,10 +677,8 @@
     "light painting"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "长曝光与运动",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [
     {
@@ -776,10 +710,8 @@
     "keliheibaijiaopian"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -805,10 +737,8 @@
     "pailidejishichengxiang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -842,10 +772,8 @@
     "modern klimt-inspired flat collage art"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -879,10 +807,8 @@
     "jean-gabriel domergue"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [
     {
@@ -919,10 +845,8 @@
     "kurzgesagt"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -950,10 +874,8 @@
     "hellboy"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -1001,10 +923,8 @@
     "shiliuweixiangsuhua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1032,10 +952,8 @@
     "stranger things-inspired art"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1063,10 +981,8 @@
     "john wick-inspired neon photography"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1092,10 +1008,8 @@
     "shihuafayunranshuicai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1121,10 +1035,8 @@
     "ganhuadieseshuicai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1150,10 +1062,8 @@
     "pocaixieyishuicai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1179,10 +1089,8 @@
     "sefenrouwuhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1208,10 +1116,8 @@
     "jiegouqianbisumiao"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1237,10 +1143,8 @@
     "tanbimingansumiao"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1266,10 +1170,8 @@
     "muketubanbanhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1295,10 +1197,8 @@
     "tongbanshikebanhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1324,10 +1224,8 @@
     "shuimoxieyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "中国水墨与工笔",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1353,10 +1251,8 @@
     "gongbizhongcai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "中国水墨与工笔",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1385,10 +1281,8 @@
     "fushihuishi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "日本传统·浮世绘与琳派",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1414,10 +1308,8 @@
     "bosiximihua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "细密·宗教·民间",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1442,10 +1334,8 @@
     "baluokeyouhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1470,10 +1360,8 @@
     "luokekeqingyingzhuangshi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1498,10 +1386,8 @@
     "xingudianxueyuanpai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1534,10 +1420,8 @@
     "houtudaochuyouhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [
     {
@@ -1577,10 +1461,8 @@
     "yinxiangpaisuisebichu"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1615,10 +1497,8 @@
     "diancaifensezhuyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [
     {
@@ -1659,10 +1539,8 @@
     "litizhuyisuimian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [
     {
@@ -1705,10 +1583,8 @@
     "butcher billy"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [
     {
@@ -1741,10 +1617,8 @@
     "south park"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1769,10 +1643,8 @@
     "hunhemeijiepintie"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1798,10 +1670,8 @@
     "caisebolixiangqian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "陶瓷·玻璃·雕刻",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1827,10 +1697,8 @@
     "cixiuzhiwushouzuo"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1858,10 +1726,8 @@
     "death note"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1886,10 +1752,8 @@
     "shuangjieyingyingsailulu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -1917,10 +1781,8 @@
     "yoshitaka amano fine art"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "清透半厚涂与空气感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -1976,10 +1838,8 @@
     "rouguangjianbianpingtu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2004,10 +1864,8 @@
     "daiseyinyingsailulu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2032,10 +1890,8 @@
     "bashiniandaiOVAfugu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "复古年代"
    ],
@@ -2062,10 +1918,8 @@
     "qianxiniandaishuzidonghua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "复古年代"
    ],
@@ -2092,10 +1946,8 @@
     "yuanrunQbanjuese"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "Q版与萌系",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2127,10 +1979,8 @@
     "attack on titan mappa"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "日系厚涂与绘画感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2156,10 +2006,8 @@
     "akira toriyama"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "Q版与萌系",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2186,10 +2034,8 @@
     "hiroyuki okiura"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "剧场动画与背景光感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2214,10 +2060,8 @@
     "sailuluhoutujiehe"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "日系厚涂与绘画感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2242,10 +2086,8 @@
     "sanxuanerxiangaoshuimogan"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "三渲二",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2270,10 +2112,8 @@
     "tijiganhoutu2.5D"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "半写实二次元·角色渲染",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2298,10 +2138,8 @@
     "litigansailulu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "三渲二",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2326,10 +2164,8 @@
     "weitoushilitirixi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘贴图风格化3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2354,10 +2190,8 @@
     "litijianbiansuzao"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "半写实二次元·角色渲染",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2381,10 +2215,8 @@
     "cibiaomiantouguangpifu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "半写实二次元·角色渲染",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2409,10 +2241,8 @@
     "shichatucengshendu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘贴图风格化3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2437,10 +2267,8 @@
     "ruantijiyatanxing"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "柔光二次元3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2465,10 +2293,8 @@
     "moshayaguangliti"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "柔光二次元3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2493,10 +2319,8 @@
     "无描线"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "赛璐璐与平涂",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2521,10 +2345,8 @@
     "jojo's bizarre adventure"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "日系厚涂与绘画感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2557,10 +2379,8 @@
     "solo leveling art"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "韩漫与条漫",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -2625,10 +2445,8 @@
     "yanshenguangximiao"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "清透半厚涂与空气感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "眼神光",
     "细节"
@@ -2655,10 +2473,8 @@
     "ruantangQban"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "Q版与萌系",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2682,10 +2498,8 @@
     "jijianbiaoqingQban"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "Q版与萌系",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2709,10 +2523,8 @@
     "wangdianjianbian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "黑白漫画与网点",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2736,10 +2548,8 @@
     "nongmokuaimian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "黑白漫画与网点",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2763,10 +2573,8 @@
     "xipaixian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "黑白漫画与网点",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2790,10 +2598,8 @@
     "jiaochapaixian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "黑白漫画与网点",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2818,10 +2624,8 @@
     "juchangguangyun"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "剧场动画与背景光感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2845,10 +2649,8 @@
     "jixiexijieduidie"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "暗黑与机甲",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2872,10 +2674,8 @@
     "caiqianshangserixi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘媒材二次元",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -2940,10 +2740,8 @@
     "shuicaiyunbianrixi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘媒材二次元",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2967,10 +2765,8 @@
     "shuifenhouturixi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘媒材二次元",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -2994,10 +2790,8 @@
     "makebishangserixi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘媒材二次元",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3021,10 +2815,8 @@
     "touganfasi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "清透半厚涂与空气感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3048,10 +2840,8 @@
     "toumingzhaoran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "日系厚涂与绘画感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3075,10 +2865,8 @@
     "kuanyinmujuchanggan"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "剧场动画与背景光感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3102,10 +2890,8 @@
     "jingshitiaowenjijia"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "暗黑与机甲",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3130,10 +2916,8 @@
     "katsuya terada"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘媒材二次元",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3157,10 +2941,8 @@
     "shuimomanhua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "黑白漫画与网点",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3184,9 +2966,7 @@
     "kongbumanhua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "family": "黑白漫画与网点",
    "tags": [
     "补写"
@@ -3214,10 +2994,8 @@
     "shindol"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "韩漫与条漫",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3243,10 +3021,8 @@
     "韩漫精描"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "韩漫与条漫",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3270,10 +3046,8 @@
     "hanmanfenweiandiao"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "韩漫与条漫",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3299,10 +3073,8 @@
     "bill sienkiewicz expressionism"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3336,10 +3108,8 @@
     "marvel rivals character design"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3363,10 +3133,8 @@
     "xiandaimanhuapingtu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3392,10 +3160,8 @@
     "spider-verse"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3421,10 +3187,8 @@
     "frank miller"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3458,10 +3222,8 @@
     "moebius"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3495,10 +3257,8 @@
     "glen keane"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "卡通动画",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [
     {
@@ -3550,10 +3310,8 @@
     "tex avery"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "卡通动画",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3577,10 +3335,8 @@
     "youxiandianshidonghua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "卡通动画",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3604,10 +3360,8 @@
     "PC-98fugulaoyouxi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3630,10 +3384,8 @@
     "minijixiangwuQban"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "Q版与萌系",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3656,10 +3408,8 @@
     "dongmanpenqiangjianbian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘媒材二次元",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3686,10 +3436,8 @@
     "norman rockwell"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3712,10 +3460,8 @@
     "jijiantuxingkatong"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "卡通动画",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3740,10 +3486,8 @@
     "adventure time"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "卡通动画",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3766,10 +3510,8 @@
     "jihekatonggoucheng"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "卡通动画",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3794,10 +3536,8 @@
     "jingdianhaolaiwumeili"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [
     {
@@ -3838,10 +3578,8 @@
     "fuguhaolaiwucaise"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3866,10 +3604,8 @@
     "pengpaimeiliguang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3894,10 +3630,8 @@
     "shangyepaoguangzhigan"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3922,10 +3656,8 @@
     "wushiniandaijiaopian"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3950,10 +3682,8 @@
     "rouhepengpaijianmo"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3980,10 +3710,8 @@
     "jingmiangaoguangcaizhi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4008,10 +3736,8 @@
     "cibiaomiantouguangcaizhi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4037,10 +3763,8 @@
     "weihuahenjinshubiaomian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4066,10 +3790,8 @@
     "cibiaomianruanjiaokatong"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "风格化3D卡通",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4095,10 +3817,8 @@
     "suliaowanjuguangze"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "风格化3D卡通",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4125,10 +3845,8 @@
     "duobianxingqiemianjianmo"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4154,10 +3872,8 @@
     "minecraft"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4183,10 +3899,8 @@
     "zhezhizhehenliti"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4211,10 +3925,8 @@
     "fencengzhidiaoliti"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4244,10 +3956,8 @@
     "stone statue"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4275,10 +3985,8 @@
     "partial wireframe 3d"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "材质特效与生成渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4305,10 +4013,8 @@
     "fenxingchengxushengcheng"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "材质特效与生成渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4335,10 +4041,8 @@
     "wallace and gromit"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4364,10 +4068,8 @@
     "zhenzhimaoxianliti"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4394,10 +4096,8 @@
     "yuyanjingtou"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -4424,10 +4124,8 @@
     "jiaochachongxi"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -4453,10 +4151,8 @@
     "piaobaipangluo"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -4483,10 +4179,8 @@
     "guangyun"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -4513,10 +4207,8 @@
     "kongbanyinshua"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -4544,10 +4236,8 @@
     "fuyinjizaodian"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -4577,10 +4267,8 @@
     "ps1 screenshot"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -4609,10 +4297,8 @@
     "playmobil"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -4638,10 +4324,8 @@
     "taiyangpengke"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "补写"
    ],
@@ -4668,10 +4352,8 @@
     "qianlafeierpai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [
     "补写"
    ],
@@ -4699,10 +4381,8 @@
     "manhuaxiang"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "美式漫画与图像小说",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "补写"
    ],
@@ -4732,10 +4412,8 @@
     "atompunk"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [
     "补写"
    ],
@@ -4767,10 +4445,8 @@
     "shoubanshoucangguangze"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "风格化3D卡通",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -4799,10 +4475,8 @@
     "tangjiaoyaguangwanju"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4828,10 +4502,8 @@
     "quanjuguangzhaoweibiaomian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4858,10 +4530,8 @@
     "chengxuhuafenghuabiaomian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4888,10 +4558,8 @@
     "katongcumiaobianxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "风格化3D卡通",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4918,10 +4586,8 @@
     "xingguizhangbaoguang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "长曝光与运动",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4948,10 +4614,8 @@
     "shuiliuwuhuazhangbaoguang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "长曝光与运动",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4978,10 +4642,8 @@
     "chedengguijiguangdai"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "长曝光与运动",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5006,10 +4668,8 @@
     "35 haomijiaopiankeli"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5035,10 +4695,8 @@
     "baolilaixiangzhibiankuang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5064,10 +4722,8 @@
     "heibaixinwenjishi"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5094,10 +4750,8 @@
     "yundongtuoyingmohu"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "长曝光与运动",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5124,10 +4778,8 @@
     "shuangchongbaoguangdieyin"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "暗房与古典工艺",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5154,10 +4806,8 @@
     "yinbandagaierzhaoxiang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "暗房与古典工艺",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5182,10 +4832,8 @@
     "lanshaiqingbanyinxiang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "暗房与古典工艺",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5212,10 +4860,8 @@
     "roujiaosanjingsheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5241,10 +4887,8 @@
     "jubuxiaosecha"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5270,10 +4914,8 @@
     "gaodongtaifanweihecheng"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5299,10 +4941,8 @@
     "kelizaodianshiyanyingxiang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5327,10 +4967,8 @@
     "shihuashense"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5356,10 +4994,8 @@
     "shuihenyunranchendian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5386,10 +5022,8 @@
     "toudieshuicaiboxi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5414,10 +5048,8 @@
     "ganbidiesekehua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5444,10 +5076,8 @@
     "carne griffiths"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5474,10 +5104,8 @@
     "pocaifeijian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5503,10 +5131,8 @@
     "songsankuanxixieyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5531,10 +5157,8 @@
     "shuicaiyumoxianhuiben"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水彩与透明系",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5560,10 +5184,8 @@
     "butoumingfenzhizhaoran"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水粉·丙烯·不透明媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5589,10 +5211,8 @@
     "bingxiliutiporan"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水粉·丙烯·不透明媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5618,10 +5238,8 @@
     "houtuguadaojili"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水粉·丙烯·不透明媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5647,10 +5265,8 @@
     "fencaigancazhiwen"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5677,10 +5293,8 @@
     "caiqianximipaixian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5706,10 +5320,8 @@
     "labicukelituca"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5733,10 +5345,8 @@
     "shuzishuicaipenjian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5761,10 +5371,8 @@
     "dansemocaiyunran"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5788,10 +5396,8 @@
     "shuzibichubanxieshihoutu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "半写实二次元·角色渲染",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5816,10 +5422,8 @@
     "suliaozhigankatongxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "三渲二",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5845,10 +5449,8 @@
     "western cel-shaded illustration"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "三渲二",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5873,10 +5475,8 @@
     "shouhuimuwentietu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "手绘贴图风格化3D",
    "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5901,10 +5501,8 @@
     "penqiangrouhuaguodu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5931,10 +5529,8 @@
     "hades"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5960,10 +5556,8 @@
     "weiliguangchenfenwei"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "暗黑与机甲",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -5990,10 +5584,8 @@
     "duobianxingjiegousheding"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "概念设定"
    ],
@@ -6021,10 +5613,8 @@
     "xiankuanglantusheding"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "概念设定"
    ],
@@ -6053,10 +5643,8 @@
     "linyucengdiekehua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6082,10 +5670,8 @@
     "jinboyunwenzhuangshi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6111,10 +5697,8 @@
     "juancaohuashiquxian"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6141,10 +5725,8 @@
     "siwangtaosehaibao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6170,10 +5752,8 @@
     "shiliangdanxiantubiao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6198,10 +5778,8 @@
     "sizhibianyuanpintie"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6228,10 +5806,8 @@
     "shizixiugewenbiankuang"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6254,10 +5830,8 @@
     "xiangsugedianxianse"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6282,10 +5856,8 @@
     "xiangsucuoweiguzhang"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6312,10 +5884,8 @@
     "nihongwanggehuanjing"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6343,10 +5913,8 @@
     "nihonghuiguangjiejing"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6372,10 +5940,8 @@
     "cidaizaodiansaomiaoxian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6401,10 +5967,8 @@
     "dianzhenmiduxiangqianhua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6427,10 +5991,8 @@
     "jinglingdianzhenzhenhua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6457,10 +6019,8 @@
     "shimopaixiansuxing"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6486,10 +6046,8 @@
     "tanfencamomingan"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6513,10 +6071,8 @@
     "zhimiangangbisuxie"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6542,10 +6098,8 @@
     "jiaochapaixianmogao"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6568,10 +6122,8 @@
     "xixiandieyabiji"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6598,10 +6150,8 @@
     "muwentubankehen"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6628,10 +6178,8 @@
     "diaobankexianbanhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6658,10 +6206,8 @@
     "wangdiankongbantaoyin"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6687,10 +6233,8 @@
     "lantuxixianshiyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6719,10 +6263,8 @@
     "scribble fine art"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "素描·速写·钢笔",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6748,10 +6290,8 @@
     "gongbifenranxize"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "中国水墨与工笔",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6778,10 +6318,8 @@
     "mubandaokemoxian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "日本传统·浮世绘与琳派",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6807,10 +6345,8 @@
     "jinbodisemuban"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "日本传统·浮世绘与琳派",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6835,10 +6371,8 @@
     "jianzhipintienianhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "细密·宗教·民间",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6863,10 +6397,8 @@
     "zhibenkuangwuyanliaoximihua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "细密·宗教·民间",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6892,10 +6424,8 @@
     "duichenmantuoluoxianwen"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "细密·宗教·民间",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6922,10 +6452,8 @@
     "huinishibihualiehen"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6952,10 +6480,8 @@
     "baluoketiandingshibihua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -6988,10 +6514,8 @@
     "xueyuanmubanyouhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [
     {
@@ -7023,10 +6547,8 @@
     "jinbonijinshouchaoben"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7055,10 +6577,8 @@
     "huwaibichuyoucai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7091,10 +6611,8 @@
     "yeshoupaipingtu"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7129,10 +6647,8 @@
     "biaoxianzhuyicubi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7164,10 +6680,8 @@
     "disaxingdonghuihua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7197,10 +6711,8 @@
     "jijianzhuyisekuai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7231,10 +6743,8 @@
     "oupuyishushicuojue"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7259,10 +6769,8 @@
     "zhipiancengdiejianying"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7288,10 +6796,8 @@
     "sizhihunhemeijiepintie"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7318,10 +6824,8 @@
     "qiantiaocaisebolichuang"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "陶瓷·玻璃·雕刻",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7347,10 +6851,8 @@
     "suishimasaikepinxiang"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "陶瓷·玻璃·雕刻",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7384,10 +6886,8 @@
     "colored glaze ceramic"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "陶瓷·玻璃·雕刻",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7414,10 +6914,8 @@
     "rongxiancixiuzhenjiao"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7444,10 +6942,8 @@
     "muwenfudiaozaoke"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "陶瓷·玻璃·雕刻",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7473,10 +6969,8 @@
     "maozhandinggewanou"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7502,10 +6996,8 @@
     "baohaosiyuansejihe"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7534,10 +7026,8 @@
     "camille walala"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7566,10 +7056,8 @@
     "crayola colored-book"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7596,10 +7084,8 @@
     "yuanrunsanweijixiangwu"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7623,10 +7109,8 @@
     "shouhuidianzhenbichu"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7652,10 +7136,8 @@
     "mojianchanyishuimo"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "日本传统·浮世绘与琳派",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7683,10 +7165,8 @@
     "gold leaf screen painting"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "日本传统·浮世绘与琳派",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7711,10 +7191,8 @@
     "cengdiehuihaoshuji"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "中国水墨与工笔",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7741,10 +7219,8 @@
     "jijianliubaishuji"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "中国水墨与工笔",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7768,10 +7244,8 @@
     "dongyazhibenshuimo"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "细密·宗教·民间",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7796,10 +7270,8 @@
     "jishifengsuyouhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7827,10 +7299,8 @@
     "bernie wrightson gothic"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7858,10 +7328,8 @@
     "salvador dali"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7890,10 +7358,8 @@
     "zhiwuyibianchaoxianshi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7918,10 +7384,8 @@
     "jihezhezhidiaosu"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7950,10 +7414,8 @@
     "cardboard craft"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7980,10 +7442,8 @@
     "peter lindbergh"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8010,10 +7470,8 @@
     "weijutexiesheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8040,10 +7498,8 @@
     "xingkongtianwensheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8070,10 +7526,8 @@
     "hongwaisheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8101,10 +7555,8 @@
     "louguangwanjuxiangji"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8131,10 +7583,8 @@
     "gaosuningguyundong"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "长曝光与运动",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8162,10 +7612,8 @@
     "fuguCCDshumazhichu"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8193,10 +7641,8 @@
     "swiss style"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -8222,10 +7668,8 @@
     "Frutiger Aeroguangzeziranfeng"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [
     "补写"
    ],
@@ -8252,10 +7696,8 @@
     "Y2Kgeseshuzifeng"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [
     "补写"
    ],
@@ -8282,10 +7724,8 @@
     "cuyezhuyihaibao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -8312,10 +7752,8 @@
     "ruantaoniantu3Dxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "材质特效与生成渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -8342,10 +7780,8 @@
     "yetaigejinshuxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "材质特效与生成渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -8372,10 +7808,8 @@
     "bolinitai3Dxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "材质特效与生成渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -8401,10 +7835,8 @@
     "dancaitanpeila"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [
     "补写"
    ],
@@ -8433,10 +7865,8 @@
     "qinglvshanshui"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "日本传统·浮世绘与琳派",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [
     "补写"
    ],
@@ -8463,10 +7893,8 @@
     "laranwenyang"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "纸艺·拼贴·织物",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [
     "补写"
    ],
@@ -8494,10 +7922,8 @@
     "qiqiqihua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "陶瓷·玻璃·雕刻",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "tags": [
     "补写"
    ],
@@ -8537,10 +7963,8 @@
     "shouhuiziranzhigan"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "剧场动画与背景光感",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "补写"
    ],
@@ -8584,10 +8008,8 @@
     "aleksi briclot and sparth"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "补写"
    ],
@@ -8614,10 +8036,8 @@
     "brassai night photography"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "题材摄影",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8644,10 +8064,8 @@
     "brett weston photography"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "题材摄影",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8674,10 +8092,8 @@
     "meishishangyejingwusheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "题材摄影",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8703,10 +8119,8 @@
     "gongyejishisheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "题材摄影",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8733,10 +8147,8 @@
     "yizhouweisuomoxinggan"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8763,10 +8175,8 @@
     "gaodiaopengpaisheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8793,10 +8203,8 @@
     "hitchcockian photo"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "人像与棚拍光",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8823,10 +8231,8 @@
     "shuangsediaochongxianfang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "暗房与古典工艺",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8853,10 +8259,8 @@
     "guoqijiaopianpianse"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "胶片与颗粒",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8883,10 +8287,8 @@
     "danbaigudianxiangzhi"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "暗房与古典工艺",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8912,10 +8314,8 @@
     "hangpaifukansheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8941,10 +8341,8 @@
     "shuixiasheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -8970,10 +8368,8 @@
     "zhangjiaokongjianyasuosheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -9000,10 +8396,8 @@
     "zhaohefugudianyinghaibao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -9030,10 +8424,8 @@
     "gouchengzhuyixuanchuanhaibao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -9059,10 +8451,8 @@
     "zhizhikelibianpingchahua"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -9088,10 +8478,8 @@
     "chengshiliuxingfengmianchahua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [
     "补写"
    ],
@@ -9117,10 +8505,8 @@
     "masaikexiangsuxiaoxiang"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "像素艺术",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [
     "补写"
    ],
@@ -9147,10 +8533,8 @@
     "fugudiannaozhongduanjiemian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "复古数字与故障美学",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "tags": [
     "补写"
    ],
@@ -9177,10 +8561,8 @@
     "wufengjihewenyang"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "装饰艺术与平面构成",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -9206,10 +8588,8 @@
     "bianjigainianchahua"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "family": "海报·矢量·绘本图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "tags": [
     "补写"
    ],
@@ -9238,10 +8618,8 @@
     "ultrarealism"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "数字绘画与概念设定",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "tags": [
     "补写"
    ],
@@ -9268,10 +8646,8 @@
     "dengjufangjian3Dchangjing"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -9297,10 +8673,8 @@
     "shouyoufenggehuadimoxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "低多边形·等距·体素",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -9327,10 +8701,8 @@
     "chanpinbaozhajiegouxuanran"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -9357,10 +8729,8 @@
     "3Ddayincengwencaizhi"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "写实PBR与产品渲染",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -9386,10 +8756,8 @@
     "litishuweisuochangjing"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -9416,10 +8784,8 @@
     "coraline stop-motion"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "family": "微缩·雕塑·数字立体物",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "tags": [
     "补写"
    ],
@@ -9445,10 +8811,8 @@
     "youhuabanghoutu"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "色粉·彩铅·干媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [
     "补写"
    ],
@@ -9478,10 +8842,8 @@
     "penqibihuatuya"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "水粉·丙烯·不透明媒材",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [
     "补写"
    ],
@@ -9508,10 +8870,8 @@
     "dunhuangbihuakuangwuse"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "细密·宗教·民间",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "tags": [
     "补写"
    ],
@@ -9543,8 +8903,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9575,8 +8933,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C1 · 东方传统",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9605,8 +8961,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C1 · 东方传统",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9636,8 +8990,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C4 · 手工实物",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9666,8 +9018,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C4 · 手工实物",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9696,8 +9046,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C4 · 手工实物",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9727,8 +9075,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "摄影影像",
-   "sub_label": "摄影影像",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9757,8 +9103,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "摄影影像",
-   "sub_label": "摄影影像",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9788,8 +9132,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9818,8 +9160,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9848,8 +9188,6 @@
    "tags": [
     "补写"
    ],
-   "branch_label": "传统绘画与手作",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "项目补写",
    "variants": [],
    "visual_zh": {
@@ -9877,9 +9215,7 @@
     "xianxianguansaomiaoxian"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9907,9 +9243,7 @@
     "ludaiuliehua"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9936,9 +9270,7 @@
     "shujumoshisuozhen"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9966,9 +9298,7 @@
     "zifuhuawangge"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9996,9 +9326,7 @@
     "danbitecucidong"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10026,9 +9354,7 @@
     "honglanliti"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A3",
-   "sub_label": "A3 · 3D 虚拟与渲染",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10055,9 +9381,7 @@
     "duochongbaoguang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10084,9 +9408,7 @@
     "chaoguangjiaotoushi"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10112,9 +9434,7 @@
     "zhenkongsheying"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10141,9 +9461,7 @@
     "bojinyinxiang"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10169,9 +9487,7 @@
     "huayisheyingroujiao"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10197,9 +9513,7 @@
     "fenggezhuyilachang"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10226,9 +9540,7 @@
     "getejitanhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10254,9 +9566,7 @@
     "xinbanhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C1",
-   "sub_label": "C1 · 东方传统",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10283,9 +9593,7 @@
     "dadapintie"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10313,9 +9621,7 @@
     "surenyishu"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10340,9 +9646,7 @@
     "hadexunhehuapai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10368,9 +9672,7 @@
     "guangliangpai"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10396,9 +9698,7 @@
     "xiangzhengzhuyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10425,9 +9725,7 @@
     "ribenzhuyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10454,9 +9752,7 @@
     "sediaozhuyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10482,9 +9778,7 @@
     "gongyimeishuyundong"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10511,9 +9805,7 @@
     "fenggepaiwangge"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10542,9 +9834,7 @@
     "alex grey"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10571,10 +9861,8 @@
     "shehuizhuyixianshizhuyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "现代艺术运动",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -10600,9 +9888,7 @@
     "bopuchaoshixian"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "family": "现代艺术运动",
    "tags": [
     "补写"
@@ -10629,9 +9915,7 @@
     "keluawasonzhuyi"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "family": "现代艺术运动",
    "tags": [
     "补写"
@@ -10662,9 +9946,7 @@
     "clamp"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10691,9 +9973,7 @@
     "jinshanliewen"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C4",
-   "sub_label": "C4 · 手工实物",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10720,9 +10000,7 @@
     "mipuwufeng"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10749,9 +10027,7 @@
     "denggaoxian"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10778,9 +10054,7 @@
     "fukongjianchahua"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10808,9 +10082,7 @@
     "jiankongshijiao"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10837,9 +10109,7 @@
     "kedakeluo"
    ],
    "branch": "B",
-   "branch_label": "摄影影像",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10867,9 +10137,7 @@
     "shibanhua"
    ],
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10897,9 +10165,7 @@
     "octopath traveler hd-2d"
    ],
    "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
    "sub_id": "A4",
-   "sub_label": "A4 · 数字原生（像素/故障/复古）",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10926,9 +10192,7 @@
     "heiguangyingguang"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10954,9 +10218,7 @@
     "bianpingqiye"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "family": "海报·矢量·绘本图形",
    "tags": [
     "补写"
@@ -10986,9 +10248,7 @@
     "fulunvlanghaibao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "family": "海报·矢量·绘本图形",
    "tags": [
     "补写"
@@ -11016,9 +10276,7 @@
     "giallohaibao"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "family": "海报·矢量·绘本图形",
    "tags": [
     "补写"
@@ -11046,9 +10304,7 @@
     "wenshenshanguangtu"
    ],
    "branch": "D",
-   "branch_label": "D 平面装饰与图形",
    "sub_id": "D1",
-   "sub_label": "D1 · 平面装饰与图形传达",
    "family": "海报·矢量·绘本图形",
    "tags": [
     "补写"
@@ -11063,10 +10319,8 @@
   },
   {
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "版画与印刷",
    "sub_id": "C3",
-   "sub_label": "C3 · 媒材技法",
    "tags": [
     "补写"
    ],
@@ -11092,10 +10346,8 @@
   },
   {
    "branch": "C",
-   "branch_label": "传统绘画与手作",
    "family": "古典油画与学院",
    "sub_id": "C2",
-   "sub_label": "C2 · 西方古典与近现代",
    "tags": [
     "补写"
    ],
@@ -11121,10 +10373,8 @@
   },
   {
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -11150,10 +10400,8 @@
   },
   {
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],
@@ -11180,10 +10428,8 @@
   },
   {
    "branch": "B",
-   "branch_label": "摄影影像",
    "family": "纪实·时尚·光学实验",
    "sub_id": "B",
-   "sub_label": "摄影影像",
    "tags": [
     "补写"
    ],

@@ -20,11 +20,11 @@ print("修饰悬空 from_family:", len(bad_mod)); [print("  ", x) for x in bad_m
 print("标签悬空 from_family:", len(bad_tag)); [print("  ", x) for x in bad_tag[:8]]
 print("标签 from_family 取值分布:", collections.Counter(t.get('from_family') for t in tags).most_common(8))
 
-print("\n== 2. 条目 branch_label / sub_label 与 taxonomy 是否一致 ==")
-stale_bl = [(e['id'], e['branch_label']) for e in entries if e['branch_label'] != branch_labels[e['branch']]]
-stale_sl = [(e['id'], e['sub_label']) for e in entries if e['sub_label'] != subs[e['sub_id']]['label']]
-print("branch_label 不一致:", len(stale_bl), stale_bl[:3])
-print("sub_label 不一致:", len(stale_sl), stale_sl[:3])
+print("\n== 2. 标签单一真相源（条目只存 id，标签由 taxonomy 派生；计数不入源文件） ==")
+stored = [e['id'] for e in entries if 'branch_label' in e or 'sub_label' in e]
+print("仍自带 branch_label/sub_label 的条目（应为 0）:", len(stored), stored[:3])
+src_counts = sum(1 for b in tax['branches'] if 'count' in b) + sum(1 for b in tax['branches'] for sg in b.get('subgroups',[]) if 'count' in sg or any('count' in f for f in sg.get('families',[])))
+print("taxonomy 源文件内残留 count（应为 0）:", src_counts)
 
 print("\n== 3. variant_archive 完整性 ==")
 entry_ids = {e['id'] for e in entries}
