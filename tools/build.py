@@ -300,34 +300,28 @@ def build_schema():
     }
 
 def build_presets(data):
-    """生成器可直接吃的预设：每条风格一段可复制短语 + 各平台的组装模板。
+    """生成器模板：只给「怎么拼」，不重复 `styles.json` 里已有的内容。
 
-    这里只给「短语 + 模板」，不给具体模型参数（步数、CFG、采样器在不同模型上差异太大，
-    编出来的数字会误导人）。模板里的 {} 由调用方替换。
+    每条风格的短语本来就在 `styles.json` 的 `texture_phrase_en` 里，再抄一份到 presets
+    只会制造第二个真相源（和 240 KB 冗余），所以这里只保留约定与模板。
+    也不给具体模型参数（步数、CFG、采样器在不同模型上差异太大，编出来的数字会误导人）。
     """
-    styles = {}
-    for e in data.get("entries", []):
-        styles[e["id"]] = {
-            "name_zh": e["name_zh"], "name_en": e["name_en"], "family": e["family"], "branch": e["branch"],
-            "positive": f"{e['name_zh']}（{e['name_en']}）, {e['texture_phrase_en']}",
-            "phrase": e["texture_phrase_en"],
-            "aliases": e.get("aliases", []),
-            "tags": e.get("tags", []),
-        }
-    mods = {m["id"]: {"name_zh": m["name_zh"], "name_en": m["name_en"], "group": m.get("group"),
-                      "phrase": m["texture_phrase_en"]} for m in data.get("modifiers", [])}
     return {
         "version": VERSION,
-        "note": "只提供短语与模板，不含模型参数；不同模型对同一短语的反应差异很大，参数请自行标定。",
+        "note": "只提供拼接约定与模板，不含模型参数；短语请从 styles.json 的 texture_phrase_en 取。",
+        "convention": {
+            "positive": "subject, {name_en}, {texture_phrase_en}, {modifier phrases}",
+            "why": "画风短语描述的是画面特征（线、色、光、质感），不含主体；主体放最前面，风格放中间，修饰放最后。",
+            "negative": "low quality, blurry, watermark（本项目不提供逐风格的负向词）",
+        },
         "templates": {
             "generic": {"positive": "{subject}, {style}, {modifiers}", "negative": "low quality, blurry, watermark"},
             "midjourney": {"positive": "{subject}, {style}, {modifiers} --style raw", "negative": "{subject}, {style}, {modifiers} --no low quality, watermark"},
             "stable_diffusion": {"positive": "{subject}, {style}, {modifiers}", "negative": "{negative_extra}, lowres, bad anatomy, watermark"},
             "comfyui": {"positive": "{subject}, {style}, {modifiers}", "negative": "lowres, watermark",
-                        "hint": "把 style 段接在正向提示词的末尾，权重 1.0；需要更强时用 (style:1.2)。"},
+                        "hint": "style 段接在正向提示词末尾，权重 1.0；需要更强时用 (style:1.2)。"},
         },
-        "styles": styles,
-        "modifiers": mods,
+        "modifier_groups": sorted({m.get("group", "光影色调") for m in data.get("modifiers", [])}),
     }
 
 def export_dataset(payload, data):

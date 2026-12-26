@@ -7,18 +7,18 @@
 
 | 项 | 数值 | 复现命令 |
 |---|---|---|
-| 条目 / 家族 | 352 / 43 | `python3 tools/build.py --check` |
-| 大类分布 | A 162 · B 54 · C 112 · D 24 | 同上 |
+| 条目 / 家族 | 362 / 43 | `python3 tools/build.py --check` |
+| 大类分布 | A 164 · B 56 · C 114 · D 28 | 同上 |
 | 修饰 / 题材标签 | 67 / 73 | 同上 |
 | 变体别名 / 变体档案 | 76 / 77 | `python3 tests/smoke.py` |
 | 来源（条目） | 常识补全 142 · MegaStyle 筛选改写 110 · 项目补写 75 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
-| 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 86 / 88（97.7%） | `python3 tests/coverage_probe.py` |
-| 独立广度检查（clio 414 个风格名称，仅名称） | 165 / 414 按词元粗匹配（40%），其余需人工分类 | `python3 tests/independent_coverage.py` |
-| 搜索基准 | 111 / 111（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
-| 参考图 | 142 / 352 条目有图：公有领域原作 93 · clio 渲染 45 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
+| 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 88 / 88（100%） | `python3 tests/coverage_probe.py` |
+| 独立广度检查（clio 414 个风格名称，仅名称） | 181 / 414 按词元粗匹配（44%），其余需人工分类 | `python3 tests/independent_coverage.py` |
+| 搜索基准 | 128 / 128（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 参考图 | 143 / 362 条目有图：公有领域原作 94 · clio 渲染 45 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
 | 原作缓存体积 | `img/` 93 个 WebP（400px q72）共 1.2 MB，平均 13 KB/张 | `du -sh img` |
-| 搜索零结果率（332 条基准） | 36% → 17%（中英混输 28% → 11%，错字 50% → 0%，clio 长句描述 90% → 48%） | `python3 ../audit2/bench_new.py`（脚本在仓库外） |
+| 搜索零结果率（332 条基准） | 36% → 16%（英文 25%→11%，中文 22%→7%，中英混输 28%→11%，错字 50%→0%，clio 长句 90%→48%） | `python3 ../audit2/bench_new.py`（脚本在仓库外） |
 | 检索耗时 | 平均 4.7 ms/次（最好 0.6 ms，最差 20 ms/多词模糊扩展） | 同上，`runQuery` ×50 取均值 |
 | 测试总量 | smoke 21 · dataset 16 · mcp 12 · UI 31 · 搜索用例 111 | `tests/` |
 | 浏览器检查 | UI 31 / 31；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
@@ -34,6 +34,8 @@
 | P0-1′ | 检索重做：字段加权 BM25（8 字段，名称权重 4.0）+ 中文二元组（不分词）+ 同义词降权扩展（×0.45）+ 拼音子串命中 + 编辑距离兜底 + 覆盖率加成；结果按家族相关度排序，不再按 A/B/C/D 目录序；零结果时自动降级为「部分命中」 | 332 条基准零结果率 36% → 17%；`browser_search_cases.py` 仍 78/78；单次 4.7 ms | 
 | P2-2′ | 许可流：网页详情给 125 项受限记录加红色「许可受限」标记；数据集每条记录带 `commercial_ok`，顶层出 `restricted_ids` / `restricted_counts`；构建同时导出 `dataset/styles-commercial.json`（242 风格 + 60 修饰，零受限记录），两份文件用同一份 schema 校验 | `tests/test_dataset.py` 12 项全绿；实测受限条目详情页可见标记 |
 | P2-1′ | 数据集发布：`tools/build.py` 导出 `dataset/`（styles + schema + presets + commercial）、零依赖 MCP server（5 工具）、CI 增两步（dataset / MCP） | `tests/test_dataset.py`、`tests/test_mcp.py` 全绿；MCP 实测 initialize/tools/list/5 个工具返回正常 |
+| P6′ | 数据集去重：`presets.json` 从 246 KB 收到 1.2 KB——不再逐条抄 `texture_phrase_en`（那是第二个真相源），只保留拼接约定与 4 套平台模板 | `tests/test_dataset.py` 断言 presets < 8 KB 且含四个平台；有图 143/362，原作 94 |
+| P5′ | 开纯手写条目的口子：新增 10 条无可核对公共领域图、但确实存在且常用的风格（少女漫画、金缮、密铺、等高线线描、负空间、监控视角、柯达克罗姆、石版画、像素立体景深、黑光荧光海报），搜索用例 111 → 128 | `--check` 362/67/73/77/77，128/128 通过；石版画补到原作 1926.140.6 |
 | P4′ | 新条目配图 + 覆盖率复测：11 条新条目补上原作（哈德逊河 2011.43、光亮派 2004.35、色调主义 1956.578、象征主义 1928.8、达达 2026.37、风格主义 1994.4、铂金印相 1987.26、画意摄影 1985.203、哥特祭坛画 1929.920、素人艺术 1949.186、工艺美术运动 1937.699），逐张目视核对；有图 131 → 142 | 见 `audit2/sheets/v4_new11.png` |
 | P4″ | 检索精度：家族/子类名改为只加分、不单独构成命中（旧实现会把整族拖出来） | 搜「故障」24→2 条、「像素」24→4、「数字」49→10、「摄影」54→21、「漫画」15→11；88 个探针词 86→88 全中；111/111 用例仍全绿 |
 | P3′ | 瘦身：一次性生产链脚本归档到 `research/`（新增 `research/README.md`），`scripts/` 只留在用的图源脚本；`git gc --prune=now` 后 `.git` 6.7 MB → 2.5 MB | `du -sh .git`；文档与脚本 docstring 路径同步 |

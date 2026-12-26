@@ -9,17 +9,17 @@
   "attribution": "Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）"
  },
  "counts": {
-  "entries": 242,
+  "entries": 252,
   "modifiers": 60,
   "content_tags": 73,
   "variant_aliases": 77,
   "variant_archive": 77
  },
  "by_branch": {
-  "A": 162,
-  "B": 54,
-  "C": 112,
-  "D": 24
+  "A": 164,
+  "B": 56,
+  "C": 114,
+  "D": 28
  },
  "taxonomy": {
   "branches": [
@@ -66,7 +66,7 @@
      },
      {
       "name": "手绘媒材二次元",
-      "count": 6
+      "count": 7
      },
      {
       "name": "卡通动画",
@@ -118,15 +118,15 @@
      },
      {
       "name": "像素艺术",
-      "count": 8
+      "count": 9
      }
     ],
-    "count": 162,
+    "count": 164,
     "subgroups": [
      {
       "id": "A1",
       "label": "A1 · 2D 虚拟绘画",
-      "count": 84,
+      "count": 85,
       "families": [
        {
         "name": "数字绘画与概念设定",
@@ -166,7 +166,7 @@
        },
        {
         "name": "手绘媒材二次元",
-        "count": 6
+        "count": 7
        },
        {
         "name": "卡通动画",
@@ -231,7 +231,7 @@
      {
       "id": "A4",
       "label": "A4 · 数字原生（像素/故障/复古）",
-      "count": 24,
+      "count": 25,
       "families": [
        {
         "name": "复古数字与故障美学",
@@ -239,7 +239,7 @@
        },
        {
         "name": "像素艺术",
-        "count": 8
+        "count": 9
        }
       ]
      }
@@ -256,7 +256,7 @@
      },
      {
       "name": "胶片与颗粒",
-      "count": 12
+      "count": 13
      },
      {
       "name": "人像与棚拍光",
@@ -272,15 +272,15 @@
      },
      {
       "name": "题材摄影",
-      "count": 4
+      "count": 5
      }
     ],
-    "count": 54,
+    "count": 56,
     "subgroups": [
      {
       "id": "B",
       "label": "摄影影像",
-      "count": 54,
+      "count": 56,
       "families": [
        {
         "name": "纪实·时尚·光学实验",
@@ -288,7 +288,7 @@
        },
        {
         "name": "胶片与颗粒",
-        "count": 12
+        "count": 13
        },
        {
         "name": "人像与棚拍光",
@@ -304,7 +304,7 @@
        },
        {
         "name": "题材摄影",
-        "count": 4
+        "count": 5
        }
       ]
      }
@@ -349,7 +349,7 @@
      },
      {
       "name": "版画与印刷",
-      "count": 6
+      "count": 7
      },
      {
       "name": "水粉·丙烯·不透明媒材",
@@ -361,10 +361,10 @@
      },
      {
       "name": "陶瓷·玻璃·雕刻",
-      "count": 7
+      "count": 8
      }
     ],
-    "count": 112,
+    "count": 114,
     "subgroups": [
      {
       "id": "C1",
@@ -403,7 +403,7 @@
      {
       "id": "C3",
       "label": "C3 · 媒材技法",
-      "count": 36,
+      "count": 37,
       "families": [
        {
         "name": "水彩与透明系",
@@ -419,7 +419,7 @@
        },
        {
         "name": "版画与印刷",
-        "count": 6
+        "count": 7
        },
        {
         "name": "水粉·丙烯·不透明媒材",
@@ -430,7 +430,7 @@
      {
       "id": "C4",
       "label": "C4 · 手工实物",
-      "count": 19,
+      "count": 20,
       "families": [
        {
         "name": "纸艺·拼贴·织物",
@@ -438,7 +438,7 @@
        },
        {
         "name": "陶瓷·玻璃·雕刻",
-        "count": 7
+        "count": 8
        }
       ]
      }
@@ -451,27 +451,27 @@
     "families": [
      {
       "name": "装饰艺术与平面构成",
-      "count": 14
+      "count": 15
      },
      {
       "name": "海报·矢量·绘本图形",
-      "count": 10
+      "count": 13
      }
     ],
-    "count": 24,
+    "count": 28,
     "subgroups": [
      {
       "id": "D1",
       "label": "D1 · 平面装饰与图形传达",
-      "count": 24,
+      "count": 28,
       "families": [
        {
         "name": "装饰艺术与平面构成",
-        "count": 14
+        "count": 15
        },
        {
         "name": "海报·矢量·绘本图形",
-        "count": 10
+        "count": 13
        }
       ]
      }
@@ -3936,7 +3936,9 @@
     "动作条漫",
     "速度线韩漫",
     "manhwa action",
-    "hanmansuduxiandongzuo"
+    "hanmansuduxiandongzuo",
+    "ultradetailed manhwa",
+    "韩漫精描"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -4191,7 +4193,10 @@
     "ligne claire",
     "清晰线条漫画",
     "clear line comic",
-    "qingxianmanhua"
+    "qingxianmanhua",
+    "bande dessinée",
+    "欧漫",
+    "franco-belgian comic"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -8166,6 +8171,308 @@
     "色彩": "厚实暖调红棕",
     "光线": "明亮正面光",
     "质感": "油画厚涂加宣传画平涂"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "shojo-manga-illustration",
+   "name_zh": "少女漫画精描",
+   "name_en": "shojo manga illustration",
+   "family": "手绘媒材二次元",
+   "impression_zh": "眼睛大得占半张脸，里面塞满星芒与高光，头发画成一束束透亮的丝，背景贴满网点、花瓣与心形，情绪全靠装饰堆出来。",
+   "texture_phrase_en": "oversized sparkling eyes with layered highlights, strand-by-strand glossy hair, screentone flowers and sparkles, delicate thin linework",
+   "aliases": [
+    "少女漫",
+    "少女漫画",
+    "shojo",
+    "shoujo",
+    "sparkly shojo",
+    "shaonvmanhua"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A1",
+   "sub_label": "A1 · 2D 虚拟绘画",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "人物特写偏上半身",
+    "色彩": "粉紫柔彩加网点灰",
+    "光线": "柔和高光星芒",
+    "质感": "网点纸与细线"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "kintsugi-repair-art",
+   "name_zh": "金缮裂纹描金",
+   "name_en": "kintsugi ceramic repair",
+   "family": "陶瓷·玻璃·雕刻",
+   "impression_zh": "器物碎过的裂痕被金粉一条条描出来，裂纹像河流分叉，完好处的釉色反而退到背景里。",
+   "texture_phrase_en": "gold lacquer crack lines, visible repaired seams, matte ceramic glaze, gold dust veins on broken surface",
+   "aliases": [
+    "金缮",
+    "金継",
+    "描金修复",
+    "kintsugi",
+    "golden repair",
+    "jinshanliewen"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C4",
+   "sub_label": "C4 · 手工实物",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "裂纹走线主导画面",
+    "色彩": "哑光釉色加金线",
+    "光线": "侧光显出金面反射",
+    "质感": "釉面与金粉颗粒"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "tessellation-pattern-art",
+   "name_zh": "密铺无缝纹样",
+   "name_en": "tessellation pattern art",
+   "family": "装饰艺术与平面构成",
+   "impression_zh": "同一块形状反复翻转拼接，缝隙严丝合缝，远看是一整片图案，近看每个单元都不重叠也不留空。",
+   "texture_phrase_en": "interlocking repeated tiles, seamless edge-to-edge tessellation, geometric repetition, no gaps",
+   "aliases": [
+    "密铺",
+    "无缝拼接纹样",
+    "艾舍尔式密铺",
+    "tessellation",
+    "escher pattern",
+    "mipuwufeng"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "单元反复翻转拼接",
+    "色彩": "两到三色交替",
+    "光线": "平光无影",
+    "质感": "硬边平涂"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "topographic-contour-lines",
+   "name_zh": "等高线线描",
+   "name_en": "topographic contour linework",
+   "family": "海报·矢量·绘本图形",
+   "impression_zh": "整个画面由一圈套一圈的等距线条构成，线条起伏暗示地形或形体，颜色只有底色和线色两层。",
+   "texture_phrase_en": "evenly spaced contour lines, nested elevation curves, minimal two-color line art, map-like geometry",
+   "aliases": [
+    "等高线",
+    "地形线描",
+    "等距曲线",
+    "topographic",
+    "contour lines",
+    "denggaoxian"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "同心曲线铺满",
+    "色彩": "双色线面",
+    "光线": "无光平面",
+    "质感": "等宽细线"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "negative-space-illustration",
+   "name_zh": "负空间插画",
+   "name_en": "negative space illustration",
+   "family": "海报·矢量·绘本图形",
+   "impression_zh": "真正的图藏在留白里：看得见的是背景或阴影，第二眼才从空隙里认出人形或动物。",
+   "texture_phrase_en": "figure hidden in negative space, high contrast silhouette, minimal shapes, dual reading composition",
+   "aliases": [
+    "负空间",
+    "留白构形",
+    "双重影像",
+    "negative space",
+    "figure ground illusion",
+    "fukongjianchahua"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "留白构成主体",
+    "色彩": "高反差双色",
+    "光线": "平光剪影",
+    "质感": "极简平涂"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "cctv-surveillance-still",
+   "name_zh": "监控摄像头视角",
+   "name_en": "CCTV surveillance still",
+   "family": "题材摄影",
+   "impression_zh": "高角度俯拍、广角畸变，画面糊且偏绿，角落压着时间码与「CAM 03」字样，人物像被记录而不是被拍摄。",
+   "texture_phrase_en": "high angle wide lens distortion, grainy low bitrate video, greenish cast, timestamp overlay, surveillance framing",
+   "aliases": [
+    "监控画面",
+    "摄像头视角",
+    "安防录像",
+    "cctv",
+    "surveillance camera",
+    "security cam",
+    "jiankongshijiao"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "高处俯拍广角",
+    "色彩": "偏绿低饱和",
+    "光线": "夜间红外或均匀顶光",
+    "质感": "低码率噪点"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "kodachrome-film-look",
+   "name_zh": "柯达克罗姆色彩",
+   "name_en": "kodachrome film color",
+   "family": "胶片与颗粒",
+   "impression_zh": "红与黄厚得像颜料，蓝绿沉下去，暗部带一点棕紫，整体锐利干净、颗粒细而不脏。",
+   "texture_phrase_en": "rich reds and yellows, deep desaturated blues, warm shadows, fine grain, slide film clarity",
+   "aliases": [
+    "柯达克罗姆",
+    "柯达彩色反转片",
+    "kodachrome",
+    "slide film",
+    "kodak color",
+    "kedakeluo"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "日常纪实取景",
+    "色彩": "红黄厚重蓝绿沉",
+    "光线": "晴天直射光",
+    "质感": "细颗粒反转片"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "lithograph-print",
+   "name_zh": "石版画颗粒",
+   "name_en": "lithograph print",
+   "family": "版画与印刷",
+   "impression_zh": "笔触是蜡笔般的软颗粒，色块平而通透，纸面有细密砂目，多层套色处叠出微微的浑厚。",
+   "texture_phrase_en": "crayon-like lithographic grain, flat translucent ink layers, stone texture, soft edges from plate",
+   "aliases": [
+    "石版画",
+    "石印",
+    "平版印刷",
+    "lithograph",
+    "lithography",
+    "modern lithograph",
+    "shibanhua"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C3",
+   "sub_label": "C3 · 媒材技法",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "平涂色块分明",
+    "色彩": "套色通透偏灰",
+    "光线": "无光平印",
+    "质感": "石面砂目颗粒"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "hd2d-pixel-depth",
+   "name_zh": "像素立体景深",
+   "name_en": "HD-2D pixel depth",
+   "family": "像素艺术",
+   "impression_zh": "人物是清晰的像素点阵，脚下一整片立体场景却带着景深与体积光，像老游戏被塞进了现代引擎。",
+   "texture_phrase_en": "crisp pixel sprite characters in a 3D diorama scene, depth of field, volumetric light, tilt shift",
+   "aliases": [
+    "HD-2D",
+    "像素景深",
+    "2D像素立体场景",
+    "hd2d",
+    "pixel diorama",
+    "xiangsulitijingshen"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A4",
+   "sub_label": "A4 · 数字原生（像素/故障/复古）",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "像素角色加立体场景",
+    "色彩": "饱和像素色配柔光",
+    "光线": "体积光与移轴景深",
+    "质感": "点阵角色加次表面场景"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "blacklight-uv-poster",
+   "name_zh": "黑光荧光海报",
+   "name_en": "blacklight UV poster",
+   "family": "海报·矢量·绘本图形",
+   "impression_zh": "背景近黑，图案是荧光粉、荧光绿与电紫，物体边缘一圈发光晕，像在黑光灯下才显形。",
+   "texture_phrase_en": "black background, fluorescent magenta green violet, glowing edge halo, UV reactive ink, psychedelic poster shapes",
+   "aliases": [
+    "黑光海报",
+    "荧光紫外",
+    "blacklight",
+    "uv poster",
+    "fluorescent glow",
+    "heiguangyingguang"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "黑底上发光图形",
+    "色彩": "荧光粉绿电紫",
+    "光线": "自发光边缘晕",
+    "质感": "丝印荧光墨"
    },
    "commercial_ok": true
   }

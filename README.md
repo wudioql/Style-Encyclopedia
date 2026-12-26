@@ -2,7 +2,7 @@
 
 按分类钻取画风、看中文印象确认、一键复制英文提示词的检索工具。面向 AI 图片生成的使用场景：找到对的画风，复制其英文风格描述，粘贴到你自己的生成工具里即可。
 
-Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，经人工筛选、改写与补全形成（每条数据带来源标记，详情页可查）：条目中 110 条源自 MegaStyle 候选筛选改写（许可受限，见下文「许可」）、167 条为常识补全、75 条为项目补写。完整来源逻辑见 [`docs/provenance.md`](docs/provenance.md)。
+Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，经人工筛选、改写与补全形成（每条数据带来源标记，详情页可查）：条目中 110 条源自 MegaStyle 候选筛选改写（许可受限，见下文「许可」）、177 条为常识补全、75 条为项目补写。完整来源逻辑见 [`docs/provenance.md`](docs/provenance.md)。
 
 ## 快速开始
 
@@ -19,7 +19,7 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 
 ## 分类骨架
 
-四级结构：大类 → 子类 → 家族 → 条目。当前共 **352 条风格条目、43 个家族**，另有 67 项可叠加修饰、73 个题材标签、77 个已折叠变体别名（全文档案 77 条）。
+四级结构：大类 → 子类 → 家族 → 条目。当前共 **362 条风格条目、43 个家族**，另有 67 项可叠加修饰、73 个题材标签、77 个已折叠变体别名（全文档案 77 条）。
 
 | 大类 | 子类 | 条数 | 家族 |
 |---|---|---:|---|
@@ -99,7 +99,7 @@ tools/template.html             页面模板（数据经占位符注入）
 scripts/fetch_style_images.py   参考图抓取：按 data/image_queries.json 取公有领域原作并压成 400px WebP
 data/image_queries.json         参考图查询规格：关键词 + 必须命中的证据 / 手挑馆藏号 / 留空理由
 data/gallery_map.json           每条条目的参考图声明（原作 / clio 渲染 / Commons 关键词首条）
-img/<id>.webp                   公有领域原作的仓库兜底缩略图（93 张，共 1.3 MB）
+img/<id>.webp                   公有领域原作的仓库兜底缩略图（94 张，共 1.3 MB）
 img/manifest.json               逐张来源记录：接口、来源页、馆藏号、作者、年代、材质、许可
 .agents/skills/neat-freak/      文档与记忆同步 skill（会话收尾时使用）
 AGENTS.md                       维护规则与硬边界
@@ -116,9 +116,9 @@ LICENSE                         CC BY 4.0 许可证
 
 ## 参考图与许可
 
-详情页的参考图默认开启、可关闭，全部 `loading="lazy"`：详情页是折叠的，打开首页不会请求任何图片，打开某条详情才拉那一张。142/352 条有图，分三类，均由 `data/gallery_map.json` 逐条声明，`python3 tools/build.py --check` 会校验来源域名、许可、来源页与本地文件：
+详情页的参考图默认开启、可关闭，全部 `loading="lazy"`：详情页是折叠的，打开首页不会请求任何图片，打开某条详情才拉那一张。143/362 条有图，分三类，均由 `data/gallery_map.json` 逐条声明，`python3 tools/build.py --check` 会校验来源域名、许可、来源页与本地文件：
 
-- **公有领域原作**（93 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**在线优先** → **仓库兜底**（`img/<id>.webp`，宽 400 的 WebP，平均 13 KB）→ 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
+- **公有领域原作**（94 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**在线优先** → **仓库兜底**（`img/<id>.webp`，宽 400 的 WebP，平均 13 KB）→ 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
 - **clio-style-preview 图库**（45 条，`同风格`/`近似参考`）：固定测试主体的渲染，仅外链。样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
 - **Wikimedia Commons 关键词首条**（4 条，`关键词首条`）：`scripts/gallery_commons.py` 只取关键词搜索的第一条；逐张目视核对，与技法不符的整条去掉、不换用后面的结果（理由记入 `rejected_commons`）。只接受 CC0、公有领域、CC BY、CC BY-SA。
 

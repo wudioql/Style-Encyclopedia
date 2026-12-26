@@ -43,7 +43,7 @@
     },
     {
      "name": "手绘媒材二次元",
-     "count": 6
+     "count": 7
     },
     {
      "name": "卡通动画",
@@ -95,15 +95,15 @@
     },
     {
      "name": "像素艺术",
-     "count": 8
+     "count": 9
     }
    ],
-   "count": 162,
+   "count": 164,
    "subgroups": [
     {
      "id": "A1",
      "label": "A1 · 2D 虚拟绘画",
-     "count": 84,
+     "count": 85,
      "families": [
       {
        "name": "数字绘画与概念设定",
@@ -143,7 +143,7 @@
       },
       {
        "name": "手绘媒材二次元",
-       "count": 6
+       "count": 7
       },
       {
        "name": "卡通动画",
@@ -208,7 +208,7 @@
     {
      "id": "A4",
      "label": "A4 · 数字原生（像素/故障/复古）",
-     "count": 24,
+     "count": 25,
      "families": [
       {
        "name": "复古数字与故障美学",
@@ -216,7 +216,7 @@
       },
       {
        "name": "像素艺术",
-       "count": 8
+       "count": 9
       }
      ]
     }
@@ -233,7 +233,7 @@
     },
     {
      "name": "胶片与颗粒",
-     "count": 12
+     "count": 13
     },
     {
      "name": "人像与棚拍光",
@@ -249,15 +249,15 @@
     },
     {
      "name": "题材摄影",
-     "count": 4
+     "count": 5
     }
    ],
-   "count": 54,
+   "count": 56,
    "subgroups": [
     {
      "id": "B",
      "label": "摄影影像",
-     "count": 54,
+     "count": 56,
      "families": [
       {
        "name": "纪实·时尚·光学实验",
@@ -265,7 +265,7 @@
       },
       {
        "name": "胶片与颗粒",
-       "count": 12
+       "count": 13
       },
       {
        "name": "人像与棚拍光",
@@ -281,7 +281,7 @@
       },
       {
        "name": "题材摄影",
-       "count": 4
+       "count": 5
       }
      ]
     }
@@ -326,7 +326,7 @@
     },
     {
      "name": "版画与印刷",
-     "count": 6
+     "count": 7
     },
     {
      "name": "水粉·丙烯·不透明媒材",
@@ -338,10 +338,10 @@
     },
     {
      "name": "陶瓷·玻璃·雕刻",
-     "count": 7
+     "count": 8
     }
    ],
-   "count": 112,
+   "count": 114,
    "subgroups": [
     {
      "id": "C1",
@@ -380,7 +380,7 @@
     {
      "id": "C3",
      "label": "C3 · 媒材技法",
-     "count": 36,
+     "count": 37,
      "families": [
       {
        "name": "水彩与透明系",
@@ -396,7 +396,7 @@
       },
       {
        "name": "版画与印刷",
-       "count": 6
+       "count": 7
       },
       {
        "name": "水粉·丙烯·不透明媒材",
@@ -407,7 +407,7 @@
     {
      "id": "C4",
      "label": "C4 · 手工实物",
-     "count": 19,
+     "count": 20,
      "families": [
       {
        "name": "纸艺·拼贴·织物",
@@ -415,7 +415,7 @@
       },
       {
        "name": "陶瓷·玻璃·雕刻",
-       "count": 7
+       "count": 8
       }
      ]
     }
@@ -428,27 +428,27 @@
    "families": [
     {
      "name": "装饰艺术与平面构成",
-     "count": 14
+     "count": 15
     },
     {
      "name": "海报·矢量·绘本图形",
-     "count": 10
+     "count": 13
     }
    ],
-   "count": 24,
+   "count": 28,
    "subgroups": [
     {
      "id": "D1",
      "label": "D1 · 平面装饰与图形传达",
-     "count": 24,
+     "count": 28,
      "families": [
       {
        "name": "装饰艺术与平面构成",
-       "count": 14
+       "count": 15
       },
       {
        "name": "海报·矢量·绘本图形",
-       "count": 10
+       "count": 13
       }
      ]
     }

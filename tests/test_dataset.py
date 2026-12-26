@@ -41,11 +41,13 @@ check("licence block present", ds["license"]["dataset"] == "CC BY 4.0" and
       ds["license"]["restricted_origin"] == "MegaStyle 筛选改写" and "125" in ds["license"]["restricted_note"])
 check("restricted records still flagged", sum(1 for s in ds["styles"] if s.get("origin") == "MegaStyle 筛选改写")
       == sum(1 for s in src["entries"] if s.get("origin") == "MegaStyle 筛选改写"))
-check("presets cover every style", set(pre["styles"]) == {s["id"] for s in ds["styles"]},
-      f'{len(pre["styles"])} vs {len(ds["styles"])}')
+check("presets stay small (no duplicated per-style data)",
+      len(json.dumps(pre, ensure_ascii=False)) < 8_000, f'{len(json.dumps(pre, ensure_ascii=False))} bytes')
+check("presets state the join convention", "texture_phrase_en" in pre["convention"]["positive"])
 check("presets do not invent model parameters",
       not any(k in json.dumps(pre["templates"]) for k in ("steps", "cfg", "sampler", "--v ", "--s ")))
-check("every preset has a copyable phrase", all(p["phrase"] and p["positive"] for p in pre["styles"].values()))
+check("presets cover the four platforms",
+      set(pre["templates"]) == {"generic", "midjourney", "stable_diffusion", "comfyui"})
 
 try:
     import jsonschema
