@@ -1,7 +1,7 @@
 name: pages
 
 # GitHub Pages 部署：用 Actions 把「构建产物」发布为站点 artifact，
-# 只包含 index.html + img/ + LICENSE（不发布 tests/research/docs 等仓库文件）。
+# 只包含 index.html + img/ + LICENSE + LICENSE-DATA（不发布 tests/research/docs 等仓库文件）。
 # 一次性前置条件（仓库管理员手动，无法从仓库文件完成）：
 #   Settings -> Pages -> Build and deployment -> Source 选择 "GitHub Actions"。
 on:
@@ -38,7 +38,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           cp -r img _site/
-          cp LICENSE _site/
+          cp LICENSE LICENSE-DATA _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

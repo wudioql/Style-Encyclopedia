@@ -40,7 +40,7 @@ research/                   仅留 materialize_specs.py（规格物化入闸）�
 scripts/                    仍在用的图源脚本（fetch_style_images 等，仅标准库）
 data/bucket_map.json        桶名显式路由映射（生产用配置，入仓库）
 .agents/skills/neat-freak/  会话收尾的文档/记忆同步 skill
-README.md / AGENTS.md       面向人的说明 / 面向代理的维护规则；LICENSE + .gitignore
+README.md / AGENTS.md       面向人的说明 / 面向代理的维护规则；LICENSE（代码 MIT）+ LICENSE-DATA（数据 CC BY 4.0）+ .gitignore
 ```
 
 数据流：改 `data/*.json` → `tools/build.py` → 校验通过后生成 `index.html` 并回写分类计数。
@@ -146,7 +146,7 @@ python3 research/materialize_specs.py
 - 提交前缀：`content:`（条目/分类数据）/ `fix:`（脚本或模板修复）/ `chore:`（文档与结构整理）。
 - 数据或模板变更必须与重新生成的 `index.html` 一起提交；只改数据不提交产物视为未完成。
 - 以下文件不入库：`__pycache__/`、`work_data/`（生产链下载的大文件与中间产物）、编辑器临时文件、本地预览日志（见 `.gitignore`）。
-- 发布：推送到 GitHub 后由 `.github/workflows/pages.yml` 以 Actions artifact 部署 GitHub Pages（只发布 `index.html + img/ + LICENSE`，见 `README.md`）；一次性前置条件是 Settings → Pages → Source 选择 GitHub Actions。
+- 发布：推送到 GitHub 后由 `.github/workflows/pages.yml` 以 Actions artifact 部署 GitHub Pages（只发布 `index.html + img/ + LICENSE + LICENSE-DATA`，见 `README.md`）；一次性前置条件是 Settings → Pages → Source 选择 GitHub Actions。
 
 ## 10. AI 代理行为守则
 
@@ -167,6 +167,6 @@ python3 research/materialize_specs.py
 
 ## 12. 文档指针
 
-每份文档的职责见 §3 结构表。要加/改条目先读 `docs/production.md`，要动分类与边界先读 §7，要查「这项工作排到哪一步、当时凭什么」看 `docs/ROADMAP.md`（后续工作从这里开始），要追决定的过程与证据看 `docs/reports/README.md`。`LICENSE` 为 CC BY 4.0（原创内容）；`origin = MegaStyle 筛选改写` 的 125 项仅限研究与教育用途，见 README「许可」与 `docs/provenance.md`。
+每份文档的职责见 §3 结构表。要加/改条目先读 `docs/production.md`，要动分类与边界先读 §7，要查「这项工作排到哪一步、当时凭什么」看 `docs/ROADMAP.md`（后续工作从这里开始），要追决定的过程与证据看 `docs/reports/README.md`。`LICENSE` 为代码 MIT 许可、`LICENSE-DATA` 为数据 CC BY 4.0；`origin = MegaStyle 筛选改写` 的 125 项仅限研究与教育用途，见 README「许可」与 `docs/provenance.md`。
 
 <!-- neat-freak: initialized at 2026-12-25 -->

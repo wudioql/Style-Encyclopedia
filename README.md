@@ -106,7 +106,7 @@ img/<id>.webp                   公有领域原作的仓库兜底缩略图（94 
 img/manifest.json               逐张来源记录：接口、来源页、馆藏号、作者、年代、材质、许可
 .agents/skills/neat-freak/      文档与记忆同步 skill（会话收尾时使用）
 AGENTS.md                       维护规则与硬边界
-LICENSE                         CC BY 4.0 许可证
+LICENSE + LICENSE-DATA          代码 MIT / 数据 CC BY 4.0
 ```
 
 ## 扩充条目（生产链，可选）
@@ -115,13 +115,13 @@ LICENSE                         CC BY 4.0 许可证
 
 ## 发布到 GitHub Pages
 
-部署由 `.github/workflows/pages.yml`（Actions）完成：推送到 `main` 后重新生成 `index.html`，只把 `index.html + img/ + LICENSE` 打成站点 artifact 发布（不发布仓库根目录）。一次性前置条件：仓库 `Settings → Pages → Build and deployment → Source` 选择 **GitHub Actions**。
+部署由 `.github/workflows/pages.yml`（Actions）完成：推送到 `main` 后重新生成 `index.html`，只把 `index.html + img/ + LICENSE + LICENSE-DATA` 打成站点 artifact 发布（不发布仓库根目录）。一次性前置条件：仓库 `Settings → Pages → Build and deployment → Source` 选择 **GitHub Actions**。
 
 本地等价模拟（在临时目录组装同样的发布内容，再起服务预览）：
 
 ```bash
 python3 tools/build.py
-mkdir -p _site && cp index.html _site/ && cp -r img _site/ && cp LICENSE _site/ && touch _site/.nojekyll
+mkdir -p _site && cp index.html _site/ && cp -r img _site/ && cp LICENSE LICENSE-DATA _site/ && touch _site/.nojekyll
 python3 -m http.server 8000 --directory _site
 ```
 
@@ -137,14 +137,18 @@ python3 -m http.server 8000 --directory _site
 
 ## 许可
 
-本作品以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布（见 `LICENSE`），适用于本项目原创编辑内容（非 MegaStyle 来源的条目、结构、代码与文档）：可以复制、改编与商用，但必须给出适当署名、附上许可证链接、并指明是否做过修改。
+许可证按内容拆分：代码（`tools/`、`tests/`、`scripts/`、`research/`、`.github/`）适用 MIT（见根目录 `LICENSE`）；数据内容（条目、修饰、题材标签、变体档案与仓库缩略图）适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（见 `LICENSE-DATA`）。
+
+原创编辑内容（非 MegaStyle 来源的条目、结构与文档）按 CC BY 4.0：可以复制、改编与商用，但必须给出适当署名、附上许可证链接、并指明是否做过修改。
 
 **例外：MegaStyle 来源记录不适用上述商用许可。** 来源标记为 `MegaStyle 筛选改写` 的记录共 **125 项**（条目 110 条、修饰 7 项、变体档案 8 条），源自 MegaStyle 数据集。MegaStyle 官方许可条款（[LICENSE.txt](https://github.com/Tencent/MegaStyle/blob/main/LICENSE.txt)）规定：仅限研究与教育用途，不得用于任何商业或生产用途。因此这 125 项仅可在研究与教育用途下使用；任何商业或生产用途须先去除这些记录。项目当前决定为暂不商用，这 125 项仅用于研究与教育。清单与理由见 `docs/provenance.md` 第 1 节「许可受限范围」。
 
-**怎么用才算合规**：详情页里 125 项受限记录都带红色「许可受限 · 仅研究与教育用途」标记；数据集里每条记录带 `commercial_ok` 布尔字段与 `restricted_ids` 清单，构建时另出一份 `dataset/styles-commercial.json`——只有 250 条风格 + 69 项修饰，已剔除全部受限记录，可整体商用：
+**怎么用才算合规**：详情页里 125 项受限记录都带红色「许可受限」标记；数据层以 `origin` 字段为准——`origin` 不为 `MegaStyle 筛选改写` 的记录即为可商用子集（250 条风格 + 69 项修饰），自行按该字段过滤即可，不再另出导出文件：
 
-```bash
-python3 tools/build.py            # 同时导出 dataset/styles.json（全量）与 dataset/styles-commercial.json（可商用）
+```python
+import json
+d = json.load(open("data/styles.json"))
+ok = [x for x in d["entries"] if x["origin"] != "MegaStyle 筛选改写"]
 ```
 
 复用时请注明：`Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）`，许可细节见 `docs/provenance.md`。涉及 MegaStyle 的内容还请引用：Gao, J. et al. *MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping.* arXiv:2604.08364。
