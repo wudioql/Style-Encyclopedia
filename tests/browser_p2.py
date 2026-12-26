@@ -98,6 +98,28 @@ with sync_playwright() as p:
     check("mobile: no horizontal overflow with reference image", overflow <= 1, overflow)
     p4.screenshot(path=os.path.join(os.environ.get("SE_SHOTS", "/tmp"), "p2_mobile_detail.png"))
 
+    # ---------- 8. original works: local-first, remote fallback ----------
+    ORIG = "ukiyo-e-woodblock"
+    assert GALLERY[ORIG].get("kind") == "original"
+    ctx5 = b.new_context(viewport={"width": 1280, "height": 860})
+    p5 = ctx5.new_page()
+    seen = []
+    p5.on("request", lambda r: seen.append(r.url))
+    p5.goto(URL + f"#e={ORIG}", wait_until="load"); p5.wait_for_timeout(1200)
+    oimg = p5.locator(".edetail.open figure.shot img")
+    check("original figure present", oimg.count() == 1, oimg.count())
+    osrc = oimg.get_attribute("src") if oimg.count() else ""
+    check("original src is the local webp (local-first)", osrc == GALLERY[ORIG]["local"], osrc)
+    oloaded = p5.evaluate("(() => { const i=document.querySelector('.edetail.open figure.shot img'); return i ? i.complete && i.naturalWidth : 0; })()")
+    check("original local image loads", bool(oloaded and oloaded > 0), oloaded)
+    check("no remote museum request on local hit", not any("clevelandart" in u or "artic.edu" in u for u in seen), [u[:60] for u in seen if "cleveland" in u or "artic" in u][:3])
+    ctx6 = b.new_context(viewport={"width": 1280, "height": 860})
+    p6 = ctx6.new_page()
+    p6.route("**/img/ukiyo-e-woodblock.webp", lambda route: route.abort())
+    p6.goto(URL + f"#e={ORIG}", wait_until="load"); p6.wait_for_timeout(2500)
+    fsrc = p6.evaluate("(() => { const i=document.querySelector('.edetail.open figure.shot img'); return i ? i.src : ''; })()")
+    check("missing local falls back to remote original", fsrc.startswith(GALLERY[ORIG]["remote"][:50]), fsrc[:90])
+
     b.close()
 
 print("ALL PASS" if ok_all else "SOME FAIL")

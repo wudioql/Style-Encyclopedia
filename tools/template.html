@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="画风百科：按分类钻取画风，看中文印象与视觉要素确认，一键复制英文提示词。单文件、离线可用，参考图为可选外链。">
+<meta name="description" content="画风百科：按分类钻取画风，看中文印象与视觉要素确认，一键复制英文提示词。单文件、离线可用，参考图可关闭。">
 <meta property="og:title" content="Style Encyclopedia · 画风百科">
 <meta property="og:description" content="按分类钻取画风、看中文印象确认、一键复制英文提示词的检索工具。离线可用。">
 <meta property="og:type" content="website">
@@ -554,11 +554,15 @@ function applyHash(){
   scrollToEl(document.querySelector(`[data-entry="${CSS.escape(e.id)}"]`), 54+43+6);
 }
 /* ---------- 参考图 ----------
-   kind=original：公有领域原作。在线优先（remote），失败回落到仓库内缓存（local，仅 ~10 KB/张），
-   两者都失败就整块移除。全部带 loading="lazy" + 宽高属性：默认折叠的详情页不会请求任何图片，
+   kind=original：公有领域原作。本地优先（local，仓库内 400px WebP，中位 ~10 KB/张），
+   本地文件缺失时回落远程原图（remote），两者都失败就整块移除。全部带 loading="lazy" + 宽高属性：默认折叠的详情页不会请求任何图片，
    打开详情时才拉当前这一张。 */
 function shotImg(g, alt){
   const dim=(g.w&&g.h)?` width="${g.w}" height="${g.h}"`:"";
+  if(g.kind==="original" && g.local){
+    const remote=g.remote?` data-remote="${esc(g.remote)}"`:"";
+    return `<img src="${esc(g.local)}"${remote} alt="${esc(alt)}"${dim} loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+  }
   const local=g.local?` data-local="${esc(g.local)}"`:"";
   return `<img src="${esc(g.remote||g.url)}"${local} alt="${esc(alt)}"${dim} loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 }
@@ -569,7 +573,7 @@ function shotHtml(e){
   if(g.kind==="original"){
     return `<figure class="shot">${shotImg(g, e.name_zh+"参考原作")}
     <figcaption><b>原作</b> · ${esc(g.credit||"")}<br>
-    ${g.medium?esc(g.medium)+"；":""}公有领域（${esc(g.license||"")}），可自由使用与再分发；本站另存一份缩略图，外链失效或断网时自动改用本地副本。<br>
+    ${g.medium?esc(g.medium)+"；":""}公有领域（${esc(g.license||"")}），可自由使用与再分发；默认加载本站仓库内的缩略图，本地文件缺失时自动回落远程原图。<br>
     <a href="${esc(g.page||"#")}" target="_blank" rel="noopener noreferrer">来源页：${esc((host[g.source]||{}).name||g.holding||"博物馆开放接口")}</a></figcaption></figure>`;
   }
   if(g.source==="commons"){
@@ -583,10 +587,11 @@ function shotHtml(e){
     固定测试主体的渲染，仅供对照，不代表本条目的标准样张。<br>
     <a href="${esc(host.page||"#")}" target="_blank" rel="noopener noreferrer">图源：clio-style-preview 图库</a>（图片许可未声明，仅外链引用）</figcaption></figure>`;
 }
-/* 在线优先 → 本地缓存兜底 → 都失败就移除（不留破图） */
+/* 本地优先 → 远程兜底 → 都失败就移除（不留破图）；外链图仍走 data-local 兜底 */
 document.addEventListener("error", ev => {
   const img = ev.target;
   if(!img || img.tagName !== "IMG") return;
+  if(img.dataset.remote && !img.dataset.remoteTried){ img.dataset.remoteTried="1"; img.src=img.dataset.remote; return; }
   const local = img.dataset.local;
   if(local && !img.dataset.fallback){ img.dataset.fallback="1"; img.src=local; return; }
   const box = img.closest("figure"); if(box) box.remove();

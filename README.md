@@ -6,7 +6,7 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 
 ## 快速开始
 
-- 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图默认开启、可关闭、按需加载：优先用公有领域原作（CC0，在线优先 + 仓库内 13 KB 缩略图兜底），其余条目用 clio-style-preview 渲染图或 Wikimedia Commons 关键词首条（外链），均注明作者与许可，见下文「参考图与许可」。
+- 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图默认开启、可关闭、按需加载：优先用公有领域原作（CC0，仓库内 400px 缩略图优先、远程原图兜底），其余条目用 clio-style-preview 渲染图或 Wikimedia Commons 关键词首条（外链），均注明作者与许可，见下文「参考图与许可」。
 - 或本地起服务：`python3 -m http.server 8000`，然后访问 `http://localhost:8000/`（想看 gzip 后的真实传输体积：`python3 tools/serve_gzip.py . 8000`）。
 
 ## 怎么用
@@ -129,7 +129,7 @@ python3 -m http.server 8000 --directory _site
 
 详情页的参考图默认开启、可关闭，全部 `loading="lazy"`：详情页是折叠的，打开首页不会请求任何图片，打开某条详情才拉那一张。171/360 条有图，分三类，均由 `data/gallery_map.json` 逐条声明，`python3 tools/build.py --check` 会校验来源域名、许可、来源页与本地文件：
 
-- **公有领域原作**（94 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**在线优先** → **仓库兜底**（`img/<id>.webp`，宽 400 的 WebP，平均 12 KB）→ 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
+- **公有领域原作**（94 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**仓库优先**（`img/<id>.webp`，宽 400 的 WebP，平均 12 KB）→ 本地缺失才用远程原图 → 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
 - **clio-style-preview 图库**（73 条，`同风格`/`近似参考`）：固定测试主体的渲染，仅外链。样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
 - **Wikimedia Commons 关键词首条**（4 条，`关键词首条`）：`scripts/gallery_commons.py` 只取关键词搜索的第一条；逐张目视核对，与技法不符的整条去掉、不换用后面的结果（理由记入 `rejected_commons`）。只接受 CC0、公有领域、CC BY、CC BY-SA。
 

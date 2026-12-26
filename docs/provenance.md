@@ -76,7 +76,7 @@ Style Encyclopedia 的条目不是凭空列出的名称清单。它们来自一�
 | 许可 | 仅 CC0 / Public domain；`--check` 用正则强制 |
 | 仓库副本 | `img/<id>.webp`，宽 400、q72、平均 13 KB，全库 1.1 MB |
 | 逐张记录 | `img/manifest.json`：`source, remote, page, title, creator, date, medium, license, holding, accession, w, h` |
-| 加载策略 | 在线优先（`remote`）→ 仓库副本（`local`）→ 整块移除；`loading="lazy"`，首页 0 请求 |
+| 加载策略 | 仓库副本优先（`local`，400px WebP）→ 远程原图（`remote`）→ 整块移除；`loading="lazy"`，首页 0 请求 |
 | 选择过程 | `scripts/fetch_style_images.py` + `data/image_queries.json`（每条给关键词、必须命中的字面证据 `require`，或人工确认的馆藏号 `accession`） |
 
 为什么要复制进仓库：外链会失效（博物馆换 CDN、改路径），而这是一份要能用几年的离线单文件站点。为什么可以复制：这些作品本身已进入公有领域，馆方以 CC0 释放其数字化影像，复制与再分发不需要额外许可；代价是必须逐张记录来源，这由构建校验兜住。取舍见 `ROADMAP.md` 2026-12-26 决策行。
