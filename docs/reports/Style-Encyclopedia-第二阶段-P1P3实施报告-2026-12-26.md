@@ -2,7 +2,7 @@
 
 > 证据说明：本文引用的 `/home/user/audit2/` 等路径是写作时的本地路径，已于 2026-12-26 清理；度量改由 `tests/` 下的脚本复现，内嵌截图保留在 HTML 版。见 `docs/reports/README.md`。
 
-**日期** 2026-12-26 · **仓库** `/home/user/Style-Encyclopedia` · **提交** `6d4416b` `f9a1cd3` `e316603` `7bac039` + 两次 chore
+**日期** 2026-12-26 · **仓库** `/home/user/Style-Encyclopedia` · **提交** `3b5b190` `2573f88` `e3f75ae` `f76b986` ＋ 文档整理
 对应《第一性原理复审》§5 的 P1-1、P1-2、P2-1、P2-2、P3。第二批全部完成，全套测试绿。
 
 ---
