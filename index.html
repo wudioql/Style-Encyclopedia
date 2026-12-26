@@ -143,12 +143,28 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 .edetail .btn.fav.picked{background:#fde68a;border-color:#b45309;color:#7c2d12}
 .memo{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:12.5px}
 .memo:empty,#memo:empty{display:none}
+.tbtn .st,.cbtn2 .st{display:none}
+.flash{animation:flashbg 1.2s ease}
+@keyframes flashbg{0%{background:#fff6cc}100%{background:transparent}}
 .mlab{color:var(--sub);font-weight:700;margin-right:2px}
 .memo .chip{padding:4px 11px;font-size:12px}
 .memo .clr{border:none;background:none;color:var(--sub);cursor:pointer;font-size:12px;text-decoration:underline}
 @media(max-width:700px){
   .shot img{width:120px}
+  #topbar{height:52px;padding:0 8px;gap:6px}
   #topbar .ttl{display:none}
+  #topbar .tbtn{padding:0 9px;font-size:12.5px}
+  #topbar .tbtn .lt{display:none}
+  #topbar .tbtn .st{display:inline}
+  #q{height:36px;font-size:14px}
+  #sidebar{width:min(88vw,340px)}
+  .tbtn{min-height:40px;display:inline-flex;align-items:center}
+  .cbtn2{min-height:34px;padding:5px 10px}
+  #contextbar label{min-height:34px;display:inline-flex;align-items:center;gap:4px}
+  #dtree .n{min-height:38px}
+  #contextbar .cbtn2 .lt{display:none}
+  #contextbar .cbtn2 .st{display:inline}
+  .srow,.erow{min-height:44px}
   .een{display:none}
   .ename{white-space:normal}
   .edetail{padding-left:16px}
@@ -175,18 +191,18 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 
 <div id="shell">
 <header id="topbar">
-  <button class="tbtn" id="btnOutline" title="显示/隐藏大纲">☰ 大纲</button>
+  <button class="tbtn" id="btnOutline" title="显示/隐藏大纲"><span class="lt">☰ 大纲</span><span class="st">☰</span></button>
   <h1 class="ttl">Style Encyclopedia</h1>
   <input id="q" type="search" placeholder="搜索后按大纲归组显示结果（按 / 快速搜索，支持多词，空格分隔）" aria-label="搜索画风">
-  <button class="tbtn" id="btnTop" title="回到大纲顶部">↑ 顶部</button>
+  <button class="tbtn" id="btnTop" title="回到大纲顶部"><span class="lt">↑ 顶部</span><span class="st">↑</span></button>
 </header>
 
 <div id="contextbar">
-  <span id="crumb" title="当前所在家族，点此打开大纲定位">（滚动到某家族时这里显示当前位置）</span>
+  <span id="crumb" title="当前所在家族，点此打开大纲定位">大纲总览</span>
   <span class="sp"></span>
-  <button class="cbtn2" data-act="expandAll">展开全部</button>
-  <button class="cbtn2" data-act="collapseAll">收起全部</button>
-  <label title="在条目详情里显示 clio-style-preview 图库的外链参考图（需联网，可关闭）"><input type="checkbox" id="shotToggle"><span class="lt">参考图</span><span class="st">图</span></label>
+  <button class="cbtn2" data-act="expandAll"><span class="lt">展开全部</span><span class="st">展开</span></button>
+  <button class="cbtn2" data-act="collapseAll"><span class="lt">收起全部</span><span class="st">收起</span></button>
+  <label title="在条目详情里显示 clio-style-preview 图库的外链参考图（需联网，可关闭）"><input type="checkbox" id="shotToggle"><span class="lt">参考图</span><span class="st">🖼</span></label>
 </div>
 
 <main id="main"></main>
@@ -497,8 +513,7 @@ function applyHash(){
   state.expanded.add(famKey(e.branch, e.family));
   openEntry = e.id;
   renderMain(); buildDrawer();
-  const row = document.querySelector(`[data-entry="${CSS.escape(e.id)}"]`);
-  if(row){ row.scrollIntoView({block:"start"}); window.scrollBy(0,-(54+43+6)); }
+  scrollToEl(document.querySelector(`[data-entry="${CSS.escape(e.id)}"]`), 54+43+6);
 }
 /* ---------- 参考图 ----------
    kind=original：公有领域原作。在线优先（remote），失败回落到仓库内缓存（local，仅 ~10 KB/张），
@@ -687,29 +702,36 @@ function toggleOutline(){
   if(isDesktop) openOutline(document.body.classList.contains("side-hidden"));
   else openOutline(!$("sidebar").classList.contains("on"));
 }
+/* 重新 render 之后布局尚未稳定，scrollIntoView 会落空：算绝对位置并补两次校正 */
+function scrollToEl(el, off){
+  if(!el) return;
+  const go = () => {
+    const top = el.getBoundingClientRect().top + window.scrollY - (off||0);
+    window.scrollTo({top: Math.max(0, top)});
+  };
+  go(); requestAnimationFrame(go); setTimeout(go, 90); setTimeout(go, 320);
+  el.classList.add("flash"); setTimeout(()=>el.classList.remove("flash"), 1200);
+}
 function findFam(key){ return [...document.querySelectorAll("[data-famkey]")].find(el=>el.dataset.famkey===key); }
 function jumpToFam(key){
   state.closedBranch.clear(); state.closedSub.clear();
   if(state.q.trim()){ state.q=""; $("q").value=""; }
   state.expanded.add(key);
   renderMain(); buildDrawer();
-  const el=findFam(key);
-  if(el){ el.scrollIntoView({block:"start"}); window.scrollBy(0,-(54+43+6)); }
+  scrollToEl(findFam(key), 54+43+6);
 }
 function jumpToBranch(bid){
   if(state.q.trim()){ state.q=""; $("q").value=""; }
   state.closedBranch.delete(bid); state.closedSub.clear();
   renderMain();
   const heads=[...document.querySelectorAll("[data-branch]")];
-  const el=heads.find(hh=>hh.dataset.branch===bid);
-  if(el){ el.scrollIntoView({block:"start"}); window.scrollBy(0,-(54+43+2)); }
+  scrollToEl(heads.find(hh=>hh.dataset.branch===bid), 54+43+2);
 }
 function jumpToSub(bid,sid){
   if(state.q.trim()){ state.q=""; $("q").value=""; }
   state.closedBranch.delete(bid); state.closedSub.delete(sid);
   renderMain();
-  const el=document.querySelector(`[data-sub="${CSS.escape(sid)}"]`);
-  if(el){ el.scrollIntoView({block:"start"}); window.scrollBy(0,-(54+43+2)); }
+  scrollToEl(document.querySelector(`[data-sub="${CSS.escape(sid)}"]`), 54+43+2);
 }
 /* ---------- crumb ---------- */
 let tick=false;
@@ -717,7 +739,7 @@ function updateCrumb(){
   const fams=[...document.querySelectorAll(".fam")];
   let cur=null;
   for(const f of fams){ if(f.getBoundingClientRect().top<=160) cur=f; else break; }
-  $("crumb").textContent=cur?(cur.dataset.crumb||cur.dataset.famkey||""):"大纲总览 · 点家族磁贴展开，滚动后这里显示当前位置";
+  $("crumb").textContent=cur?(cur.dataset.crumb||cur.dataset.famkey||""):(state.q.trim()?`搜索「${state.q.trim()}」`:"大纲总览");
   const activeKey=cur?cur.dataset.famkey:null;
   document.querySelectorAll("[data-famnav]").forEach(n=>n.classList.toggle("active",n.dataset.famnav===activeKey));
 }
