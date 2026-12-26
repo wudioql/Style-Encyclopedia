@@ -319,13 +319,14 @@ function scoreGroups(groups){
   const lit = groups.map(g=>[...new Set(qtokens(g[0]))]);
   const scored=[];
   for(let di=0;di<DOCS.length;di++){
-    let total=0, matched=0, litN=0;
+    let total=0, matched=0, litN=0, weakN=0;
     for(let gi=0; gi<groups.length; gi++){
-      let synOnly=false;
+      let synOnly=false, ctxOnly=false;
       const g=groups[gi];
-      const fieldBest = cands => {
+      const fieldBest = (cands, skipCtx) => {
         let best=0;
         IDX.forEach(F=>{
+          if(skipCtx && F.f==="ctx") return;
           const tf=F.post[di];
           for(const t of cands){
             const n=tf.get(t); if(!n) continue;
@@ -338,8 +339,8 @@ function scoreGroups(groups){
         });
         return best;
       };
-      /* 1) 字面词优先 */
-      let best = fieldBest(lit[gi]);
+      /* 1) 字面词优先（家族/子类名不参与，避免整族被一个词拖出来） */
+      let best = fieldBest(lit[gi], true);
       /* 2) 拼音整串里含这个片段（只用英文、长度≥4） */
       if(!best){
         for(const t of lit[gi]){
@@ -348,15 +349,20 @@ function scoreGroups(groups){
       }
       /* 3) 同义词 / 扩展词，降权使用（只影响排序，标题里没有字面命中时排在后面） */
       if(!best){
-        const syn = fieldBest(g.slice(1).flatMap(x=>qtokens(x)));
+        const syn = fieldBest(g.slice(1).flatMap(x=>qtokens(x)), true);
         if(syn){ best = syn*0.45; synOnly = true; }
       }
       /* 4) 最后才做编辑距离兜底（错字） */
       if(!best){
-        const fz = fieldBest(lit[gi].flatMap(t=>nearMiss(t)));
+        const fz = fieldBest(lit[gi].flatMap(t=>nearMiss(t)), true);
         if(fz) best = fz*0.8;
       }
-      if(best>0){ matched++; if(!synOnly) litN++; total+=best; }
+      /* 5) 都没命中，才允许“家族/子类名”兜底，并标记为 weak */
+      if(!best){
+        const cx = fieldBest(lit[gi], false);
+        if(cx){ best = cx*0.5; ctxOnly = true; }
+      }
+      if(best>0){ matched++; if(!synOnly && !ctxOnly) litN++; if(ctxOnly) weakN++; total+=best; }
     }
     /* 命中词覆盖率：同时命中“赛博/朋克”两条二元组的条目，要排在只蹭到“朋克”的前面 */
     if(matched){
@@ -366,7 +372,7 @@ function scoreGroups(groups){
         cov=hit/Math.max(1,lit[0].length);
       }
       total*=0.6+0.4*cov;
-      scored.push({doc:DOCS[di],score:total,matched,litN});
+      scored.push({doc:DOCS[di],score:total,matched,litN,weak:weakN===matched});
     }
   }
   scored.sort((a,b)=>b.score-a.score);
@@ -382,10 +388,14 @@ function runQuery(q){
     const cut = Math.max(...litList.map(r=>r.score))*0.5;
     return list.filter(r=>r.litN>0 || r.score>=cut);
   };
-  let ranked=trim(scoreGroups(groups).filter(r=>r.matched===groups.length));
+  const all=scoreGroups(groups).filter(r=>r.matched===groups.length);
+  const strong=all.filter(r=>!r.weak);
+  let ranked=trim(strong.length?strong:all);
   let mode="and";
   if(!ranked.length){
-    const partial=trim(scoreGroups(groups).filter(r=>r.matched/groups.length>=0.5));
+    const pAll=scoreGroups(groups).filter(r=>r.matched/groups.length>=0.5);
+    const pStrong=pAll.filter(r=>!r.weak);
+    const partial=trim(pStrong.length?pStrong:pAll);
     if(partial.length){ ranked=partial; mode="partial"; }
   }
   return {ranked,mode};

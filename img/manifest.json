@@ -31,6 +31,20 @@
   "title": "Cinnabar Mountain, Devil Slide",
   "w": 400
  },
+ "arts-and-crafts-ornament": {
+  "accession": "1937.699",
+  "bytes": 29622,
+  "creator": "England, 20th century",
+  "credit": "England, 20th century，Marigold，20th century（The Cleveland Museum of Art，CC0）",
+  "date": "20th century",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/arts-and-crafts-ornament.webp",
+  "page": "https://clevelandart.org/art/1937.699",
+  "remote": "https://openaccess-cdn.clevelandart.org/1937.699/1937.699_web.jpg",
+  "source": "cma",
+  "title": "Marigold"
+ },
  "baimiao-ink-line-drawing": {
   "accession": "1948.440",
   "bytes": 12380,
@@ -287,6 +301,20 @@
   "title": "Scolopendrium Vulgare",
   "w": 278
  },
+ "dada-collage": {
+  "accession": "2026.37",
+  "bytes": 18166,
+  "creator": "María Blanchard (Spanish, 1881–1932)",
+  "credit": "María Blanchard (Spanish, 1881–1932)，Still Life，c. 1916（The Cleveland Museum of Art，CC0）",
+  "date": "c. 1916",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/dada-collage.webp",
+  "page": "https://clevelandart.org/art/2026.37",
+  "remote": "https://openaccess-cdn.clevelandart.org/2026.37/2026.37_web.jpg",
+  "source": "cma",
+  "title": "Still Life"
+ },
  "daguerreotype-plate-art": {
   "accession": "2021.76",
   "bytes": 17056,
@@ -527,6 +555,20 @@
   "title": "Lily and Butterflies",
   "w": 155
  },
+ "gothic-altarpiece-panel": {
+  "accession": "1929.920",
+  "bytes": 17660,
+  "creator": "Master of the Fröndenberg Altarpiece (German)",
+  "credit": "Master of the Fröndenberg Altarpiece (German)，Coronation of the Virgin，c. 1410（The Cleveland Museum of Art，CC0）",
+  "date": "c. 1410",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/gothic-altarpiece-panel.webp",
+  "page": "https://clevelandart.org/art/1929.920",
+  "remote": "https://openaccess-cdn.clevelandart.org/1929.920/1929.920_web.jpg",
+  "source": "cma",
+  "title": "Coronation of the Virgin"
+ },
  "graphite-hatching-print": {
   "accession": "1952.99",
   "bytes": 22334,
@@ -558,6 +600,20 @@
   "source": "cma",
   "title": "Study for \"The Hireling Shepherd\"",
   "w": 400
+ },
+ "hudson-river-school-landscape": {
+  "accession": "2011.43",
+  "bytes": 2066,
+  "creator": "Sanford Robinson Gifford (American, 1823–1880)",
+  "credit": "Sanford Robinson Gifford (American, 1823–1880)，Haverstraw Bay，1868（The Cleveland Museum of Art，CC0）",
+  "date": "1868",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/hudson-river-school-landscape.webp",
+  "page": "https://clevelandart.org/art/2011.43",
+  "remote": "https://openaccess-cdn.clevelandart.org/2011.43/2011.43_web.jpg",
+  "source": "cma",
+  "title": "Haverstraw Bay"
  },
  "impasto-acrylic-painting": {
   "accession": "1977.42",
@@ -719,6 +775,20 @@
   "title": "Lighthouse Village (also known as Cape Elizabeth)",
   "w": 400
  },
+ "luminism-light-atmosphere": {
+  "accession": "2004.35",
+  "bytes": 5058,
+  "creator": "Fitz Henry Lane (American, 1804–1865)",
+  "credit": "Fitz Henry Lane (American, 1804–1865)，Harbor of Boston, with the City in the Distance，c. 1846–47（The Cleveland Museum of Art，CC0）",
+  "date": "c. 1846–47",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/luminism-light-atmosphere.webp",
+  "page": "https://clevelandart.org/art/2004.35",
+  "remote": "https://openaccess-cdn.clevelandart.org/2004.35/2004.35_web.jpg",
+  "source": "cma",
+  "title": "Harbor of Boston, with the City in the Distance"
+ },
  "mandala-geometric-line-painting": {
   "accession": "1987.58",
   "bytes": 21176,
@@ -734,6 +804,20 @@
   "source": "cma",
   "title": "Mandala Base",
   "w": 400
+ },
+ "mannerism-elongated-figure": {
+  "accession": "1994.4",
+  "bytes": 9726,
+  "creator": "Annibale Carracci (Italian, c. 1560–1609)",
+  "credit": "Annibale Carracci (Italian, c. 1560–1609)，Boy Drinking，1582–83（The Cleveland Museum of Art，CC0）",
+  "date": "1582–83",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/mannerism-elongated-figure.webp",
+  "page": "https://clevelandart.org/art/1994.4",
+  "remote": "https://openaccess-cdn.clevelandart.org/1994.4/1994.4_web.jpg",
+  "source": "cma",
+  "title": "Boy Drinking"
  },
  "mineral-pigment-painting": {
   "accession": "1948.128.2",
@@ -798,6 +882,20 @@
   "source": "cma",
   "title": "Fragment of a Floor Mosaic: Adam and Eve",
   "w": 303
+ },
+ "naive-art-expression": {
+  "accession": "1949.186",
+  "bytes": 21920,
+  "creator": "Henri Rousseau (French, 1844–1910)",
+  "credit": "Henri Rousseau (French, 1844–1910)，Fight Between a Tiger and a Buffalo，1908（The Cleveland Museum of Art，CC0）",
+  "date": "1908",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/naive-art-expression.webp",
+  "page": "https://clevelandart.org/art/1949.186",
+  "remote": "https://openaccess-cdn.clevelandart.org/1949.186/1949.186_web.jpg",
+  "source": "cma",
+  "title": "Fight Between a Tiger and a Buffalo"
  },
  "neoclassical-academic": {
   "accession": "1962.37",
@@ -877,6 +975,20 @@
   "title": "Royal Reception in a Landscape, left folio from the double frontispiece of a Shahnama (Book of Kings) of Firdausi (Persian, about 940–1019 or 1025)",
   "w": 276
  },
+ "pictorialism-soft-focus": {
+  "accession": "1985.203",
+  "bytes": 3292,
+  "creator": "Robert Demachy (French, 1859–1936)",
+  "credit": "Robert Demachy (French, 1859–1936)，Untitled，c. 1900–1906（The Cleveland Museum of Art，CC0）",
+  "date": "c. 1900–1906",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/pictorialism-soft-focus.webp",
+  "page": "https://clevelandart.org/art/1985.203",
+  "remote": "https://openaccess-cdn.clevelandart.org/1985.203/1985.203_web.jpg",
+  "source": "cma",
+  "title": "Untitled"
+ },
  "pigment-paper-miniature-painting": {
   "accession": "2013.327",
   "bytes": 22560,
@@ -908,6 +1020,20 @@
   "source": "cma",
   "title": "Mural Fragment with Elite Male and Maguey Cactus Leaves",
   "w": 400
+ },
+ "platinum-palladium-print": {
+  "accession": "1987.26",
+  "bytes": 6100,
+  "creator": "Frederick H. Evans (British, 1853–1943)",
+  "credit": "Frederick H. Evans (British, 1853–1943)，Chateau Montesquieu，c. 1900（The Cleveland Museum of Art，CC0）",
+  "date": "c. 1900",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/platinum-palladium-print.webp",
+  "page": "https://clevelandart.org/art/1987.26",
+  "remote": "https://openaccess-cdn.clevelandart.org/1987.26/1987.26_web.jpg",
+  "source": "cma",
+  "title": "Chateau Montesquieu"
  },
  "plein-air-brushwork-painting": {
   "accession": "1993.236",
@@ -1053,6 +1179,20 @@
   "title": "Ink Plum",
   "w": 209
  },
+ "symbolism-dream-allegory": {
+  "accession": "1928.8",
+  "bytes": 5758,
+  "creator": "Albert Pinkham Ryder (American, 1847–1917)",
+  "credit": "Albert Pinkham Ryder (American, 1847–1917)，The Race Track (Death on a Pale Horse)，c. 1896–1908（The Cleveland Museum of Art，CC0）",
+  "date": "c. 1896–1908",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/symbolism-dream-allegory.webp",
+  "page": "https://clevelandart.org/art/1928.8",
+  "remote": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_web.jpg",
+  "source": "cma",
+  "title": "The Race Track (Death on a Pale Horse)"
+ },
  "tempera-egg-painting": {
   "accession": "1954.834",
   "bytes": 7408,
@@ -1100,6 +1240,20 @@
   "source": "cma",
   "title": "Portrait of a Woman",
   "w": 348
+ },
+ "tonalism-muted-landscape": {
+  "accession": "1956.578",
+  "bytes": 9120,
+  "creator": "George Inness (American, 1825–1894)",
+  "credit": "George Inness (American, 1825–1894)，Sunny Autumn Day，1892（The Cleveland Museum of Art，CC0）",
+  "date": "1892",
+  "holding": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "local": "img/tonalism-muted-landscape.webp",
+  "page": "https://clevelandart.org/art/1956.578",
+  "remote": "https://openaccess-cdn.clevelandart.org/1956.578/1956.578_web.jpg",
+  "source": "cma",
+  "title": "Sunny Autumn Day"
  },
  "torn-paper-mixed-media-art": {
   "accession": "1995.4",

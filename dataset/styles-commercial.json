@@ -1322,7 +1322,10 @@
     "UI插画",
     "几何色块",
     "bianpingshiliangchahua",
-    "矢量扁平"
+    "矢量扁平",
+    "渐变网格",
+    "网格渐变",
+    "gradient mesh"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",

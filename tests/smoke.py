@@ -74,7 +74,7 @@ check("images are lazy-loaded with reserved space",
 n_render = sum(1 for v in gm.values() if v.get("kind") == "render")
 n_keyword = sum(1 for v in gm.values() if v.get("kind") == "keyword")
 check("README image counts match data",
-      f"（82 条，`kind=original`" in readme and f"（{n_render} 条，`同风格`" in readme
+      f"（{len(orig)} 条，`kind=original`" in readme and f"（{n_render} 条，`同风格`" in readme
       and f"（{n_keyword} 条，`关键词首条`" in readme,
       f"render {n_render} keyword {n_keyword}")
 

@@ -395,7 +395,10 @@
     "UI插画",
     "几何色块",
     "bianpingshiliangchahua",
-    "矢量扁平"
+    "矢量扁平",
+    "渐变网格",
+    "网格渐变",
+    "gradient mesh"
    ],
    "tags": []
   },
@@ -4276,7 +4279,10 @@
     "青花瓷",
     "青花",
     "青花瓷风格",
-    "qinghuaciyouxiacai"
+    "qinghuaciyouxiacai",
+    "琉璃",
+    "琉璃釉",
+    "colored glaze ceramic"
    ],
    "tags": []
   },
@@ -4619,7 +4625,10 @@
     "digital origami art",
     "paper",
     "craft",
-    "zhiyizhehencengdie"
+    "zhiyizhehencengdie",
+    "纸箱手工",
+    "瓦楞纸手工",
+    "cardboard craft"
    ],
    "tags": []
   },

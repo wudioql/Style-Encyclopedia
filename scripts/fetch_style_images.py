@@ -174,13 +174,14 @@ def credit_line(rec):
 
 
 def thumb_webp(raw):
+    """返回 (webp bytes, w, h)；同时给出宽高，前端才能预留位置避免跳动。"""
     from PIL import Image
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     if im.width > THUMB or im.height > THUMB:
         im.thumbnail((THUMB, THUMB), Image.LANCZOS)
     buf = io.BytesIO()
     im.save(buf, "WEBP", quality=QUALITY, method=6)
-    return buf.getvalue()
+    return buf.getvalue(), im.width, im.height
 
 
 def main(argv=None):
@@ -235,12 +236,13 @@ def main(argv=None):
             continue
         try:
             raw = get_bytes(rec["remote"])
-            webp = thumb_webp(raw)
+            webp, tw, th = thumb_webp(raw)
         except Exception as e:                                # noqa: BLE001
             misses.append((eid, q, f"download failed: {e}"))
             continue
         (ROOT / local_rel).write_bytes(webp)
         rec["bytes"] = len(webp)
+        rec["w"], rec["h"] = tw, th
         rec["src_bytes"] = len(raw)
         manifest[eid] = {k: rec[k] for k in
                          ("source", "remote", "page", "title", "creator", "date",

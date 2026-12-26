@@ -48,11 +48,12 @@ print("英文未命中:", miss_en)
 print("\n== B. 搜索'家族名泛匹配'噪声量化 ==")
 def own_fields(e): return " ".join([e['name_zh'],e['name_en'],e['id']]+e.get('aliases',[])+[v['name_zh']+" "+(v.get('name_en') or "") for v in e.get('variants',[])]+e.get('tags',[])).lower()
 def full_hay(e): return " ".join([own_fields(e), e.get('family',''), e.get('sub_label',''), e.get('from_family','')]).lower()
+print("规则：家族/子类名只做加分，不再单独构成命中（2026-12-26 起）；第二列是旧行为，留作对照。")
 for q in ["故障","像素","复古","数字","摄影","漫画"]:
     ql=q.lower()
     own = [e['id'] for e in entries if ql in own_fields(e)]
     full = [e['id'] for e in entries if ql in full_hay(e)]
-    print(f"搜'{q}': 实际相关(自有字段命中) {len(own)} 条, 当前实现命中 {len(full)} 条, 其中仅因家族/子类名命中 {len(full)-len(own)} 条")
+    print(f"搜'{q}': 命中 {len(own)} 条（旧实现 {len(full)} 条，其中 {len(full)-len(own)} 条只因家族/子类名）")
 
 print("\n== C. 别名搜索贡献度（若无别名，哪些常用查询会失败） ==")
 queries = ["赛璐璐","二次元","平涂","厚涂","三渲二","水彩","水粉","版画","浮雕","做旧","颗粒","漏光","双重曝光","丁达尔","散景","逆光"]

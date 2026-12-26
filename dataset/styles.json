@@ -1322,7 +1322,10 @@
     "UI插画",
     "几何色块",
     "bianpingshiliangchahua",
-    "矢量扁平"
+    "矢量扁平",
+    "渐变网格",
+    "网格渐变",
+    "gradient mesh"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -8329,7 +8332,10 @@
     "青花瓷",
     "青花",
     "青花瓷风格",
-    "qinghuaciyouxiacai"
+    "qinghuaciyouxiacai",
+    "琉璃",
+    "琉璃釉",
+    "colored glaze ceramic"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -8919,7 +8925,10 @@
     "digital origami art",
     "paper",
     "craft",
-    "zhiyizhehencengdie"
+    "zhiyizhehencengdie",
+    "纸箱手工",
+    "瓦楞纸手工",
+    "cardboard craft"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
