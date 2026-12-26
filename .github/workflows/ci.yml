@@ -8,13 +8,13 @@ jobs:
   build-and-smoke:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
       - name: Build validation (fail-closed)
         run: python3 tools/build.py --check
       - name: Rebuild and confirm index.html and taxonomy.json are committed in sync
@@ -41,8 +41,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: build-and-smoke
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install Playwright and Chromium
@@ -69,13 +69,13 @@ jobs:
     runs-on: ubuntu-latest
     needs: build-and-smoke
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
       - name: Install Chromium
         run: |
           pip install playwright
@@ -87,8 +87,7 @@ jobs:
           sleep 2
       - name: Lighthouse gate (a11y, best-practices, seo >= 0.9)
         env:
-          CHROME_PATH: ${{ github.workspace }}/.chromium-path
           SE_URL: http://127.0.0.1:8010/index.html
         run: |
           python3 -c "from playwright.sync_api import sync_playwright as s; p=s().start(); open('.chromium-path','w').write(p.chromium.executable_path); p.stop()"
-          python3 tests/lighthouse_gate.py
+          CHROME_PATH="$(cat .chromium-path)" python3 tests/lighthouse_gate.py

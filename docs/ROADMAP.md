@@ -75,7 +75,7 @@
 | P1-3 余项（已结案） | 同族高重叠对 5 组已人工复核（2026-12-26），全部保留、不合并 | `audit_data.py` 第 10 节 | 无。逐对理由：扁平矢量插画 vs 扁平企业插画（泛类 vs 人物弯肢专用子类）；日系厚涂绘画感 vs 赛璐璐厚涂结合（无描线纯厚涂 vs 平涂底+厚涂点缀）；巴洛克油画 vs 纪实风俗油画（聚光动势 vs 日常写实铺陈）；半写实二次元 vs 国风半写实CG（通用二次元体积 vs 仙侠CG建模质感）；高调棚拍摄影 vs 低调戏剧棚拍（明暗相反，Jaccard 假阳性）。audit §10 保留为报告项，阈值命中不自动触发合并 |
 | P1-3 余项（已结案） | 题材标签 light-novel-illustration 已改写为格式标签：name_zh 轻小说封面插画、name_en light novel cover art、impression/texture 改为格式语义（竖版封面+标题留白），audit §7 复测 0/74 | `audit_data.py` 第 7 节 | 无。判定依据：标签层承载格式+典型完成度（先例：游戏宣传立绘、主视觉图、电视动画风），原字段的"插画风"表述读作越层风格短语，故改写而非删除/升格条目 |
 | 构建警告（已清零） | 6 条 name_en 色彩词已去掉：cyberpunk-neon-noir、neon-grid-vaporwave-art、neon-particle-urban-art、lacquer-painting、high-key-studio-photography、albumen-print；旧名写入 aliases，搜索基准 46/46 不变 | `build.py --check` 警告 0 | 无 |
-| P0-4 余项 | CI 的浏览器任务与 Lighthouse 任务尚未在 GitHub 实跑 | 推送后查看 `browser`、`lighthouse` 任务 | 失败则修正依赖安装步骤；Lighthouse 的 CHROME_PATH 方式未在 CI 验证 |
+| P0-4 余项（已处置） | CI 已在 GitHub 实跑（2026-12-26 远端首推，旧基线）：build-and-smoke 与 browser 任务通过；lighthouse 失败于 CHROME_PATH 配置错误（env 指向存路径的文本文件本身，spawn EACCES），已修复并本地以同一错误配置复现验证 PASS（三项均 1.0） | `tests/lighthouse_gate.py`、`.github/workflows/ci.yml` | 统一历史（rebase 至远端 .gitignore 提交之上）推送后在 GitHub 复跑确认；actions 主版本同步升 v7、Node 升 24，消除 Node 20 弃用警告 |
 | P0-4 余项（已解决） | 仓库已有完整提交历史，CI 的 `git diff --exit-code` 步骤有意义 | `git log --oneline` | 无（GitHub 实跑仍待推送后确认，见上行） |
 
 ## 3. 许可决定（已定）
