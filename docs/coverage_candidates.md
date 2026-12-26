@@ -90,3 +90,34 @@
 - 新增修饰 2 条：`lofi-low-fidelity-texture`、`blue-hour-twilight-lighting`。
 - `tools/build.py` 的 `TAG_GROUPS` 枚举新增「氛围与亚文化」，这是唯一的结构改动；可以随时撤回，撤回时需要同步移除这一组的标签。
 - 新增题材标签的 origin 为「项目补写」，因此 `docs/provenance.md` 的题材标签行新增了项目补写一列的计数。
+
+## 6. 第二批入库记录（2026-12-26，P1-1）
+
+按第 4 节六项准入标准逐条过筛后新增 **25 条**（327 → 352），全部 `origin=常识补全`，家族沿用现有家族（不新建家族）：
+
+| 家族 | 新增条目 |
+|---|---|
+| A4 复古数字与故障美学 | 显像管扫描线`crt-scanline-render`、VHS 录像带劣化`vhs-tape-degradation`、数据摩什压缩失真`datamosh-compression-glitch`、字符画网格`ascii-art-render` |
+| A4 像素艺术 | 单比特抖动渲染`one-bit-dither-render` |
+| A3 材质特效与生成渲染 | 红蓝立体分色`anaglyph-red-cyan-3d` |
+| B 纪实·时尚·光学实验 | 多重曝光叠影`double-exposure-photography`、超广角透视`ultra-wide-lens-perspective` |
+| B 暗房与古典工艺 | 针孔摄影`pinhole-camera-photography`、铂金印相`platinum-palladium-print`、画意摄影柔焦`pictorialism-soft-focus` |
+| C1 日本传统·浮世绘与琳派 | 新版画`shin-hanga-woodblock` |
+| C1 细密·宗教·民间 | 哥特祭坛画`gothic-altarpiece-panel` |
+| C2 古典油画与学院 | 风格主义拉长人体`mannerism-elongated-figure` |
+| C2 现代艺术运动 | 达达拼贴`dada-collage`、素人艺术`naive-art-expression`、哈德逊河画派`hudson-river-school-landscape`、光亮派`luminism-light-atmosphere`、象征主义`symbolism-dream-allegory`、日本主义`japonisme-flat-pattern`、色调主义`tonalism-muted-landscape`、社会主义现实主义`socialist-realism-heroic` |
+| D1 装饰艺术与平面构成 | 工艺美术运动`arts-and-crafts-ornament`、风格派网格`de-stijl-grid` |
+| D1 海报·矢量·绘本图形 | 迷幻海报`psychedelic-poster-art` |
+
+**没入库的与理由**
+
+| 候选 | 处理 | 理由 |
+|---|---|---|
+| 光绘 light painting | 并入 `long-exposure-trails` 作折叠变体 + 别名 | 与「长曝光光轨」同族且 `name_en` 词元 Jaccard 0.6，视觉结果与既有条目重叠（标准 3） |
+| 镜头色差 chromatic aberration | 未收 | 单一镜头缺陷，属可叠加的修饰而非画风（标准 4） |
+| 荷兰角、仰拍俯拍、蝴蝶光 | 未收 | 是构图与打光手法，应进「修饰」体系，不该占条目位 |
+| selfie / vogue / cosplay / sitcom still | 未收 | `name_en` 无法脱离拍摄对象（标准 5） |
+| Biopunk、Atompunk、Vorticism、Rayonism、Biedermeier 等 | 未收 | 提示词清单里出现频次低或视觉特征不可辨认（标准 1、2） |
+| 情绪词（nocturnal、melancholic、uncanny…） | 未收 | 写进提示词只会让画面发糊（第 5 节） |
+
+新增条目均带中文观感、可直接复制的英文质感短语、中文别名与英文别名；搜索基准同步加 33 条用例（`tests/search_cases.json`，78 → 111 条，全部通过）。

@@ -83,7 +83,7 @@
     },
     {
      "name": "材质特效与生成渲染",
-     "count": 5
+     "count": 6
     },
     {
      "name": "风格化3D卡通",
@@ -91,14 +91,14 @@
     },
     {
      "name": "复古数字与故障美学",
-     "count": 12
+     "count": 16
     },
     {
      "name": "像素艺术",
-     "count": 7
+     "count": 8
     }
    ],
-   "count": 156,
+   "count": 162,
    "subgroups": [
     {
      "id": "A1",
@@ -181,7 +181,7 @@
     {
      "id": "A3",
      "label": "A3 · 3D 虚拟与渲染",
-     "count": 32,
+     "count": 33,
      "families": [
       {
        "name": "写实PBR与产品渲染",
@@ -197,7 +197,7 @@
       },
       {
        "name": "材质特效与生成渲染",
-       "count": 5
+       "count": 6
       },
       {
        "name": "风格化3D卡通",
@@ -208,15 +208,15 @@
     {
      "id": "A4",
      "label": "A4 · 数字原生（像素/故障/复古）",
-     "count": 19,
+     "count": 24,
      "families": [
       {
        "name": "复古数字与故障美学",
-       "count": 12
+       "count": 16
       },
       {
        "name": "像素艺术",
-       "count": 7
+       "count": 8
       }
      ]
     }
@@ -229,7 +229,7 @@
    "families": [
     {
      "name": "纪实·时尚·光学实验",
-     "count": 12
+     "count": 14
     },
     {
      "name": "胶片与颗粒",
@@ -245,23 +245,23 @@
     },
     {
      "name": "暗房与古典工艺",
-     "count": 7
+     "count": 10
     },
     {
      "name": "题材摄影",
      "count": 4
     }
    ],
-   "count": 49,
+   "count": 54,
    "subgroups": [
     {
      "id": "B",
      "label": "摄影影像",
-     "count": 49,
+     "count": 54,
      "families": [
       {
        "name": "纪实·时尚·光学实验",
-       "count": 12
+       "count": 14
       },
       {
        "name": "胶片与颗粒",
@@ -277,7 +277,7 @@
       },
       {
        "name": "暗房与古典工艺",
-       "count": 7
+       "count": 10
       },
       {
        "name": "题材摄影",
@@ -294,11 +294,11 @@
    "families": [
     {
      "name": "日本传统·浮世绘与琳派",
-     "count": 6
+     "count": 7
     },
     {
      "name": "细密·宗教·民间",
-     "count": 7
+     "count": 8
     },
     {
      "name": "中国水墨与工笔",
@@ -306,11 +306,11 @@
     },
     {
      "name": "现代艺术运动",
-     "count": 15
+     "count": 23
     },
     {
      "name": "古典油画与学院",
-     "count": 12
+     "count": 13
     },
     {
      "name": "水彩与透明系",
@@ -341,20 +341,20 @@
      "count": 7
     }
    ],
-   "count": 101,
+   "count": 112,
    "subgroups": [
     {
      "id": "C1",
      "label": "C1 · 东方传统",
-     "count": 19,
+     "count": 21,
      "families": [
       {
        "name": "日本传统·浮世绘与琳派",
-       "count": 6
+       "count": 7
       },
       {
        "name": "细密·宗教·民间",
-       "count": 7
+       "count": 8
       },
       {
        "name": "中国水墨与工笔",
@@ -365,15 +365,15 @@
     {
      "id": "C2",
      "label": "C2 · 西方古典与近现代",
-     "count": 27,
+     "count": 36,
      "families": [
       {
        "name": "现代艺术运动",
-       "count": 15
+       "count": 23
       },
       {
        "name": "古典油画与学院",
-       "count": 12
+       "count": 13
       }
      ]
     },
@@ -428,27 +428,27 @@
    "families": [
     {
      "name": "装饰艺术与平面构成",
-     "count": 12
+     "count": 14
     },
     {
      "name": "海报·矢量·绘本图形",
-     "count": 9
+     "count": 10
     }
    ],
-   "count": 21,
+   "count": 24,
    "subgroups": [
     {
      "id": "D1",
      "label": "D1 · 平面装饰与图形传达",
-     "count": 21,
+     "count": 24,
      "families": [
       {
        "name": "装饰艺术与平面构成",
-       "count": 12
+       "count": 14
       },
       {
        "name": "海报·矢量·绘本图形",
-       "count": 9
+       "count": 10
       }
      ]
     }

@@ -70,7 +70,7 @@ python3 scripts/materialize_specs.py
 
 | 池 | 含义 | 页面呈现 |
 |---|---|---|
-| `entries` | 风格条目（当前 327） | 大纲树钻取的主体，复制风格名 / 完整提示 |
+| `entries` | 风格条目（当前 352） | 大纲树钻取的主体，复制风格名 / 完整提示 |
 | `modifiers` | 可叠加修饰（光影、材质、复古劣化，当前 65） | 横向层，与任一条目组合成提示词 |
 | `content_tags` | 题材/用途标签（当前 67） | 横向层，拼在风格之后表题材 |
 | `variant_archive` | 已折叠变体与被合并条目的全文档案（当前 77，`disposition` 取值 `variant` / `merged` / `tag_alias`） | 不渲染进页面；条目上只保留变体名称索引供搜索 |
@@ -79,7 +79,7 @@ python3 scripts/materialize_specs.py
 
 修饰与标签字段相同，另有 `group`（修饰分组）或 `from_family`（旧家族来源，须为现行家族名或留空；题材标签的 `group` 为 6 个题材域之一，用于侧栏分组）。
 
-条目可选 `visual_zh`（构图/色彩/光线/质感，各为短中文短语，现已对全部 327 条写入，构建校验为必填）。
+条目可选 `visual_zh`（构图/色彩/光线/质感，各为短中文短语，现已对全部 352 条写入，构建校验为必填）。
 
 `variant_archive.disposition`：`variant` 与 `merged` 的 `host_id` 必须是现存条目；`tag_alias` 的 `host_id` 指向 `content_tags` 中的题材标签（表示原为标签、现已转为别名）。构建脚本会校验这三种取值与对应宿主。
 

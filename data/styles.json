@@ -678,7 +678,10 @@
     "慢门",
     "long exposure",
     "流光",
-    "zhangbaoguangguanggui"
+    "zhangbaoguangguanggui",
+    "光绘",
+    "光影涂鸦",
+    "light painting"
    ],
    "branch": "B",
    "branch_label": "摄影影像",
@@ -686,7 +689,13 @@
    "sub_id": "B",
    "sub_label": "摄影影像",
    "tags": [],
-   "variants": [],
+   "variants": [
+    {
+     "id": "light-painting-trails",
+     "name_zh": "光绘",
+     "name_en": "light painting exposure"
+    }
+   ],
    "visual_zh": {
     "构图": "引导线轨迹构图",
     "色彩": "光带彩色渐变",
@@ -10066,6 +10075,729 @@
     "色彩": "黑白红块",
     "光线": "无重力",
     "质感": "哑光平涂"
+   }
+  },
+  {
+   "id": "crt-scanline-render",
+   "name_zh": "显像管扫描线",
+   "name_en": "CRT scanline render",
+   "family": "复古数字与故障美学",
+   "impression_zh": "像隔着一台老显像管电视看画面：横向扫描线均匀铺满，亮部边缘溢出彩色辉光，四角发暗，细节糊成柔和的辉光块。",
+   "texture_phrase_en": "horizontal scanline overlay, phosphor glow bloom, slight color fringe, dark vignette corners, low resolution raster",
+   "aliases": [
+    "CRT",
+    "扫描线",
+    "显像管",
+    "阴极射线管",
+    "老电视",
+    "crt scanlines",
+    "old tv screen",
+    "xianxianguansaomiaoxian"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A4",
+   "sub_label": "A4 · 数字原生（像素/故障/复古）",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "屏幕内逐行扫描",
+    "色彩": "荧光三色偏绿蓝",
+    "光线": "亮部辉光溢出",
+    "质感": "扫描线间隙"
+   }
+  },
+  {
+   "id": "vhs-tape-degradation",
+   "name_zh": "VHS 录像带劣化",
+   "name_en": "VHS tape degradation",
+   "family": "复古数字与故障美学",
+   "impression_zh": "像翻录过很多遍的录像带：颜色渗出边缘、细节糊成一团，底部偶尔滚过雪花噪点带，左上角叠着发虚的时间码。",
+   "texture_phrase_en": "color bleed and chroma smear, soft tape noise, tracking distortion band, dropout artifacts, timestamp overlay",
+   "aliases": [
+    "VHS",
+    "录像带",
+    "磁带",
+    "老录像",
+    "vhs aesthetic",
+    "analog video",
+    "ludaiuliehua"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A4",
+   "sub_label": "A4 · 数字原生（像素/故障/复古）",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "画幅裁切带黑边",
+    "色彩": "渗色偏品红",
+    "光线": "泛白低对比",
+    "质感": "磁带噪点"
+   }
+  },
+  {
+   "id": "datamosh-compression-glitch",
+   "name_zh": "数据摩什压缩失真",
+   "name_en": "datamosh compression glitch",
+   "family": "复古数字与故障美学",
+   "impression_zh": "压缩块把画面撕开：运动物体的像素被拖到别的画面上，色块沿运动方向拉成长条，红绿蓝通道各自错位。",
+   "texture_phrase_en": "compression macroblock artifacts, motion vector smearing, RGB channel split, pixel drag trails",
+   "aliases": [
+    "datamosh",
+    "压缩失真",
+    "视频压缩故障",
+    "色块拖尾",
+    "glitch compression",
+    "shujumoshisuozhen"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A4",
+   "sub_label": "A4 · 数字原生（像素/故障/复古）",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "运动拖尾错位",
+    "色彩": "通道错位三色边",
+    "光线": "突变闪白",
+    "质感": "马赛克块"
+   }
+  },
+  {
+   "id": "ascii-art-render",
+   "name_zh": "字符画网格",
+   "name_en": "ASCII art render",
+   "family": "复古数字与故障美学",
+   "impression_zh": "整张图由等宽字符拼成：亮处是稀疏的点和逗号，暗处是密集的 @ 与 #，远看是照片，近看全是文本。",
+   "texture_phrase_en": "monospaced character grid, luminance mapped to glyph density, terminal palette on black",
+   "aliases": [
+    "ASCII",
+    "字符画",
+    "文本画",
+    "终端画",
+    "ascii art",
+    "character art",
+    "zifuhuawangge"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A4",
+   "sub_label": "A4 · 数字原生（像素/故障/复古）",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "等宽字符栅格",
+    "色彩": "单色终端色",
+    "光线": "密度表示明暗",
+    "质感": "字符点阵"
+   }
+  },
+  {
+   "id": "one-bit-dither-render",
+   "name_zh": "单比特抖动渲染",
+   "name_en": "1-bit dithered render",
+   "family": "像素艺术",
+   "impression_zh": "只有黑与白两个值，灰阶全靠规则的点阵抖动模拟，过渡处出现细密斜纹网，像早期单色电脑的截图。",
+   "texture_phrase_en": "pure black and white, ordered dithering, Bayer pattern, hard pixel edges, no gradients",
+   "aliases": [
+    "1-bit",
+    "二值",
+    "单色位图",
+    "抖动",
+    "dither",
+    "monochrome bitmap",
+    "danbitecucidong"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A4",
+   "sub_label": "A4 · 数字原生（像素/故障/复古）",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "硬边剪影",
+    "色彩": "纯黑纯白",
+    "光线": "抖动点阵模拟层次",
+    "质感": "二值网纹"
+   }
+  },
+  {
+   "id": "anaglyph-red-cyan-3d",
+   "name_zh": "红蓝立体分色",
+   "name_en": "anaglyph stereoscopic 3D",
+   "family": "材质特效与生成渲染",
+   "impression_zh": "物体边缘分出一红一青两道错位描边，戴上红蓝眼镜才有纵深，裸眼看是一层重影。",
+   "texture_phrase_en": "red and cyan channel offset, stereoscopic ghosting, saturated primaries, doubled outlines",
+   "aliases": [
+    "红蓝分色",
+    "红蓝3D",
+    "立体电影",
+    "anaglyph",
+    "red cyan 3d",
+    "stereoscopic",
+    "honglanliti"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A3",
+   "sub_label": "A3 · 3D 虚拟与渲染",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "双重轮廓错位",
+    "色彩": "红青互补",
+    "光线": "平行错位投影",
+    "质感": "边缘重影"
+   }
+  },
+  {
+   "id": "double-exposure-photography",
+   "name_zh": "多重曝光叠影",
+   "name_en": "double exposure photography",
+   "family": "纪实·时尚·光学实验",
+   "impression_zh": "两张画面半透明地叠在一起：人像的轮廓里嵌着树林或街道，亮部互相穿透，暗部相撞处发黑。",
+   "texture_phrase_en": "two frames overlaid, transparent blending, bright areas merge, dark areas crush",
+   "aliases": [
+    "多重曝光",
+    "双曝光",
+    "叠影",
+    "double exposure",
+    "overlay exposure",
+    "duochongbaoguang"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "两层图像互相穿透",
+    "色彩": "低饱和叠加",
+    "光线": "亮部相加",
+    "质感": "半透明层叠"
+   }
+  },
+  {
+   "id": "ultra-wide-lens-perspective",
+   "name_zh": "超广角透视",
+   "name_en": "ultra wide angle perspective",
+   "family": "纪实·时尚·光学实验",
+   "impression_zh": "近处的东西被撑得巨大，直线到画面边缘弯成弧，前景贴脸、远景被推远，空间被拉长。",
+   "texture_phrase_en": "ultra wide angle distortion, exaggerated foreground scale, converging verticals, edge curvature",
+   "aliases": [
+    "广角",
+    "超广角",
+    "鱼眼边缘",
+    "wide angle",
+    "ultrawide",
+    "chaoguangjiaotoushi"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "前景挤压边缘拉弯",
+    "色彩": "通透高饱和",
+    "光线": "深景深全域清晰",
+    "质感": "桶形畸变"
+   }
+  },
+  {
+   "id": "pinhole-camera-photography",
+   "name_zh": "针孔摄影",
+   "name_en": "pinhole camera photography",
+   "family": "暗房与古典工艺",
+   "impression_zh": "整张图都柔和发虚，没有一处真正锐利，四角压暗成椭圆，长曝光让云和人拖出模糊。",
+   "texture_phrase_en": "pinhole softness, infinite depth of field, heavy vignette, long exposure blur",
+   "aliases": [
+    "针孔相机",
+    "针孔成像",
+    "pinhole",
+    "camera obscura",
+    "zhenkongsheying"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "中心暗角椭圆",
+    "色彩": "低饱和偏暖",
+    "光线": "均匀漫射",
+    "质感": "全域柔焦"
+   }
+  },
+  {
+   "id": "platinum-palladium-print",
+   "name_zh": "铂金印相",
+   "name_en": "platinum palladium print",
+   "family": "暗房与古典工艺",
+   "impression_zh": "灰阶极长且带暖褐调，高光不刺眼、暗部仍有细节，纸面是哑光丝绒感，像一百年前的原作照片。",
+   "texture_phrase_en": "platinum print tonal range, warm brown black, matte paper surface, delicate highlight detail",
+   "aliases": [
+    "铂金印相",
+    "钯金印相",
+    "铂盐印相",
+    "platinum print",
+    "palladium print",
+    "bojinyinxiang"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "大画幅静穆",
+    "色彩": "暖褐灰阶",
+    "光线": "柔和长过渡",
+    "质感": "哑光纸纤维"
+   }
+  },
+  {
+   "id": "pictorialism-soft-focus",
+   "name_zh": "画意摄影柔焦",
+   "name_en": "pictorialism soft focus",
+   "family": "暗房与古典工艺",
+   "impression_zh": "有意虚焦加柔光，再叠手工印相的刷痕，人物轮廓被光晕吃掉，照片看起来更像炭笔素描。",
+   "texture_phrase_en": "soft focus diffusion, hand coated print texture, romantic haze, glowing highlights",
+   "aliases": [
+    "画意摄影",
+    "柔焦画意",
+    "pictorialism",
+    "soft focus vintage",
+    "huayisheyingroujiao"
+   ],
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "柔化主体居中",
+    "色彩": "单色褐调",
+    "光线": "逆光雾化",
+    "质感": "手工印相刷痕"
+   }
+  },
+  {
+   "id": "mannerism-elongated-figure",
+   "name_zh": "风格主义拉长人体",
+   "name_en": "mannerism elongated figure",
+   "family": "古典油画与学院",
+   "impression_zh": "人体被故意拉长，脖子与手指细得反常，姿势扭成 S 形，颜色酸绿粉紫，空间浅而拥挤。",
+   "texture_phrase_en": "elongated proportions, serpentine twisting pose, acid pastel palette, compressed shallow space",
+   "aliases": [
+    "风格主义",
+    "矫饰主义",
+    "mannerism",
+    "elongated figures",
+    "fenggezhuyilachang"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "螺旋扭转姿态",
+    "色彩": "酸绿粉紫",
+    "光线": "冷调舞台光",
+    "质感": "平滑瓷面笔触"
+   }
+  },
+  {
+   "id": "gothic-altarpiece-panel",
+   "name_zh": "哥特祭坛画",
+   "name_en": "gothic altarpiece panel",
+   "family": "细密·宗教·民间",
+   "impression_zh": "金底上排着成排圣徒，人物瘦长、手指细尖，衣褶折线硬挺，颜色来自蛋彩与贴在木板上的金箔。",
+   "texture_phrase_en": "gold ground panel, elongated saints in rows, egg tempera color, hard drapery folds, arched frame",
+   "aliases": [
+    "哥特祭坛画",
+    "中世纪祭坛画",
+    "金底圣像",
+    "gothic panel",
+    "gold ground altarpiece",
+    "getejitanhua"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C1",
+   "sub_label": "C1 · 东方传统",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "分层横向排列",
+    "色彩": "金底红蓝",
+    "光线": "象征性无影",
+    "质感": "蛋彩金箔"
+   }
+  },
+  {
+   "id": "shin-hanga-woodblock",
+   "name_zh": "新版画",
+   "name_en": "shin hanga woodblock",
+   "family": "日本传统·浮世绘与琳派",
+   "impression_zh": "用浮世绘的技法画现代风景：夜色里的灯、雪与月，渐变晕染干净利落，气氛安静抒情。",
+   "texture_phrase_en": "shin hanga woodblock print, bokashi gradient sky, fine keyblock linework, lyrical night scene",
+   "aliases": [
+    "新版画",
+    "新浮世绘",
+    "shin-hanga",
+    "new woodblock print",
+    "xinbanhua"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C1",
+   "sub_label": "C1 · 东方传统",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "竖幅景深",
+    "色彩": "冷蓝渐变",
+    "光线": "夜色与灯火",
+    "质感": "木版渐变"
+   }
+  },
+  {
+   "id": "dada-collage",
+   "name_zh": "达达拼贴",
+   "name_en": "dada collage",
+   "family": "现代艺术运动",
+   "impression_zh": "报纸剪报、照片与文字随手贴在一起，比例荒诞，黑白网点混着撕纸毛边，旁边还挂一句没头没脑的标语。",
+   "texture_phrase_en": "cut paper collage, newsprint halftone, torn edges, absurd juxtaposition, letterpress type",
+   "aliases": [
+    "达达",
+    "达达主义",
+    "dada",
+    "dadaism",
+    "photomontage",
+    "dadapintie"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "错位拼贴叠放",
+    "色彩": "黑白加单色",
+    "光线": "平光无影",
+    "质感": "剪报网点"
+   }
+  },
+  {
+   "id": "naive-art-expression",
+   "name_zh": "素人艺术",
+   "name_en": "naive art",
+   "family": "现代艺术运动",
+   "impression_zh": "透视故意不对，房子和人一样高，颜色鲜艳直接铺平，线条笨拙但可爱，像没受过训练的人画的。",
+   "texture_phrase_en": "flat naive perspective, bold simple outlines, bright unmixed colors, childlike arrangement",
+   "aliases": [
+    "素人艺术",
+    "原生艺术",
+    "稚拙艺术",
+    "naive art",
+    "art brut",
+    "outsider art",
+    "surenyishu"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "平面错透视",
+    "色彩": "鲜亮纯色",
+    "光线": "无明暗平光",
+    "质感": "平涂厚颜料"
+   }
+  },
+  {
+   "id": "hudson-river-school-landscape",
+   "name_zh": "哈德逊河画派",
+   "name_en": "Hudson River school landscape",
+   "family": "现代艺术运动",
+   "impression_zh": "巨大山谷与瀑布被金色晨光笼罩，细节密到每片树叶都画，气氛庄严，尺幅像在逼你仰望自然。",
+   "texture_phrase_en": "panoramic wilderness, golden atmospheric light, meticulous foliage detail, sublime scale",
+   "aliases": [
+    "哈德逊河画派",
+    "美国风景画派",
+    "Hudson River school",
+    "hadexunhehuapai"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "全景纵深",
+    "色彩": "金黄褐绿",
+    "光线": "晨曦逆光",
+    "质感": "细腻油彩"
+   }
+  },
+  {
+   "id": "luminism-light-atmosphere",
+   "name_zh": "光亮派",
+   "name_en": "luminism",
+   "family": "现代艺术运动",
+   "impression_zh": "空气本身在发光，水面像镜子，物体边缘都消融在光里，画面安静得能听见风。",
+   "texture_phrase_en": "glowing atmospheric haze, mirror still water, dissolved edges, serene cool light",
+   "aliases": [
+    "光亮派",
+    "光色主义",
+    "luminism",
+    "luminous landscape",
+    "guangliangpai"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "水平线极简",
+    "色彩": "冷暖微差灰",
+    "光线": "均匀发光的空气",
+    "质感": "无笔触平滑"
+   }
+  },
+  {
+   "id": "symbolism-dream-allegory",
+   "name_zh": "象征主义",
+   "name_en": "symbolism dream allegory",
+   "family": "现代艺术运动",
+   "impression_zh": "画面像一个梦的寓言：人物姿态凝固，颜色冷而浓，背景被压平，细节里藏着说不清的预兆。",
+   "texture_phrase_en": "dreamlike allegory, flat decorative background, muted jewel tones, frozen poses",
+   "aliases": [
+    "象征主义",
+    "symbolism",
+    "symbolist",
+    "allegorical",
+    "xiangzhengzhuyi"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "对称凝固",
+    "色彩": "暗调宝石色",
+    "光线": "无源柔光",
+    "质感": "平涂带装饰线"
+   }
+  },
+  {
+   "id": "japonisme-flat-pattern",
+   "name_zh": "日本主义",
+   "name_en": "japonisme flat pattern",
+   "family": "现代艺术运动",
+   "impression_zh": "西方画面里被塞进浮世绘的构图：视点抬高、前景切片遮挡、轮廓线加平涂，扇面与屏风直接出现在画中。",
+   "texture_phrase_en": "ukiyo-e inspired flat patterns, high viewpoint, cropped framing, decorative outlines",
+   "aliases": [
+    "日本主义",
+    "日本趣味",
+    "japonisme",
+    "japonism",
+    "浮世绘风油画",
+    "ribenzhuyi"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "高视点截取",
+    "色彩": "平涂对比色",
+    "光线": "均匀无影",
+    "质感": "线描平涂"
+   }
+  },
+  {
+   "id": "tonalism-muted-landscape",
+   "name_zh": "色调主义",
+   "name_en": "tonalism",
+   "family": "现代艺术运动",
+   "impression_zh": "整幅画被同一层薄雾罩住，只有一两种色调的细微差别，树影与地平线都糊在一起。",
+   "texture_phrase_en": "muted monochrome haze, soft tonal gradation, indeterminate silhouettes, quiet mood",
+   "aliases": [
+    "色调主义",
+    "灰调风景",
+    "tonalism",
+    "tonalist",
+    "tone painting",
+    "sediaozhuyi"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "极简剪影",
+    "色彩": "单色系微差",
+    "光线": "黄昏薄雾",
+    "质感": "薄涂罩染"
+   }
+  },
+  {
+   "id": "arts-and-crafts-ornament",
+   "name_zh": "工艺美术运动",
+   "name_en": "arts and crafts ornament",
+   "family": "装饰艺术与平面构成",
+   "impression_zh": "藤蔓、花叶与鸟被压平成重复图案，线粗而匀，配色像天然染料，像墙纸与书页边饰。",
+   "texture_phrase_en": "flat repeating floral ornament, heavy even linework, natural dye palette, hand printed repeat",
+   "aliases": [
+    "工艺美术运动",
+    "莫里斯图案",
+    "arts and crafts",
+    "william morris pattern",
+    "gongyimeishuyundong"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "重复图案满铺",
+    "色彩": "植物染料色",
+    "光线": "无光平涂",
+    "质感": "木刻印线"
+   }
+  },
+  {
+   "id": "de-stijl-grid",
+   "name_zh": "风格派网格",
+   "name_en": "de stijl grid",
+   "family": "装饰艺术与平面构成",
+   "impression_zh": "只允许横竖黑线与红黄蓝三原色块，白底留空，网格不对称却严丝合缝地平衡。",
+   "texture_phrase_en": "black rectilinear grid, primary red yellow blue blocks, asymmetric balance, flat white ground",
+   "aliases": [
+    "风格派",
+    "新造型主义",
+    "de stijl",
+    "mondrian",
+    "neoplasticism",
+    "fenggepaiwangge"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "横竖网格分割",
+    "色彩": "三原色加白黑",
+    "光线": "无光平面",
+    "质感": "平涂硬边"
+   }
+  },
+  {
+   "id": "psychedelic-poster-art",
+   "name_zh": "迷幻海报",
+   "name_en": "psychedelic poster art",
+   "family": "海报·矢量·绘本图形",
+   "impression_zh": "文字被拉成弯曲的液态形状，互补色互相燃烧，对称的涡旋把人往里吸，整张海报在发烫。",
+   "texture_phrase_en": "melting wavy lettering, vibrating complementary colors, symmetrical swirls, flat silkscreen ink",
+   "aliases": [
+    "迷幻海报",
+    "迷幻艺术",
+    "psychedelic",
+    "psychedelia",
+    "60s poster",
+    "mihuanhaibao"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "origin": "常识补全",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "对称涡旋",
+    "色彩": "高饱和互补",
+    "光线": "荧光感",
+    "质感": "平印油墨"
+   }
+  },
+  {
+   "id": "socialist-realism-heroic",
+   "name_zh": "社会主义现实主义",
+   "name_en": "socialist realism heroic painting",
+   "impression_zh": "低视角仰拍的英雄式构图：劳动者与工人身姿挺拔，光线明亮乐观，颜色厚实正面，像宣传画放大的油画。",
+   "texture_phrase_en": "heroic low angle composition, idealized workers, bright optimistic lighting, thick positive colors, poster like oil",
+   "origin": "常识补全",
+   "aliases": [
+    "社会主义现实主义",
+    "苏联宣传画",
+    "英雄主义油画",
+    "socialist realism",
+    "soviet poster",
+    "shehuizhuyixianshizhuyi"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "family": "现代艺术运动",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "tags": [],
+   "variants": [],
+   "visual_zh": {
+    "构图": "低视角仰拍英雄式",
+    "色彩": "厚实暖调红棕",
+    "光线": "明亮正面光",
+    "质感": "油画厚涂加宣传画平涂"
    }
   }
  ],

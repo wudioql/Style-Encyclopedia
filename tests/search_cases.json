@@ -1,8 +1,14 @@
 {
  "description": "搜索基准：查询词 -> 期望命中的条目（mod:=修饰，tag:=题材）。通过率目标 ≥90%。",
  "cases": [
-    ["青绿山水", "mineral-pigment-painting"],
-    ["浮世绘师", "ukiyo-e-woodblock"],
+  [
+   "青绿山水",
+   "mineral-pigment-painting"
+  ],
+  [
+   "浮世绘师",
+   "ukiyo-e-woodblock"
+  ],
   [
    "赛璐璐",
    "cel-shaded-anime"
@@ -306,6 +312,138 @@
   [
    "backrooms",
    "tag:liminal-space-atmosphere"
+  ],
+  [
+   "扫描线",
+   "crt-scanline-render"
+  ],
+  [
+   "CRT",
+   "crt-scanline-render"
+  ],
+  [
+   "老电视",
+   "crt-scanline-render"
+  ],
+  [
+   "录像带",
+   "vhs-tape-degradation"
+  ],
+  [
+   "VHS",
+   "vhs-tape-degradation"
+  ],
+  [
+   "datamosh",
+   "datamosh-compression-glitch"
+  ],
+  [
+   "字符画",
+   "ascii-art-render"
+  ],
+  [
+   "ASCII",
+   "ascii-art-render"
+  ],
+  [
+   "抖动",
+   "one-bit-dither-render"
+  ],
+  [
+   "红蓝3D",
+   "anaglyph-red-cyan-3d"
+  ],
+  [
+   "多重曝光",
+   "double-exposure-photography"
+  ],
+  [
+   "广角",
+   "ultra-wide-lens-perspective"
+  ],
+  [
+   "针孔摄影",
+   "pinhole-camera-photography"
+  ],
+  [
+   "铂金印相",
+   "platinum-palladium-print"
+  ],
+  [
+   "画意摄影",
+   "pictorialism-soft-focus"
+  ],
+  [
+   "风格主义",
+   "mannerism-elongated-figure"
+  ],
+  [
+   "哥特祭坛画",
+   "gothic-altarpiece-panel"
+  ],
+  [
+   "新版画",
+   "shin-hanga-woodblock"
+  ],
+  [
+   "达达",
+   "dada-collage"
+  ],
+  [
+   "素人艺术",
+   "naive-art-expression"
+  ],
+  [
+   "哈德逊河",
+   "hudson-river-school-landscape"
+  ],
+  [
+   "光亮派",
+   "luminism-light-atmosphere"
+  ],
+  [
+   "象征主义",
+   "symbolism-dream-allegory"
+  ],
+  [
+   "日本主义",
+   "japonisme-flat-pattern"
+  ],
+  [
+   "色调主义",
+   "tonalism-muted-landscape"
+  ],
+  [
+   "工艺美术运动",
+   "arts-and-crafts-ornament"
+  ],
+  [
+   "风格派",
+   "de-stijl-grid"
+  ],
+  [
+   "迷幻海报",
+   "psychedelic-poster-art"
+  ],
+  [
+   "社会主义现实主义",
+   "socialist-realism-heroic"
+  ],
+  [
+   "光绘",
+   "long-exposure-trails"
+  ],
+  [
+   "shin hanga",
+   "shin-hanga-woodblock"
+  ],
+  [
+   "de stijl",
+   "de-stijl-grid"
+  ],
+  [
+   "naive art",
+   "naive-art-expression"
   ]
  ]
 }
