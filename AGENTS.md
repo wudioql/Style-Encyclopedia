@@ -129,6 +129,13 @@ python3 scripts/materialize_specs.py
 - 图片必须 `loading="lazy"` + 显式宽高 + `decoding="async"`，并且能在页面关闭、断网时隐藏或回落本地副本；打开首页不得请求任何图片。
 - 改版式只动 `tools/template.html`；改内容只动 `data/`；改完重跑构建，禁止直接编辑 `index.html` 作为交付手段。
 
+## 8.5 数据集与 MCP
+
+- `dataset/` 是**构建产物**（与 `index.html` 同级），由 `tools/build.py` 从 `data/` 生成：`styles.json`（全量）、`schema.json`、`presets.json`、`styles-commercial.json`（剔除 MegaStyle 来源记录）。禁止手改，改 `data/` 后重跑构建；CI 会 `git diff --exit-code -- dataset/`。
+- 记录级许可字段 `commercial_ok` 由 `origin` 派生（`MegaStyle 筛选改写` → false），不要手填。
+- `mcp/server.py` 只用标准库，读 `dataset/styles.json`；改检索规则时网页端（`tools/template.html` 的 `FIELDS`）与 MCP 端（`mcp/server.py` 的 `FIELDS`）必须同步，否则两边结果会不一致。
+- 测试：`tests/test_dataset.py`（schema/漂移/许可/预设）、`tests/test_mcp.py`（握手与 5 个工具）。
+
 ## 9. Git 工作流与提交规范
 
 - 提交前缀：`content:`（条目/分类数据）/ `fix:`（脚本或模板修复）/ `chore:`（文档与结构整理）。

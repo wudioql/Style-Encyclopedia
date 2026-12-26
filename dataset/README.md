@@ -7,6 +7,7 @@
 | `styles.json` | 全部 352 条风格 + 67 项修饰 + 73 个题材标签 + 分类骨架 + 许可声明 |
 | `schema.json` | JSON Schema（draft 2020-12），校验上面这份数据集 |
 | `presets.json` | 生成器预设：每条风格的「可复制短语」+ 各平台的组装模板 |
+| `styles-commercial.json` | **可商用子集**：剔除全部 MegaStyle 来源记录（242 条风格 + 60 项修饰），结构同上 |
 
 ## 数据结构（每条风格）
 
@@ -38,7 +39,7 @@ python3 tests/test_dataset.py       # 本目录三个文件：schema 校验 + �
 
 ## 许可
 
-数据整体为 **CC BY 4.0**，但标记 `origin: "MegaStyle 筛选改写"` 的 **125 项**（条目 110、修饰 7、变体档案 8）源自 MegaStyle 数据集，其官方条款只允许研究与教育用途；商业或生产用途须先剔除这些记录。署名建议：
+数据整体为 **CC BY 4.0**，但标记 `origin: "MegaStyle 筛选改写"` 的 **125 项**（条目 110、修饰 7、变体档案 8）源自 MegaStyle 数据集，其官方条款只允许研究与教育用途；商业或生产用途须先剔除这些记录。为此每条记录都带 `commercial_ok` 布尔值，顶层另有 `restricted_ids`（风格）与 `restricted_counts`（三个池子的数量）；直接拿 `styles-commercial.json` 就是已剔除的版本，不需要自己筛。署名建议：
 
 ```
 Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）

@@ -24,11 +24,17 @@ def load(p):
 
 src, ds = load("data/styles.json"), load("dataset/styles.json")
 sch, pre = load("dataset/schema.json"), load("dataset/presets.json")
+com = load("dataset/styles-commercial.json")
 
 check("dataset exported", bool(ds.get("styles")))
-check("styles match data/styles.json (no drift)", ds["styles"] == src["entries"],
+def strip(recs):
+    """导出时会加 commercial_ok（derived）；比对时忽略它。"""
+    return [{k: v for k, v in r.items() if k != "commercial_ok"} for r in recs]
+
+
+check("styles match data/styles.json (no drift)", strip(ds["styles"]) == src["entries"],
       f'{len(ds["styles"])} vs {len(src["entries"])}')
-check("modifiers + tags match", ds["modifiers"] == src["modifiers"] and ds["content_tags"] == src["content_tags"])
+check("modifiers + tags match", strip(ds["modifiers"]) == src["modifiers"] and ds["content_tags"] == src["content_tags"])
 check("counts match", ds["counts"]["entries"] == len(src["entries"]) and
       ds["counts"]["modifiers"] == len(src["modifiers"]))
 check("licence block present", ds["license"]["dataset"] == "CC BY 4.0" and
@@ -46,8 +52,19 @@ try:
 except ImportError:
     print("SKIP schema validation (jsonschema not installed)")
 else:
-    errs = list(jsonschema.Draft202012Validator(sch).iter_errors(ds))
+    v = jsonschema.Draft202012Validator(sch)
+    errs = list(v.iter_errors(ds))
     check("dataset validates against schema.json", not errs, "; ".join(e.message for e in errs[:3]))
+    errs_c = list(v.iter_errors(com))
+    check("commercial export validates against the same schema", not errs_c,
+          "; ".join(e.message for e in errs_c[:3]))
+
+check("commercial export drops every restricted style",
+      not any(not x.get("commercial_ok", True) for x in com["styles"]) and com["restricted_ids"] == [],
+      f'{len(com["styles"])} styles left')
+check("commercial export keeps the rest", len(com["styles"]) ==
+      sum(1 for x in ds["styles"] if x.get("commercial_ok", True)))
+check("commercial export states it is commercially clean", "已剔除" in com["license"]["dataset"])
 
 check("schema declares draft 2020-12", sch.get("$schema", "").endswith("2020-12/schema"))
 check("schema requires id/name/impression/texture on styles",

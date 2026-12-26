@@ -127,4 +127,10 @@ LICENSE                         CC BY 4.0 许可证
 
 **例外：MegaStyle 来源记录不适用上述商用许可。** 来源标记为 `MegaStyle 筛选改写` 的记录共 **125 项**（条目 110 条、修饰 7 项、变体档案 8 条），源自 MegaStyle 数据集。MegaStyle 官方许可条款（[LICENSE.txt](https://github.com/Tencent/MegaStyle/blob/main/LICENSE.txt)）规定：仅限研究与教育用途，不得用于任何商业或生产用途。因此这 125 项仅可在研究与教育用途下使用；任何商业或生产用途须先去除这些记录。项目当前决定为暂不商用，这 125 项仅用于研究与教育。清单与理由见 `docs/provenance.md` 第 1 节「许可受限范围」。
 
+**怎么用才算合规**：详情页里 125 项受限记录都带红色「许可受限 · 仅研究与教育用途」标记；数据集里每条记录带 `commercial_ok` 布尔字段与 `restricted_ids` 清单，构建时另出一份 `dataset/styles-commercial.json`——只有 242 条风格 + 60 项修饰，已剔除全部受限记录，可整体商用：
+
+```bash
+python3 tools/build.py            # 同时导出 dataset/styles.json（全量）与 dataset/styles-commercial.json（可商用）
+```
+
 复用时请注明：`Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）`，许可细节见 `docs/provenance.md`。涉及 MegaStyle 的内容还请引用：Gao, J. et al. *MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping.* arXiv:2604.08364。

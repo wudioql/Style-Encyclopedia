@@ -222,6 +222,7 @@ DATASET = ROOT / "dataset"
 DATASET_STYLES = DATASET / "styles.json"
 DATASET_SCHEMA = DATASET / "schema.json"
 DATASET_PRESETS = DATASET / "presets.json"
+DATASET_COMMERCIAL = DATASET / "styles-commercial.json"
 VERSION = "2026.12.26"
 
 LICENSE_BLOCK = {
@@ -235,6 +236,7 @@ LICENSE_BLOCK = {
 
 STYLE_PROPS = {
     "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "commercial_ok": {"type": "boolean", "description": "false = MegaStyle 来源，仅研究与教育用途"},
     "name_zh": {"type": "string", "minLength": 1},
     "name_en": {"type": "string", "minLength": 1},
     "impression_zh": {"type": "string", "minLength": 10},
@@ -271,6 +273,8 @@ def build_schema():
                                        "restricted_origin": {"type": "string"}, "restricted_note": {"type": "string"},
                                        "attribution": {"type": "string"}}},
             "by_branch": {"type": "object", "additionalProperties": {"type": "integer"}},
+            "restricted_ids": {"type": "array", "items": {"type": "string"}},
+            "restricted_counts": {"type": "object", "additionalProperties": {"type": "integer"}},
             "counts": {"type": "object",
                        "required": ["entries", "modifiers", "content_tags", "variant_aliases"],
                        "properties": {k: {"type": "integer", "minimum": 0}
@@ -339,7 +343,26 @@ def export_dataset(payload, data):
         "modifiers": data.get("modifiers", []),
         "content_tags": data.get("content_tags", []),
     }
+    restricted = [x["id"] for x in data.get("entries", []) if x.get("origin") == "MegaStyle 筛选改写"]
+    for pool in ("entries", "modifiers", "variant_archive"):
+        for rec in data.get(pool, []):
+            if rec.get("origin") is not None:
+                rec["commercial_ok"] = rec["origin"] != "MegaStyle 筛选改写"
+    ds["restricted_ids"] = restricted
+    ds["restricted_counts"] = {"styles": len(restricted),
+                               "modifiers": sum(1 for m in data.get("modifiers", []) if m.get("origin") == "MegaStyle 筛选改写"),
+                               "variant_archive": sum(1 for a in data.get("variant_archive", []) if a.get("origin") == "MegaStyle 筛选改写")}
     DATASET_STYLES.write_text(json.dumps(ds, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # 商用可用导出：剔除全部受限记录
+    commercial = json.loads(json.dumps(ds))
+    commercial["styles"] = [x for x in commercial["styles"] if x.get("commercial_ok", True)]
+    commercial["modifiers"] = [x for x in commercial["modifiers"] if x.get("commercial_ok", True)]
+    commercial["counts"] = dict(commercial["counts"], entries=len(commercial["styles"]),
+                                modifiers=len(commercial["modifiers"]))
+    commercial["license"] = dict(LICENSE_BLOCK, dataset="CC BY 4.0（已剔除 MegaStyle 来源记录）",
+                                 restricted_note="本文件不含任何 MegaStyle 来源记录，可整体商用，需署名。")
+    commercial["restricted_ids"] = []
+    DATASET_COMMERCIAL.write_text(json.dumps(commercial, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     DATASET_SCHEMA.write_text(json.dumps(build_schema(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     DATASET_PRESETS.write_text(json.dumps(build_presets(data), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return len(ds["styles"])

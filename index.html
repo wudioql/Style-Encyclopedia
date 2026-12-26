@@ -142,6 +142,7 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 .shot figcaption b{color:var(--ink)}
 .edetail .btn.fav.picked{background:#fde68a;border-color:#b45309;color:#7c2d12}
 .memo{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:12.5px}
+.lic{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:6px;background:#fdecea;color:#a33228;font-size:11px;font-weight:700;white-space:nowrap}
 .memo:empty,#memo:empty{display:none}
 .tbtn .st,.cbtn2 .st{display:none}
 .flash{animation:flashbg 1.2s ease}
@@ -417,7 +418,7 @@ function styleRow(e,inSearch){
     <span class="een">${nm(e.name_en)}</span>
     <button class="cbtn" data-copy="${esc(e.name_en)}">复制</button></div>
   <div class="edetail ${isOpen?"open":""}" data-detail="${esc(e.id)}">
-    ${shotHtml(e)}<p class="imp">${esc(e.impression_zh)}</p>${vzHtml(e)}<p class="tex">${esc(e.texture_phrase_en)}</p>${e.origin?`<p class="aliasline">来源：${esc(e.origin)}</p>`:""}
+    ${shotHtml(e)}<p class="imp">${esc(e.impression_zh)}</p>${vzHtml(e)}<p class="tex">${esc(e.texture_phrase_en)}</p>${e.origin?`<p class="aliasline">来源：${esc(e.origin)}${e.origin==="MegaStyle 筛选改写"?' <span class="lic">许可受限 · 仅研究与教育用途，商用前须剔除</span>':""}</p>`:""}
     <button class="btn" data-copy="${esc(e.name_en)}">复制风格名</button>
     <button class="btn fav ${memo.fav.includes(e.id)?"picked":""}" data-fav="${esc(e.id)}">${memo.fav.includes(e.id)?"★ 已收藏":"☆ 收藏"}</button>
     <button class="btn" data-copy="${esc(e.name_en+", "+e.texture_phrase_en)}">复制完整提示</button>
@@ -434,7 +435,7 @@ function modRow(m,inSearch){
     <span class="een">${nm(m.name_en)}</span>
     <button class="cbtn" data-modpick="${esc(m.id)}">${on?"✓ 已叠加":"＋叠加"}</button></div>
   <div class="edetail ${isOpen?"open":""}" data-detail="mod:${esc(m.id)}">
-    <p class="imp">${esc(m.impression_zh||"")}</p><p class="tex">${esc(m.texture_phrase_en||"")}</p>${m.origin?`<p class="aliasline">来源：${esc(m.origin)}</p>`:""}
+    <p class="imp">${esc(m.impression_zh||"")}</p><p class="tex">${esc(m.texture_phrase_en||"")}</p>${m.origin?`<p class="aliasline">来源：${esc(m.origin)}${m.origin==="MegaStyle 筛选改写"?' <span class="lic">许可受限 · 仅研究与教育用途</span>':""}</p>`:""}
     <button class="btn" data-copy="${esc(m.name_en)}">复制修饰词</button>
     <button class="btn amber ${on?"picked":""}" data-modpick="${esc(m.id)}">${on?"✓ 已叠加（再点取消）":"＋叠加到组合"}</button>
   </div>`;

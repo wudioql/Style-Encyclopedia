@@ -52,6 +52,18 @@
     "type": "integer"
    }
   },
+  "restricted_ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "restricted_counts": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "integer"
+   }
+  },
   "counts": {
    "type": "object",
    "required": [
@@ -131,6 +143,10 @@
     "id": {
      "type": "string",
      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "commercial_ok": {
+     "type": "boolean",
+     "description": "false = MegaStyle 来源，仅研究与教育用途"
     },
     "name_zh": {
      "type": "string",

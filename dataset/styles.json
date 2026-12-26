@@ -558,7 +558,8 @@
     "色彩": "平涂色块明快",
     "光线": "两阶硬明硬暗",
     "质感": "光滑无色差平面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "painterly-anime",
@@ -627,7 +628,8 @@
     "色彩": "色彩多层堆叠",
     "光线": "光影随结构转折",
     "质感": "笔触可见有厚度"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "retro-90s-anime",
@@ -658,7 +660,8 @@
     "色彩": "略带褪色的动画色",
     "光线": "平涂两阶光",
     "质感": "胶片微颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "chibi-kawaii-sticker",
@@ -723,7 +726,8 @@
     "色彩": "高饱和糖果色",
     "光线": "平光少阴影",
     "质感": "贴纸描边光泽"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "monochrome-manga-screentone",
@@ -798,7 +802,8 @@
     "色彩": "黑白对比",
     "光线": "网点代灰阶",
     "质感": "纸面印刷感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "semi-realistic-anime",
@@ -842,7 +847,8 @@
     "色彩": "通透肤色渐变",
     "光线": "体积光柔和过渡",
     "质感": "发丝织物细节"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "toon-shaded-3d",
@@ -870,7 +876,8 @@
     "色彩": "色阶量化",
     "光线": "明暗硬边分层",
     "质感": "表面干净少噪点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "soft-anime-3d",
@@ -898,7 +905,8 @@
     "色彩": "粉彩低对比",
     "光线": "柔光包裹无硬影",
     "质感": "哑光细腻表面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "guofeng-semi-real-cg",
@@ -929,7 +937,8 @@
     "色彩": "玉石金缕配色",
     "光线": "层次透光",
     "质感": "纱衣发丝精细"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "painted-texture-3d",
@@ -963,7 +972,8 @@
     "色彩": "贴图带笔触变化",
     "光线": "手绘高光烘焙",
     "质感": "画面感贴图表面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "digital-painterly-core",
@@ -992,7 +1002,8 @@
     "色彩": "浓郁复合色",
     "光线": "光影戏剧对比",
     "质感": "数字笔刷肌理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dark-fantasy-digital",
@@ -1022,7 +1033,8 @@
     "色彩": "低饱和深色缀亮",
     "光线": "低调逆光",
     "质感": "烟雾颗粒氛围"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "sci-fi-concept-art",
@@ -1053,7 +1065,8 @@
     "色彩": "冷灰加荧光点缀",
     "光线": "功能性光源",
     "质感": "硬表面磨砂"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "stylized-3d-cartoon",
@@ -1083,7 +1096,8 @@
     "色彩": "明快高饱和",
     "光线": "干净三点光",
     "质感": "光滑塑料感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "low-poly-voxel",
@@ -1112,7 +1126,8 @@
     "色彩": "块面分明",
     "光线": "硬边明暗分面",
     "质感": "平直小面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "long-exposure-trails",
@@ -1152,7 +1167,8 @@
     "色彩": "光带彩色渐变",
     "光线": "暗景长曝",
     "质感": "光滑光轨"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "grainy-monochrome-film",
@@ -1181,7 +1197,8 @@
     "色彩": "黑白灰阶",
     "光线": "自然光高反差",
     "质感": "银盐颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "instant-polaroid",
@@ -1210,7 +1227,8 @@
     "色彩": "轻微偏色低对比",
     "光线": "直闪平光",
     "质感": "相纸化学感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "art-nouveau-ornamental",
@@ -1242,7 +1260,8 @@
     "色彩": "植物色金褐",
     "光线": "装饰性平光",
     "质感": "流畅线描"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "art-deco-decorative",
@@ -1286,7 +1305,8 @@
     "色彩": "金黑对比",
     "光线": "金属光泽",
     "质感": "挺直抛光面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "flat-vector-illustration",
@@ -1316,7 +1336,8 @@
     "色彩": "大色块有限色",
     "光线": "无渐变平光",
     "质感": "干净边缘"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "bold-comic-book",
@@ -1366,7 +1387,8 @@
     "色彩": "原色高饱和",
     "光线": "硬边黑块阴影",
     "质感": "粗墨线印刷"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pixel-art-16bit",
@@ -1396,7 +1418,8 @@
     "色彩": "限色调色板",
     "光线": "像素化抖动光影",
     "质感": "硬边像素"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "vaporwave-retrowave",
@@ -1425,7 +1448,8 @@
     "色彩": "粉紫青霓虹",
     "光线": "渐变落日灯",
     "质感": "扫描线噪点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "cyberpunk-neon-noir",
@@ -1455,7 +1479,8 @@
     "色彩": "霓虹青品红",
     "光线": "高反差夜景光",
     "质感": "湿面反射"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "wet-on-wet-watercolor",
@@ -1484,7 +1509,8 @@
     "色彩": "透明叠色",
     "光线": "纸白留亮",
     "质感": "水痕柔边"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dry-layered-watercolor",
@@ -1513,7 +1539,8 @@
     "色彩": "透明色层叠",
     "光线": "均匀散射光",
     "质感": "纸纹颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "loose-splatter-watercolor",
@@ -1542,7 +1569,8 @@
     "色彩": "清透明快色",
     "光线": "留白透光",
     "质感": "飞溅水渍"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "soft-pastel-drawing",
@@ -1571,7 +1599,8 @@
     "色彩": "粉质浅色",
     "光线": "漫射柔光",
     "质感": "天鹅绒粉感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "graphite-pencil-sketch",
@@ -1600,7 +1629,8 @@
     "色彩": "黑白灰",
     "光线": "单一方向光源",
     "质感": "石墨光泽纸纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "charcoal-tonal-drawing",
@@ -1629,7 +1659,8 @@
     "色彩": "深黑到浅灰",
     "光线": "戏剧侧光",
     "质感": "炭粉绒面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "woodcut-relief-print",
@@ -1658,7 +1689,8 @@
     "色彩": "黑白对比强烈",
     "光线": "无灰阶",
     "质感": "木味刀痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "etching-intaglio",
@@ -1687,7 +1719,8 @@
     "色彩": "黑白",
     "光线": "以线造光",
     "质感": "金属刻线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "chinese-ink-freehand",
@@ -1716,7 +1749,8 @@
     "色彩": "墨分五色",
     "光线": "气韵生动",
     "质感": "渗化笔韵"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "gongbi-meticulous",
@@ -1745,7 +1779,8 @@
     "色彩": "矿物重彩",
     "光线": "平光匀净",
     "质感": "丝绢细润"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ukiyo-e-woodblock",
@@ -1777,7 +1812,8 @@
     "色彩": "平涂矿物色",
     "光线": "无阴影平光",
     "质感": "木版套色纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "persian-miniature",
@@ -1806,7 +1842,8 @@
     "色彩": "青金蓝金",
     "光线": "无阴影均匀光",
     "质感": "精细矿物色"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "baroque-oil-painting",
@@ -1834,7 +1871,8 @@
     "色彩": "深褐金暖",
     "光线": "聚光戏剧明暗",
     "质感": "厚涂油彩"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "rococo-decorative",
@@ -1862,7 +1900,8 @@
     "色彩": "粉彩奶油色",
     "光线": "明亮柔光",
     "质感": "轻快笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "neoclassical-academic",
@@ -1890,7 +1929,8 @@
     "色彩": "克制棕调",
     "光线": "均匀学院光",
     "质感": "平滑罩染"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "impasto-oil-technique",
@@ -1938,7 +1978,8 @@
     "色彩": "浓厚油画色",
     "光线": "侧光显起伏",
     "质感": "刀痕山脊"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "impressionist-broken-color",
@@ -1971,7 +2012,8 @@
     "色彩": "并置纯色",
     "光线": "户外瞬息光",
     "质感": "短促碎笔"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pointillist-divisionism",
@@ -2015,7 +2057,8 @@
     "色彩": "分光纯色点",
     "光线": "视觉混色",
     "质感": "圆点肌理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "cubist-fragmentation",
@@ -2060,7 +2103,8 @@
     "色彩": "灰褐土色",
     "光线": "多光源并置",
     "质感": "几何切面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pop-art-screenprint",
@@ -2106,7 +2150,8 @@
     "色彩": "荧光原色",
     "光线": "平光",
     "质感": "网点印刷"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "layered-paper-cut",
@@ -2135,7 +2180,8 @@
     "色彩": "纯色纸彩",
     "光线": "层间投影",
     "质感": "纸边切痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mixed-media-collage",
@@ -2164,7 +2210,8 @@
     "色彩": "杂色协调",
     "光线": "材质本身光",
     "质感": "多材质肌理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "stained-glass-mosaic",
@@ -2193,7 +2240,8 @@
     "色彩": "宝石透光色",
     "光线": "背光透射",
     "质感": "玻璃质感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "embroidery-textile-craft",
@@ -2222,7 +2270,8 @@
     "色彩": "线色丰富",
     "光线": "柔光",
     "质感": "针脚线理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "modern-clean-flat",
@@ -2250,7 +2299,8 @@
     "色彩": "清透浅色",
     "光线": "平光",
     "质感": "干净无噪"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "two-tone-hard-cel",
@@ -2278,7 +2328,8 @@
     "色彩": "亮暗两阶",
     "光线": "硬边投影",
     "质感": "平整色块"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "semi-painterly-air",
@@ -2337,7 +2388,8 @@
     "色彩": "透明浅色",
     "光线": "空气感柔光",
     "质感": "薄涂颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "soft-gradient-cel",
@@ -2365,7 +2417,8 @@
     "色彩": "同色系渐变",
     "光线": "软过渡光",
     "质感": "平滑表面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "colored-shadow-cel",
@@ -2393,7 +2446,8 @@
     "色彩": "阴影带彩色",
     "光线": "环境色反光",
     "质感": "平整赛璐璐"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "luminous-skin-shading",
@@ -2421,7 +2475,8 @@
     "色彩": "粉透血色",
     "光线": "透亮高光",
     "质感": "细腻肤感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "vintage-80s-ova",
@@ -2451,7 +2506,8 @@
     "色彩": "褪色暖调",
     "光线": "平涂闪光",
     "质感": "胶片噪点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "early-2000s-digital",
@@ -2481,7 +2537,8 @@
     "色彩": "清亮数字色",
     "光线": "简单渐变光",
     "质感": "干净数字面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "round-chibi-character",
@@ -2509,7 +2566,8 @@
     "色彩": "甜美浅色",
     "光线": "柔光",
     "质感": "圆润无棱角"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "grounded-seinen",
@@ -2537,7 +2595,8 @@
     "色彩": "沉稳中间色",
     "光线": "写实光源",
     "质感": "粗粝笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "comedy-exaggerated",
@@ -2565,7 +2624,8 @@
     "色彩": "明快纯色",
     "光线": "平光",
     "质感": "简练线条"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "theatrical-high-detail",
@@ -2593,7 +2653,8 @@
     "色彩": "丰富协调色",
     "光线": "多层光影",
     "质感": "精密线面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hybrid-cel-painterly",
@@ -2621,7 +2682,8 @@
     "色彩": "干净加笔触",
     "光线": "软硬边缘并存",
     "质感": "混合表面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ink-toon-render",
@@ -2649,7 +2711,8 @@
     "色彩": "墨色叠加",
     "光线": "渲染柔光",
     "质感": "纸感线纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "volumetric-25d-painterly",
@@ -2677,7 +2740,8 @@
     "色彩": "厚重饱和",
     "光线": "体积光",
     "质感": "堆叠笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dimensional-cel-shading",
@@ -2705,7 +2769,8 @@
     "色彩": "赛璐璐色阶",
     "光线": "三面光分层",
     "质感": "干净立体面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "fake-depth-perspective",
@@ -2733,7 +2798,8 @@
     "色彩": "高饱和卡通",
     "光线": "假想光源",
     "质感": "纸片分层"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "gradient-volume-modeling",
@@ -2761,7 +2827,8 @@
     "色彩": "柔和过渡色",
     "光线": "渐变明暗",
     "质感": "细腻无笔"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ambient-occlusion-shading",
@@ -2789,7 +2856,8 @@
     "色彩": "低饱和环境色",
     "光线": "接触阴影",
     "质感": "柔软体积"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "subsurface-glow-skin",
@@ -2817,7 +2885,8 @@
     "色彩": "血色透橘",
     "光线": "透射柔光",
     "质感": "通透肤质"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hair-volume-render",
@@ -2845,7 +2914,8 @@
     "色彩": "光泽渐变",
     "光线": "环状高光",
     "质感": "丝缕分明"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "parallax-layer-depth",
@@ -2873,7 +2943,8 @@
     "色彩": "前后明暗差",
     "光线": "层间光影",
     "质感": "纸片层次"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "soft-mass-squash",
@@ -2901,7 +2972,8 @@
     "色彩": "糖果色",
     "光线": "柔光",
     "质感": "弹性体积感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "frosted-matte-depth",
@@ -2929,7 +3001,8 @@
     "色彩": "低饱和粉彩",
     "光线": "漫射光",
     "质感": "磨砂表面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "lineless-flat-color",
@@ -2957,7 +3030,8 @@
     "色彩": "并置色面",
     "光线": "无描边平光",
     "质感": "干净色块"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dewy-fresh-anime",
@@ -2984,7 +3058,8 @@
     "色彩": "清透浅色",
     "光线": "水感高光",
     "质感": "露珠光泽"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "porcelain-skin-anime",
@@ -3011,7 +3086,8 @@
     "色彩": "白皙微粉",
     "光线": "均匀柔光",
     "质感": "瓷釉细腻"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "jelly-texture-anime",
@@ -3038,7 +3114,8 @@
     "色彩": "半透糖果色",
     "光线": "内部透光",
     "质感": "果冻Q弹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "impasto-anime-strokes",
@@ -3065,7 +3142,8 @@
     "色彩": "浓郁堆叠",
     "光线": "侧光显厚",
     "质感": "隆起笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "form-sculpted-anime",
@@ -3092,7 +3170,8 @@
     "色彩": "厚重中间调",
     "光线": "雕塑侧光",
     "质感": "泥塑笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "korean-webtoon-clean",
@@ -3150,7 +3229,8 @@
     "色彩": "清透粉彩",
     "光线": "柔光洁净",
     "质感": "平滑数字面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "sparkle-eye-detail",
@@ -3180,7 +3260,8 @@
     "色彩": "瞳色层次",
     "光线": "多点高光",
     "质感": "晶莹眼神光"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "gum-drop-chibi",
@@ -3207,7 +3288,8 @@
     "色彩": "高甜度糖色",
     "光线": "透亮柔光",
     "质感": "软糖半透"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "simple-face-minimal",
@@ -3234,7 +3316,8 @@
     "色彩": "单色平涂",
     "光线": "无光影",
     "质感": "简笔干净"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "screentone-gradient",
@@ -3261,7 +3344,8 @@
     "色彩": "黑白网点",
     "光线": "网点代光",
     "质感": "印刷网点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "heavy-ink-blocks",
@@ -3288,7 +3372,8 @@
     "色彩": "极致黑白",
     "光线": "黑影塑形",
     "质感": "浓墨平涂"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "fine-hatch-shading",
@@ -3315,7 +3400,8 @@
     "色彩": "黑白灰",
     "光线": "排线代光",
     "质感": "细密线理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "crosshatch-deep-tone",
@@ -3342,7 +3428,8 @@
     "色彩": "深灰调",
     "光线": "线密造暗",
     "质感": "纸面线痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ghibli-line-softness",
@@ -3370,7 +3457,8 @@
     "色彩": "清新自然色",
     "光线": "温暖散射光",
     "质感": "铅笔软线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "shinkai-light-bloom",
@@ -3398,7 +3486,8 @@
     "色彩": "青蓝金橙",
     "光线": "强烈光晕溢出",
     "质感": "光辉弥漫"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hand-ink-over-digital",
@@ -3425,7 +3514,8 @@
     "色彩": "数码清色",
     "光线": "柔和分层光",
     "质感": "线色分明"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mecha-greeble-detail",
@@ -3452,7 +3542,8 @@
     "色彩": "金属灰加点缀",
     "光线": "硬光",
     "质感": "板件细节"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-colored-pencil",
@@ -3520,7 +3611,8 @@
     "色彩": "彩铅颗粒色",
     "光线": "柔光",
     "质感": "纸纹铅笔"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-watercolor-bloom",
@@ -3547,7 +3639,8 @@
     "色彩": "透明浅色",
     "光线": "纸白透光",
     "质感": "水渍边缘"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-gouache-opaque",
@@ -3574,7 +3667,8 @@
     "色彩": "粉质不透明",
     "光线": "平光",
     "质感": "哑光粉感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-marker-render",
@@ -3601,7 +3695,8 @@
     "色彩": "鲜明笔触色",
     "光线": "平光",
     "质感": "酒精笔痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "translucent-hair-anime",
@@ -3628,7 +3723,8 @@
     "色彩": "浅透发色",
     "光线": "背光透亮",
     "质感": "轻盈发丝"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "wet-blend-anime",
@@ -3655,7 +3751,8 @@
     "色彩": "湿混渐色",
     "光线": "朦胧光",
     "质感": "水乳交融"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "glaze-layer-anime",
@@ -3682,7 +3779,8 @@
     "色彩": "罩染叠色",
     "光线": "内透柔光",
     "质感": "玻璃样层感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "cinematic-scope-anime",
@@ -3709,7 +3807,8 @@
     "色彩": "影院调色",
     "光线": "戏剧布光",
     "质感": "细腻作画"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hazard-striped-mecha",
@@ -3736,7 +3835,8 @@
     "色彩": "黄黑警示色",
     "光线": "硬表面光",
     "质感": "磨损涂装"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-ink-brush",
@@ -3763,7 +3863,8 @@
     "色彩": "墨色浓淡",
     "光线": "飞白留白",
     "质感": "毛笔锋颖"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ink-wash-manga",
@@ -3790,7 +3891,8 @@
     "色彩": "墨色层次",
     "光线": "留白气韵",
     "质感": "渗化墨痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "webtoon-soft-render",
@@ -3817,7 +3919,8 @@
     "色彩": "粉彩柔和",
     "光线": "无硬影",
     "质感": "光滑数字面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "manhwa-speed-action",
@@ -3844,7 +3947,8 @@
     "色彩": "高对比色",
     "光线": "速度线动感",
     "质感": "干净数字线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "manhwa-flat-color",
@@ -3871,7 +3975,8 @@
     "色彩": "鲜亮平涂",
     "光线": "平光",
     "质感": "整洁无噪"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "manhwa-moody-atmos",
@@ -3898,7 +4003,8 @@
     "色彩": "低饱和深色",
     "光线": "戏剧光影",
     "质感": "细腻氛围"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "manhwa-sculpted-shade",
@@ -3925,7 +4031,8 @@
     "色彩": "厚重渐变",
     "光线": "强烈明暗",
     "质感": "雕塑般体积"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "indie-comic-texture",
@@ -3952,7 +4059,8 @@
     "色彩": "独立印刷色",
     "光线": "平光",
     "质感": "粗纸印刷"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "graphic-novel-realism",
@@ -3982,7 +4090,8 @@
     "色彩": "沉稳现实色",
     "光线": "自然光源",
     "质感": "细密排线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "comic-flat-color-modern",
@@ -4009,7 +4118,8 @@
     "色彩": "时尚配色",
     "光线": "平光",
     "质感": "干净矢量"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "halftone-pop-comic",
@@ -4036,7 +4146,8 @@
     "色彩": "原色网点",
     "光线": "平光网点",
     "质感": "旧印刷感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hardboiled-ink-comic",
@@ -4063,7 +4174,8 @@
     "色彩": "黑白",
     "光线": "硬光阴影",
     "质感": "粗粝墨线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ligne-claire-comic",
@@ -4090,7 +4202,8 @@
     "色彩": "平涂清色",
     "光线": "均匀光",
     "质感": "等宽净线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "thick-outline-cartoon",
@@ -4143,7 +4256,8 @@
     "色彩": "明快纯色",
     "光线": "平光",
     "质感": "均匀粗线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "rubberhose-vintage-cartoon",
@@ -4170,7 +4284,8 @@
     "色彩": "黑白淡彩",
     "光线": "平光",
     "质感": "软管线条"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "limited-tv-animation",
@@ -4197,7 +4312,8 @@
     "色彩": "平涂简色",
     "光线": "简单阴影",
     "质感": "赛璐璐简化"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "retro-pc98-game-art",
@@ -4224,7 +4340,8 @@
     "色彩": "限色抖动",
     "光线": "像素光",
     "质感": "16色时代感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mini-mascot-chibi",
@@ -4250,7 +4367,8 @@
     "色彩": "品牌亮色",
     "光线": "平光",
     "质感": "圆润简洁"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ghibli-painterly-nature",
@@ -4278,7 +4396,8 @@
     "色彩": "水绿天蓝",
     "光线": "充沛自然光",
     "质感": "水彩手感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-airbrush-gradient",
@@ -4304,7 +4423,8 @@
     "色彩": "平滑过渡色",
     "光线": "无痕柔光",
     "质感": "细腻喷雾"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "vintage-comic-offset-print",
@@ -4330,7 +4450,8 @@
     "色彩": "网点褪色",
     "光线": "平光",
     "质感": "胶印纸纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "minimal-shape-toon",
@@ -4356,7 +4477,8 @@
     "色彩": "三色以内",
     "光线": "平光",
     "质感": "锐利边缘"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "retro-cartoon-pastel",
@@ -4382,7 +4504,8 @@
     "色彩": "低饱和粉彩",
     "光线": "柔光",
     "质感": "旧印刷粉感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "geometric-toon-design",
@@ -4408,7 +4531,8 @@
     "色彩": "撞色块面",
     "光线": "平光",
     "质感": "图形化边缘"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "classic-hollywood-glamour",
@@ -4452,7 +4576,8 @@
     "色彩": "黑白银灰",
     "光线": "蝶形布光",
     "质感": "丝滑肤光"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "vintage-hollywood-color",
@@ -4480,7 +4605,8 @@
     "色彩": "柔雅彩调",
     "光线": "经典三点光",
     "质感": "柔光胶片"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "studio-glamour",
@@ -4508,7 +4634,8 @@
     "色彩": "暖金肤调",
     "光线": "雷达光发型光",
     "质感": "细腻肤质"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "commercial-polish",
@@ -4536,7 +4663,8 @@
     "色彩": "洁净高调",
     "光线": "无瑕布光",
     "质感": "抛光无瑕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mid-century-film",
@@ -4564,7 +4692,8 @@
     "色彩": "彩卷古调",
     "光线": "闪光混合光",
     "质感": "粗颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "soft-studio-modeling",
@@ -4592,7 +4721,8 @@
     "色彩": "柔灰过渡",
     "光线": "大面积柔光",
     "质感": "细腻体积"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "specular-highlight-rendering",
@@ -4622,7 +4752,8 @@
     "色彩": "中性底色",
     "光线": "条形高光",
     "质感": "镜面反射"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "subsurface-scattering-rendering",
@@ -4652,7 +4783,8 @@
     "色彩": "暖红透色",
     "光线": "背透光",
     "质感": "蜡玉质感"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "weathered-metallic-rendering",
@@ -4681,7 +4813,8 @@
     "色彩": "冷灰金属",
     "光线": "侧光显痕",
     "质感": "拉丝划痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "subsurface-cartoon-rendering",
@@ -4711,7 +4844,8 @@
     "色彩": "粉嫩透色",
     "光线": "透光柔光",
     "质感": "软胶Q弹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "plastic-toy-rendering",
@@ -4740,7 +4874,8 @@
     "色彩": "鲜艳纯色",
     "光线": "干净高光",
     "质感": "注塑光泽"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "faceted-polygon-rendering",
@@ -4770,7 +4905,8 @@
     "色彩": "块面色差",
     "光线": "硬面明暗",
     "质感": "平直小面"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "voxel-cube-rendering",
@@ -4799,7 +4935,8 @@
     "色彩": "像素化色块",
     "光线": "块状光影",
     "质感": "立方颗粒"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "origami-fold-rendering",
@@ -4828,7 +4965,8 @@
     "色彩": "纸色清新",
     "光线": "折痕明暗",
     "质感": "纸质挺括"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "layered-paper-diorama-rendering",
@@ -4858,7 +4996,8 @@
     "色彩": "纸白彩层",
     "光线": "层间软影",
     "质感": "纸边厚度"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "stone-carved-sculpture-rendering",
@@ -4888,7 +5027,8 @@
     "色彩": "石色单一",
     "光线": "侧光塑形",
     "质感": "凿痕石理"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "glowing-wireframe-holographic-rendering",
@@ -4918,7 +5058,8 @@
     "色彩": "荧光青蓝",
     "光线": "自发光",
     "质感": "透明全息"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "procedural-fractal-rendering",
@@ -4948,7 +5089,8 @@
     "色彩": "数学渐变",
     "光线": "程序光",
     "质感": "无限细节"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "clay-texture-stop-motion-rendering",
@@ -4978,7 +5120,8 @@
     "色彩": "手工不均色",
     "光线": "棚拍微缩光",
     "质感": "指纹黏土"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "knitted-texture-rendering",
@@ -5008,7 +5151,8 @@
     "色彩": "暖线色",
     "光线": "柔光",
     "质感": "毛线针脚"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "fisheye-lens-photography",
@@ -5040,7 +5184,8 @@
     "色彩": "自然饱和",
     "光线": "日光或闪光",
     "质感": "镜头畸变"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "cross-process-film-photography",
@@ -5070,7 +5215,8 @@
     "色彩": "偏移色偏",
     "光线": "强反差",
     "质感": "胶片颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "bleach-bypass-photography",
@@ -5099,7 +5245,8 @@
     "色彩": "低饱和",
     "光线": "硬反差",
     "质感": "金属光泽颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "halation-glow-photography",
@@ -5129,7 +5276,8 @@
     "色彩": "暖色晕边",
     "光线": "柔和溢光",
     "质感": "胶片柔焦"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "risograph-print-texture",
@@ -5159,7 +5307,8 @@
     "色彩": "限定油墨",
     "光线": "无明显光源",
     "质感": "颗粒叠印"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "photocopy-xerox-texture",
@@ -5190,7 +5339,8 @@
     "色彩": "黑白灰阶",
     "光线": "无明显光源",
     "质感": "墨粉噪点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "low-res-retro-3d-rendering",
@@ -5222,7 +5372,8 @@
     "色彩": "有限色板",
     "光线": "平面着色",
     "质感": "低分辨率贴图"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "interlocking-brick-toy-rendering",
@@ -5252,7 +5403,8 @@
     "色彩": "鲜明块色",
     "光线": "棚拍柔光",
     "质感": "塑料积木光泽"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "solarpunk-eco-futurism",
@@ -5281,7 +5433,8 @@
     "色彩": "明亮清新",
     "光线": "暖色日光",
     "质感": "干净概念设定"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pre-raphaelite-painting",
@@ -5311,7 +5464,8 @@
     "色彩": "宝石般饱和",
     "光线": "柔和透光",
     "质感": "细致油彩"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "caricature-illustration",
@@ -5342,7 +5496,8 @@
     "色彩": "有限上色",
     "光线": "简洁明暗",
     "质感": "粗犷墨线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "retrofuturism-illustration",
@@ -5375,7 +5530,8 @@
     "色彩": "复古金属与霓虹",
     "光线": "明亮乐观的天空光",
     "质感": "喷笔渐变与金属"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pvc-collectible-rendering",
@@ -5410,7 +5566,8 @@
     "色彩": "饱和但干净的上色",
     "光线": "棚拍高光",
     "质感": "PVC 亮面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "matte-vinyl-toy-rendering",
@@ -5440,7 +5597,8 @@
     "色彩": "复古彩条",
     "光线": "柔光",
     "质感": "哑光搪胶"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "real-time-global-illumination-rendering",
@@ -5469,7 +5627,8 @@
     "色彩": "真实光色",
     "光线": "全局光照",
     "质感": "微表面细节"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "procedural-weathered-surface-rendering",
@@ -5499,7 +5658,8 @@
     "色彩": "锈蚀土色",
     "光线": "侧光",
     "质感": "风化剥蚀"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "silky-hair-and-fabric-rendering",
@@ -5528,7 +5688,8 @@
     "色彩": "光泽渐变",
     "光线": "丝光高光",
     "质感": "丝缕织纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "stylized-outline-rendering",
@@ -5558,7 +5719,8 @@
     "色彩": "高饱和",
     "光线": "平光",
     "质感": "粗描边"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "star-trail-photography-art",
@@ -5588,7 +5750,8 @@
     "色彩": "深蓝夜橙",
     "光线": "长曝星光",
     "质感": "纯净夜空"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "silky-water-long-exposure-art",
@@ -5618,7 +5781,8 @@
     "色彩": "青白柔雾",
     "光线": "长曝柔光",
     "质感": "丝绸水感"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "light-streak-exposure-art",
@@ -5648,7 +5812,8 @@
     "色彩": "红白光带",
     "光线": "夜景长曝",
     "质感": "光滑光轨"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "35mm-film-grain-art",
@@ -5677,7 +5842,8 @@
     "色彩": "胶片色调",
     "光线": "现场光",
     "质感": "银盐颗粒"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "polaroid-frame-art",
@@ -5707,7 +5873,8 @@
     "色彩": "褪色暖调",
     "光线": "直闪光",
     "质感": "相纸质感"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "documentary-photojournalism-art",
@@ -5736,7 +5903,8 @@
     "色彩": "黑白高反差",
     "光线": "现场光",
     "质感": "粗颗粒"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "motion-blur-action-art",
@@ -5766,7 +5934,8 @@
     "色彩": "环境色混合",
     "光线": "快门拖影",
     "质感": "速度模糊"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "double-exposure-art",
@@ -5796,7 +5965,8 @@
     "色彩": "双影交融",
     "光线": "加色曝光",
     "质感": "半透叠层"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "daguerreotype-plate-art",
@@ -5826,7 +5996,8 @@
     "色彩": "银棕金属",
     "光线": "影棚硬光",
     "质感": "镜面板面"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "cyanotype-blueprint-art",
@@ -5855,7 +6026,8 @@
     "色彩": "普鲁士蓝白",
     "光线": "阳光曝印",
     "质感": "纸面蓝印"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "soft-focus-bokeh-art",
@@ -5885,7 +6057,8 @@
     "色彩": "背景光斑",
     "光线": "大光圈",
     "质感": "奶油焦外"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "selective-color-art",
@@ -5914,7 +6087,8 @@
     "色彩": "灰底点彩",
     "光线": "平光",
     "质感": "选择性着色"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "hdr-exposure-art",
@@ -5943,7 +6117,8 @@
     "色彩": "全阶细节",
     "光线": "多曝合成",
     "质感": "超清晰"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "grain-noise-experimental-art",
@@ -5973,7 +6148,8 @@
     "色彩": "粗粒灰调",
     "光线": "弱光",
     "质感": "高噪点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "wet-bleed-wash-painting",
@@ -6002,7 +6178,8 @@
     "色彩": "透明渗色",
     "光线": "纸白透光",
     "质感": "水痕柔边"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "water-bloom-watercolor-painting",
@@ -6032,7 +6209,8 @@
     "色彩": "沉淀颗粒色",
     "光线": "自然光",
     "质感": "水渍花纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "translucent-wash-watercolor-painting",
@@ -6062,7 +6240,8 @@
     "色彩": "透明浅色",
     "光线": "透纸光",
     "质感": "轻薄纸纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "layered-drybrush-watercolor-painting",
@@ -6092,7 +6271,8 @@
     "色彩": "重叠色层",
     "光线": "均匀光",
     "质感": "纸纹飞白"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "paper-grain-watercolor-painting",
@@ -6122,7 +6302,8 @@
     "色彩": "清透淡色",
     "光线": "纸白即光",
     "质感": "粗纸颗粒"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "paint-splatter-painting",
@@ -6152,7 +6333,8 @@
     "色彩": "高饱和泼色",
     "光线": "平光",
     "质感": "飞溅色点"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "loose-broad-watercolor-painting",
@@ -6182,7 +6364,8 @@
     "色彩": "概括色块",
     "光线": "留白",
     "质感": "宽松笔痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "watercolor-ink-painting",
@@ -6211,7 +6394,8 @@
     "色彩": "透明加墨",
     "光线": "柔光",
     "质感": "手绘纸感"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "opaque-gouache-painting",
@@ -6240,7 +6424,8 @@
     "色彩": "粉质奶油色",
     "光线": "平光",
     "质感": "哑光遮盖"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "fluid-acrylic-pour-painting",
@@ -6269,7 +6454,8 @@
     "色彩": "大理石流色",
     "光线": "平光",
     "质感": "光滑流体"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "impasto-acrylic-painting",
@@ -6299,7 +6485,8 @@
     "色彩": "厚重饱和",
     "光线": "侧光",
     "质感": "脊状厚肌"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "chalky-pastel-painting",
@@ -6329,7 +6516,8 @@
     "色彩": "粉质浅色",
     "光线": "柔光",
     "质感": "干擦纸纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "colored-pencil-painting",
@@ -6359,7 +6547,8 @@
     "色彩": "半透彩色",
     "光线": "柔光",
     "质感": "细腻线纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "crayon-texture-painting",
@@ -6389,7 +6578,8 @@
     "色彩": "鲜艳朴色",
     "光线": "平光",
     "质感": "蜡质颗粒"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "digital-watercolor-painting",
@@ -6418,7 +6608,8 @@
     "色彩": "明亮水色",
     "光线": "柔光",
     "质感": "数字水痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "monochrome-ink-wash-painting",
@@ -6446,7 +6637,8 @@
     "色彩": "单色墨阶",
     "光线": "留白",
     "质感": "渗化墨韵"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "digital-impasto-anime-rendering",
@@ -6476,7 +6668,8 @@
     "色彩": "浓郁肤色",
     "光线": "体积光",
     "质感": "数字厚笔"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "toon-plastic-3d-rendering",
@@ -6505,7 +6698,8 @@
     "色彩": "鲜亮纯色",
     "光线": "干净高光",
     "质感": "塑料反光"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "hard-band-cel-rendering",
@@ -6533,7 +6727,8 @@
     "色彩": "明暗数阶",
     "光线": "硬边光影",
     "质感": "干净数字面"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "hand-painted-wood-texture-rendering",
@@ -6562,7 +6757,8 @@
     "色彩": "暖棕木色",
     "光线": "柔光",
     "质感": "手绘木纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "airbrush-digital-painting",
@@ -6592,7 +6788,8 @@
     "色彩": "柔和过渡色",
     "光线": "朦胧光",
     "质感": "雾面平滑"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "digital-palette-knife-painting",
@@ -6622,7 +6819,8 @@
     "色彩": "浓烈叠色",
     "光线": "侧光",
     "质感": "数字刀痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "particle-haze-dark-painting",
@@ -6651,7 +6849,8 @@
     "色彩": "深底金尘",
     "光线": "散射微粒光",
     "质感": "尘雾颗粒"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "polygon-mesh-concept-painting",
@@ -6683,7 +6882,8 @@
     "色彩": "灰调标注",
     "光线": "均匀光",
     "质感": "网格线框"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "blueprint-line-concept-painting",
@@ -6715,7 +6915,8 @@
     "色彩": "蓝白线稿",
     "光线": "无光",
     "质感": "技术线纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "scales-and-feathers-painting",
@@ -6745,7 +6946,8 @@
     "色彩": "渐变生物色",
     "光线": "侧光",
     "质感": "鳞羽层次"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "gilded-pigment-oriental-painting",
@@ -6775,7 +6977,8 @@
     "色彩": "金箔朱青",
     "光线": "金光",
     "质感": "矿物金箔"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "floral-filigree-nouveau-illustration",
@@ -6805,7 +7008,8 @@
     "色彩": "藤蔓花色",
     "光线": "装饰平光",
     "质感": "流畅饰线"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "screen-print-poster-illustration",
@@ -6835,7 +7039,8 @@
     "色彩": "套色专色",
     "光线": "平光",
     "质感": "丝印肌理"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "vector-line-icon-illustration",
@@ -6864,7 +7069,8 @@
     "色彩": "单色",
     "光线": "无光",
     "质感": "等宽线条"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "torn-paper-collage-illustration",
@@ -6894,7 +7100,8 @@
     "色彩": "杂色纸彩",
     "光线": "层影",
     "质感": "毛边纸纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "cross-stitch-border-illustration",
@@ -6924,7 +7131,8 @@
     "色彩": "绣线彩",
     "光线": "平光",
     "质感": "十字针格"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pixel-grid-art",
@@ -6952,7 +7160,8 @@
     "色彩": "限色板",
     "光线": "像素光",
     "质感": "硬边格点"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "pixel-glitch-art",
@@ -6982,7 +7191,8 @@
     "色彩": "RGB偏移",
     "光线": "电子光",
     "质感": "数字故障"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "neon-grid-vaporwave-art",
@@ -7012,7 +7222,8 @@
     "色彩": "霓虹粉紫",
     "光线": "自发光网格",
     "质感": "渐变天空"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "neon-particle-urban-art",
@@ -7043,7 +7254,8 @@
     "色彩": "霓虹彩色",
     "光线": "湿路反光",
     "质感": "光雾弥漫"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "analog-tape-noise-art",
@@ -7072,7 +7284,8 @@
     "色彩": "褪色彩",
     "光线": "屏光",
     "质感": "扫描线噪"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dot-matrix-mosaic-art",
@@ -7101,7 +7314,8 @@
     "色彩": "点色混合",
     "光线": "视觉混色",
     "质感": "圆点阵"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pixel-sprite-art",
@@ -7129,7 +7343,8 @@
     "色彩": "限色透明底",
     "光线": "帧动画光",
     "质感": "点阵像素"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "graphite-hatching-print",
@@ -7159,7 +7374,8 @@
     "色彩": "铅灰层次",
     "光线": "单光源",
     "质感": "石墨排线"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "charcoal-smudge-print",
@@ -7189,7 +7405,8 @@
     "色彩": "深灰黑",
     "光线": "戏剧光",
     "质感": "炭粉晕染"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "ink-on-paper-print",
@@ -7217,7 +7434,8 @@
     "色彩": "黑墨纸白",
     "光线": "无光",
     "质感": "钢笔线迹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "crosshatch-ink-print",
@@ -7246,7 +7464,8 @@
     "色彩": "黑白",
     "光线": "线密造光",
     "质感": "墨水线网"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "fine-layered-line-print",
@@ -7273,7 +7492,8 @@
     "色彩": "灰黑",
     "光线": "线叠成调",
     "质感": "精密线痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "woodcut-carving-print",
@@ -7303,7 +7523,8 @@
     "色彩": "黑白",
     "光线": "无灰阶",
     "质感": "木纹刀味"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "burin-engraving-print",
@@ -7333,7 +7554,8 @@
     "色彩": "黑白",
     "光线": "线纹明暗",
     "质感": "金属刻痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "screen-print-halftone-print",
@@ -7363,7 +7585,8 @@
     "色彩": "专色叠加",
     "光线": "平光",
     "质感": "网点错位"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "blueprint-technical-print",
@@ -7393,7 +7616,8 @@
     "色彩": "蓝底白线",
     "光线": "无光",
     "质感": "技术细线"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "uniform-line-doodle-print",
@@ -7423,7 +7647,8 @@
     "色彩": "单色",
     "光线": "无光",
     "质感": "等宽拙线"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "gongbi-wash-detail-painting",
@@ -7453,7 +7678,8 @@
     "色彩": "柔和重彩",
     "光线": "匀净平光",
     "质感": "丝润分层"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "woodblock-engraved-line-painting",
@@ -7483,7 +7709,8 @@
     "色彩": "墨色木味",
     "光线": "平光",
     "质感": "木刻线痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "gilded-ukiyo-e-painting",
@@ -7513,7 +7740,8 @@
     "色彩": "金底彩绘",
     "光线": "金光",
     "质感": "箔面木版"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "folk-paper-cut-painting",
@@ -7542,7 +7770,8 @@
     "色彩": "朱红翠绿",
     "光线": "平光",
     "质感": "剪纸质感"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "pigment-paper-miniature-painting",
@@ -7572,7 +7801,8 @@
     "色彩": "矿物艳色",
     "光线": "无影匀光",
     "质感": "细密笔触"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "mandala-geometric-line-painting",
@@ -7602,7 +7832,8 @@
     "色彩": "金蓝彩色",
     "光线": "静谧匀光",
     "质感": "精密线纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "plaster-fresco-painting",
@@ -7632,7 +7863,8 @@
     "色彩": "土色矿物",
     "光线": "漫射光",
     "质感": "灰泥裂痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "baroque-ceiling-fresco-painting",
@@ -7662,7 +7894,8 @@
     "色彩": "云端金色",
     "光线": "天国圣光",
     "质感": "壁画剥落"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "academic-panel-oil-painting",
@@ -7704,7 +7937,8 @@
     "色彩": "棕金调和",
     "光线": "学院侧光",
     "质感": "平滑罩染"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "gilded-manuscript-painting",
@@ -7734,7 +7968,8 @@
     "色彩": "泥金青朱",
     "光线": "金光",
     "质感": "羊皮纸金"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "plein-air-brushwork-painting",
@@ -7767,7 +8002,8 @@
     "色彩": "自然光色",
     "光线": "户外瞬息光",
     "质感": "松动笔触"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "fauvist-flat-brush-painting",
@@ -7804,7 +8040,8 @@
     "色彩": "解放纯色",
     "光线": "非自然光",
     "质感": "阔笔平涂"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "expressive-brushstroke-painting",
@@ -7842,7 +8079,8 @@
     "色彩": "主观强烈色",
     "光线": "情绪光",
     "质感": "粗厚笔触"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "drip-action-painting",
@@ -7877,7 +8115,8 @@
     "色彩": "交错彩线",
     "光线": "无焦点",
     "质感": "飞溅滴痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "minimalist-geometric-painting",
@@ -7911,7 +8150,8 @@
     "色彩": "纯色原色",
     "光线": "平光",
     "质感": "平整无边"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "op-art-swirl-painting",
@@ -7945,7 +8185,8 @@
     "色彩": "黑白视幻",
     "光线": "错觉光",
     "质感": "精确边缘"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "layered-paper-cutout-art",
@@ -7975,7 +8216,8 @@
     "色彩": "纯色层纸",
     "光线": "层间投影",
     "质感": "剪纸边缘"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "torn-paper-mixed-media-art",
@@ -8005,7 +8247,8 @@
     "色彩": "多元杂色",
     "光线": "材质光",
     "质感": "撕边肌理"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "lead-came-stained-glass-art",
@@ -8035,7 +8278,8 @@
     "色彩": "透光宝色",
     "光线": "背光透射",
     "质感": "玻璃铅线"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "mosaic-tile-art",
@@ -8064,7 +8308,8 @@
     "色彩": "石色斑斓",
     "光线": "漫射光",
     "质感": "石块拼缝"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "glazed-porcelain-ceramic-art",
@@ -8098,7 +8343,8 @@
     "色彩": "钴蓝白瓷",
     "光线": "釉面反光",
     "质感": "瓷釉润泽"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "embroidery-thread-art",
@@ -8128,7 +8374,8 @@
     "色彩": "线彩丰富",
     "光线": "柔光",
     "质感": "绒线针脚"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "wood-carved-relief-art",
@@ -8158,7 +8405,8 @@
     "色彩": "木色原色",
     "光线": "侧光塑形",
     "质感": "凿刻木纹"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "felt-plush-toy-art",
@@ -8187,7 +8435,8 @@
     "色彩": "暖柔色",
     "光线": "棚拍微光",
     "质感": "毛毡绒面"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "bauhaus-geometric-illustration",
@@ -8217,7 +8466,8 @@
     "色彩": "红黄蓝三原",
     "光线": "平光",
     "质感": "理性平面"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "memphis-pattern-illustration",
@@ -8248,7 +8498,8 @@
     "色彩": "撞色粉彩",
     "光线": "平光",
     "质感": "几何图案"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "crayon-children-illustration",
@@ -8279,7 +8530,8 @@
     "色彩": "蜡笔艳色",
     "光线": "平光",
     "质感": "蜡笔拙痕"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "cartoon-mascot-illustration",
@@ -8309,7 +8561,8 @@
     "色彩": "品牌亮色",
     "光线": "棚拍光",
     "质感": "光滑圆润"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "hand-painted-pixel-art",
@@ -8339,7 +8592,8 @@
     "色彩": "限色手调",
     "光线": "像素光",
     "质感": "手绘像素"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "sumi-ink-splatter-painting",
@@ -8368,7 +8622,8 @@
     "色彩": "浓淡墨",
     "光线": "气韵生动",
     "质感": "墨溅飞白"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "gilded-ink-wash-painting",
@@ -8400,7 +8655,8 @@
     "色彩": "金底水墨",
     "光线": "金光",
     "质感": "箔面渗墨"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "layered-calligraphy-painting",
@@ -8430,7 +8686,8 @@
     "色彩": "墨色浓淡",
     "光线": "飞白",
     "质感": "笔锋使转"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "sparse-ink-calligraphy-painting",
@@ -8460,7 +8717,8 @@
     "色彩": "焦墨",
     "光线": "留白",
     "质感": "枯笔飞白"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "east-asian-ink-wash-painting",
@@ -8488,7 +8746,8 @@
     "色彩": "墨分五色",
     "光线": "留白",
     "质感": "纸本渗化"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "genre-oil-painting",
@@ -8517,7 +8776,8 @@
     "色彩": "棕褐暖调",
     "光线": "自然侧光",
     "质感": "扎实笔触"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "victorian-gothic-painting",
@@ -8547,7 +8807,8 @@
     "色彩": "深紫黑金",
     "光线": "烛光",
     "质感": "繁复暗部"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "surreal-collage-painting",
@@ -8578,7 +8839,8 @@
     "色彩": "非理性配色",
     "光线": "梦境光",
     "质感": "错位拼合"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "botanical-dreamscape-painting",
@@ -8610,7 +8872,8 @@
     "色彩": "奇异绿紫",
     "光线": "梦幻光",
     "质感": "有机异化"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "geometric-origami-art",
@@ -8639,7 +8902,8 @@
     "色彩": "纯色纸",
     "光线": "折痕明暗",
     "质感": "纸面挺括"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "paper-craft-fold-art",
@@ -8669,7 +8933,8 @@
     "色彩": "纸彩层次",
     "光线": "折影",
     "质感": "纸质肌理"
-   }
+   },
+   "commercial_ok": false
   },
   {
    "id": "fashion-editorial-photography",
@@ -8699,7 +8964,8 @@
     "色彩": "高级配色",
     "光线": "影棚布光",
     "质感": "精致质感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "macro-photography",
@@ -8729,7 +8995,8 @@
     "色彩": "原物本色",
     "光线": "浅景深",
     "质感": "纤毫细节"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "astrophotography-night-sky",
@@ -8759,7 +9026,8 @@
     "色彩": "深蓝星辉",
     "光线": "长曝星光",
     "质感": "纯净夜空"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "infrared-photography",
@@ -8789,7 +9057,8 @@
     "色彩": "白粉叶黑天",
     "光线": "红外光",
     "质感": "梦幻偏色"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "lomography-light-leaks",
@@ -8820,7 +9089,8 @@
     "色彩": "偏色浓郁",
     "光线": "漏光光斑",
     "质感": "粗糙胶片"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "high-speed-freeze-motion",
@@ -8850,7 +9120,8 @@
     "色彩": "本色",
     "光线": "高速快门",
     "质感": "定格清晰"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ccd-retro-digital-camera",
@@ -8881,7 +9152,8 @@
     "色彩": "直白闪光色",
     "光线": "机顶直闪",
     "质感": "早期数码噪"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "swiss-international-typography",
@@ -8912,7 +9184,8 @@
     "色彩": "黑白红",
     "光线": "无光",
     "质感": "精确排版"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "frutiger-aero-aesthetic",
@@ -8941,7 +9214,8 @@
     "色彩": "青绿蓝水晶",
     "光线": "高光反射",
     "质感": "光泽玻璃感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "y2k-chrome-aesthetic",
@@ -8971,7 +9245,8 @@
     "色彩": "铬银蓝紫",
     "光线": "镜面反光",
     "质感": "金属渐变"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "brutalist-poster-design",
@@ -9001,7 +9276,8 @@
     "色彩": "黑白警示色",
     "光线": "无光",
     "质感": "粗纸油墨"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "claymorphism-render",
@@ -9031,7 +9307,8 @@
     "色彩": "粉彩糖色",
     "光线": "柔光",
     "质感": "软陶哑光"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "liquid-chrome-metal-render",
@@ -9061,7 +9338,8 @@
     "色彩": "铬银镜面",
     "光线": "环境反射",
     "质感": "液态镜面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "glassmorphism-3d-render",
@@ -9091,7 +9369,8 @@
     "色彩": "半透白彩",
     "光线": "柔光透射",
     "质感": "磨砂玻璃"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "tempera-egg-painting",
@@ -9120,7 +9399,8 @@
     "色彩": "柔和蛋彩",
     "光线": "匀光",
     "质感": "细密笔纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mineral-pigment-painting",
@@ -9152,7 +9432,8 @@
     "色彩": "矿物颗粒色",
     "光线": "平光",
     "质感": "砂粒肌理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "batik-wax-resist",
@@ -9182,7 +9463,8 @@
     "色彩": "蓝白靛色",
     "光线": "平光",
     "质感": "蜡裂纹路"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "lacquer-painting",
@@ -9213,7 +9495,8 @@
     "色彩": "朱黑金",
     "光线": "漆面反光",
     "质感": "漆层润泽"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anime-background-painting",
@@ -9243,7 +9526,8 @@
     "色彩": "清新风景色",
     "光线": "自然天光",
     "质感": "细腻背景"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "cinematic-matte-painting",
@@ -9273,7 +9557,8 @@
     "色彩": "电影调色",
     "光线": "戏剧天光",
     "质感": "绘景融合"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "street-documentary-photography",
@@ -9302,7 +9587,8 @@
     "色彩": "现实杂色",
     "光线": "现场光",
     "质感": "粗粝真实"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "architectural-photography",
@@ -9331,7 +9617,8 @@
     "色彩": "材质本色",
     "光线": "自然光",
     "质感": "建筑肌理"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "food-commercial-photography",
@@ -9361,7 +9648,8 @@
     "色彩": "暖食欲色",
     "光线": "食品布光",
     "质感": "食物质感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "industrial-documentary-photography",
@@ -9390,7 +9678,8 @@
     "色彩": "冷灰铁色",
     "光线": "厂房光",
     "质感": "金属粗粝"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "tilt-shift-miniature-photography",
@@ -9420,7 +9709,8 @@
     "色彩": "高饱和玩具色",
     "光线": "浅景深",
     "质感": "模型感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "high-key-studio-photography",
@@ -9450,7 +9740,8 @@
     "色彩": "高白调",
     "光线": "无影棚光",
     "质感": "透亮洁净"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "low-key-studio-photography",
@@ -9479,7 +9770,8 @@
     "色彩": "深黑点缀",
     "光线": "单侧硬光",
     "质感": "戏剧明暗"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "split-toning-darkroom",
@@ -9509,7 +9801,8 @@
     "色彩": "双色偏调",
     "光线": "暗房工艺",
     "质感": "银盐纸基"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "expired-film-look",
@@ -9539,7 +9832,8 @@
     "色彩": "青黄偏色",
     "光线": "现场光",
     "质感": "粗噪褪色"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "albumen-print",
@@ -9569,7 +9863,8 @@
     "色彩": "棕褐紫调",
     "光线": "柔光",
     "质感": "蛋白光泽"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "aerial-drone-photography",
@@ -9598,7 +9893,8 @@
     "色彩": "大地色块",
     "光线": "日光",
     "质感": "纹理地貌"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "underwater-photography",
@@ -9627,7 +9923,8 @@
     "色彩": "蓝绿透射",
     "光线": "水面折射光",
     "质感": "水体悬浮感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "telephoto-compression-photography",
@@ -9656,7 +9953,8 @@
     "色彩": "本色",
     "光线": "长焦",
     "质感": "空间扁平感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "showa-retro-movie-poster",
@@ -9686,7 +9984,8 @@
     "色彩": "怀旧彩度",
     "光线": "平光",
     "质感": "旧印刷"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "constructivist-propaganda-poster",
@@ -9716,7 +10015,8 @@
     "色彩": "红黑白",
     "光线": "平光",
     "质感": "粗纸印刷"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "grainy-flat-illustration",
@@ -9745,7 +10045,8 @@
     "色彩": "低饱和复古",
     "光线": "平光",
     "质感": "纸纹颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "city-pop-cover-art",
@@ -9775,7 +10076,8 @@
     "色彩": "霓虹粉蓝",
     "光线": "黄昏灯",
     "质感": "平涂怀旧"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mosaic-pixel-portrait",
@@ -9804,7 +10106,8 @@
     "色彩": "马赛克色块",
     "光线": "像素光",
     "质感": "方格颗粒"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "retro-terminal-ui",
@@ -9834,7 +10137,8 @@
     "色彩": "绿屏单色",
     "光线": "屏光",
     "质感": "扫描线字符"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "seamless-geometric-pattern",
@@ -9864,7 +10168,8 @@
     "色彩": "图案配色",
     "光线": "平光",
     "质感": "平面纹样"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "editorial-concept-illustration",
@@ -9893,7 +10198,8 @@
     "色彩": "杂志配色",
     "光线": "平光",
     "质感": "数字平涂"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "digital-portrait-painting-realistic",
@@ -9922,7 +10228,8 @@
     "色彩": "真实肤色",
     "光线": "影棚光",
     "质感": "厚涂笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "isometric-room-render",
@@ -9952,7 +10259,8 @@
     "色彩": "清新配色",
     "光线": "均匀柔光",
     "质感": "微缩模型感"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mobile-game-lowpoly-render",
@@ -9981,7 +10289,8 @@
     "色彩": "明快色",
     "光线": "简化光",
     "质感": "棱面简化"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "exploded-view-render",
@@ -10011,7 +10320,8 @@
     "色彩": "产品本色",
     "光线": "均匀光",
     "质感": "精密结构面"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "fdm-layer-texture-render",
@@ -10041,7 +10351,8 @@
     "色彩": "单色材料",
     "光线": "侧光",
     "质感": "层积纹路"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "popup-book-diorama",
@@ -10070,7 +10381,8 @@
     "色彩": "纸彩明快",
     "光线": "层间光影",
     "质感": "卡纸厚度"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "felt-stop-motion-scene",
@@ -10099,7 +10411,8 @@
     "色彩": "暖柔色",
     "光线": "棚拍微光",
     "质感": "毛毡纤维"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "oil-pastel-painting",
@@ -10128,7 +10441,8 @@
     "色彩": "浓艳厚色",
     "光线": "侧光",
     "质感": "蜡质厚涂"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "spray-paint-mural",
@@ -10161,7 +10475,8 @@
     "色彩": "高饱和荧光",
     "光线": "日光",
     "质感": "喷漆雾边"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dunhuang-mural-painting",
@@ -10191,7 +10506,8 @@
     "色彩": "石青石朱",
     "光线": "漫射光",
     "质感": "矿物剥落"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "steampunk-victorian-industrial",
@@ -10222,7 +10538,8 @@
     "色彩": "黄铜铜褐",
     "光线": "煤气暖光",
     "质感": "金属雕花"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "baimiao-ink-line-drawing",
@@ -10253,7 +10570,8 @@
     "色彩": "墨线黑白",
     "光线": "无光",
     "质感": "线条刚柔"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "thangka-buddhist-painting",
@@ -10283,7 +10601,8 @@
     "色彩": "矿物金彩",
     "光线": "圣光",
     "质感": "金线矿物"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "felted-wool-craft",
@@ -10314,7 +10633,8 @@
     "色彩": "暖柔彩",
     "光线": "柔光",
     "质感": "毛茸毡化"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "quilled-paper-filigree",
@@ -10344,7 +10664,8 @@
     "色彩": "纸彩渐变",
     "光线": "侧光影",
     "质感": "纸带卷边"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "cloisonne-enamel-craft",
@@ -10374,7 +10695,8 @@
     "色彩": "珐琅彩金",
     "光线": "釉面光",
     "质感": "金丝釉彩"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "wet-collodion-wet-plate",
@@ -10405,7 +10727,8 @@
     "色彩": "银灰调",
     "光线": "长曝柔光",
     "质感": "药水斑痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "tintype-ferrotype-portrait",
@@ -10435,7 +10758,8 @@
     "色彩": "黑银反差",
     "光线": "硬光",
     "质感": "铁皮磨损"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "color-field-painting",
@@ -10466,7 +10790,8 @@
     "色彩": "纯色大面",
     "光线": "无焦点",
     "质感": "薄涂呼吸边"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hard-edge-painting",
@@ -10496,7 +10821,8 @@
     "色彩": "平涂对比色",
     "光线": "平光",
     "质感": "刀切边界"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "suprematism-geometric-abstract",
@@ -10526,7 +10852,8 @@
     "色彩": "黑白红块",
     "光线": "无重力",
     "质感": "哑光平涂"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "crt-scanline-render",
@@ -10557,7 +10884,8 @@
     "色彩": "荧光三色偏绿蓝",
     "光线": "亮部辉光溢出",
     "质感": "扫描线间隙"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "vhs-tape-degradation",
@@ -10587,7 +10915,8 @@
     "色彩": "渗色偏品红",
     "光线": "泛白低对比",
     "质感": "磁带噪点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "datamosh-compression-glitch",
@@ -10616,7 +10945,8 @@
     "色彩": "通道错位三色边",
     "光线": "突变闪白",
     "质感": "马赛克块"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ascii-art-render",
@@ -10646,7 +10976,8 @@
     "色彩": "单色终端色",
     "光线": "密度表示明暗",
     "质感": "字符点阵"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "one-bit-dither-render",
@@ -10676,7 +11007,8 @@
     "色彩": "纯黑纯白",
     "光线": "抖动点阵模拟层次",
     "质感": "二值网纹"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "anaglyph-red-cyan-3d",
@@ -10706,7 +11038,8 @@
     "色彩": "红青互补",
     "光线": "平行错位投影",
     "质感": "边缘重影"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "double-exposure-photography",
@@ -10735,7 +11068,8 @@
     "色彩": "低饱和叠加",
     "光线": "亮部相加",
     "质感": "半透明层叠"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "ultra-wide-lens-perspective",
@@ -10764,7 +11098,8 @@
     "色彩": "通透高饱和",
     "光线": "深景深全域清晰",
     "质感": "桶形畸变"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pinhole-camera-photography",
@@ -10792,7 +11127,8 @@
     "色彩": "低饱和偏暖",
     "光线": "均匀漫射",
     "质感": "全域柔焦"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "platinum-palladium-print",
@@ -10821,7 +11157,8 @@
     "色彩": "暖褐灰阶",
     "光线": "柔和长过渡",
     "质感": "哑光纸纤维"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "pictorialism-soft-focus",
@@ -10849,7 +11186,8 @@
     "色彩": "单色褐调",
     "光线": "逆光雾化",
     "质感": "手工印相刷痕"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "mannerism-elongated-figure",
@@ -10877,7 +11215,8 @@
     "色彩": "酸绿粉紫",
     "光线": "冷调舞台光",
     "质感": "平滑瓷面笔触"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "gothic-altarpiece-panel",
@@ -10906,7 +11245,8 @@
     "色彩": "金底红蓝",
     "光线": "象征性无影",
     "质感": "蛋彩金箔"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "shin-hanga-woodblock",
@@ -10934,7 +11274,8 @@
     "色彩": "冷蓝渐变",
     "光线": "夜色与灯火",
     "质感": "木版渐变"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "dada-collage",
@@ -10963,7 +11304,8 @@
     "色彩": "黑白加单色",
     "光线": "平光无影",
     "质感": "剪报网点"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "naive-art-expression",
@@ -10993,7 +11335,8 @@
     "色彩": "鲜亮纯色",
     "光线": "无明暗平光",
     "质感": "平涂厚颜料"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "hudson-river-school-landscape",
@@ -11020,7 +11363,8 @@
     "色彩": "金黄褐绿",
     "光线": "晨曦逆光",
     "质感": "细腻油彩"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "luminism-light-atmosphere",
@@ -11048,7 +11392,8 @@
     "色彩": "冷暖微差灰",
     "光线": "均匀发光的空气",
     "质感": "无笔触平滑"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "symbolism-dream-allegory",
@@ -11076,7 +11421,8 @@
     "色彩": "暗调宝石色",
     "光线": "无源柔光",
     "质感": "平涂带装饰线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "japonisme-flat-pattern",
@@ -11105,7 +11451,8 @@
     "色彩": "平涂对比色",
     "光线": "均匀无影",
     "质感": "线描平涂"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "tonalism-muted-landscape",
@@ -11134,7 +11481,8 @@
     "色彩": "单色系微差",
     "光线": "黄昏薄雾",
     "质感": "薄涂罩染"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "arts-and-crafts-ornament",
@@ -11162,7 +11510,8 @@
     "色彩": "植物染料色",
     "光线": "无光平涂",
     "质感": "木刻印线"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "de-stijl-grid",
@@ -11191,7 +11540,8 @@
     "色彩": "三原色加白黑",
     "光线": "无光平面",
     "质感": "平涂硬边"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "psychedelic-poster-art",
@@ -11220,7 +11570,8 @@
     "色彩": "高饱和互补",
     "光线": "荧光感",
     "质感": "平印油墨"
-   }
+   },
+   "commercial_ok": true
   },
   {
    "id": "socialist-realism-heroic",
@@ -11249,7 +11600,8 @@
     "色彩": "厚实暖调红棕",
     "光线": "明亮正面光",
     "质感": "油画厚涂加宣传画平涂"
-   }
+   },
+   "commercial_ok": true
   }
  ],
  "modifiers": [
@@ -11266,7 +11618,8 @@
     "低保真"
    ],
    "group": "复古劣化",
-   "from_family": "胶片与颗粒"
+   "from_family": "胶片与颗粒",
+   "commercial_ok": true
   },
   {
    "id": "blue-hour-twilight-lighting",
@@ -11281,7 +11634,8 @@
     "暮色蓝调"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
   },
   {
    "id": "double-exposure-overlay",
@@ -11298,7 +11652,8 @@
     "二次曝光"
    ],
    "group": "光影色调",
-   "from_family": "暗房与古典工艺"
+   "from_family": "暗房与古典工艺",
+   "commercial_ok": true
   },
   {
    "id": "glitch-distortion",
@@ -11315,7 +11670,8 @@
     "撕裂特效"
    ],
    "group": "光影色调",
-   "from_family": "复古数字与故障美学"
+   "from_family": "复古数字与故障美学",
+   "commercial_ok": true
   },
   {
    "id": "chiaroscuro-lighting",
@@ -11335,7 +11691,8 @@
     "rembrandt"
    ],
    "group": "光影色调",
-   "from_family": "古典油画与学院"
+   "from_family": "古典油画与学院",
+   "commercial_ok": true
   },
   {
    "id": "film-noir-lighting",
@@ -11352,7 +11709,8 @@
     "侦探片质感"
    ],
    "group": "光影色调",
-   "from_family": "纪实·时尚·光学实验"
+   "from_family": "纪实·时尚·光学实验",
+   "commercial_ok": true
   },
   {
    "id": "high-contrast-monochrome",
@@ -11369,7 +11727,8 @@
     "极简单色"
    ],
    "group": "光影色调",
-   "from_family": "胶片与颗粒"
+   "from_family": "胶片与颗粒",
+   "commercial_ok": true
   },
   {
    "id": "golden-hour-natural-light",
@@ -11386,7 +11745,8 @@
     "柔光"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
   },
   {
    "id": "bloom-post-cel",
@@ -11402,7 +11762,8 @@
     "辉光叠加"
    ],
    "group": "光影色调",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "high-contrast-anime",
@@ -11418,7 +11779,8 @@
     "舞台感"
    ],
    "group": "光影色调",
-   "from_family": "暗黑与机甲"
+   "from_family": "暗黑与机甲",
+   "commercial_ok": true
   },
   {
    "id": "vignette-atmosphere",
@@ -11434,7 +11796,8 @@
     "聚焦光"
    ],
    "group": "光影色调",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "soft-focus-dreamy",
@@ -11450,7 +11813,8 @@
     "梦幻滤镜"
    ],
    "group": "光影色调",
-   "from_family": "清透半厚涂与空气感"
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
   },
   {
    "id": "particulate-glow",
@@ -11466,7 +11830,8 @@
     "发光特效"
    ],
    "group": "光影色调",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "neon-glow-coloring",
@@ -11482,7 +11847,8 @@
     "发光边"
    ],
    "group": "光影色调",
-   "from_family": "暗黑与机甲"
+   "from_family": "暗黑与机甲",
+   "commercial_ok": true
   },
   {
    "id": "heavy-shadow-anime",
@@ -11498,7 +11864,8 @@
     "沉暗日系"
    ],
    "group": "光影色调",
-   "from_family": "日系厚涂与绘画感"
+   "from_family": "日系厚涂与绘画感",
+   "commercial_ok": true
   },
   {
    "id": "vivid-saturated",
@@ -11514,7 +11881,8 @@
     "高彩度"
    ],
    "group": "光影色调",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "muted-low-sat",
@@ -11530,7 +11898,8 @@
     "性冷淡风"
    ],
    "group": "光影色调",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "glowing-outline",
@@ -11546,7 +11915,8 @@
     "浮起感"
    ],
    "group": "光影色调",
-   "from_family": "暗黑与机甲"
+   "from_family": "暗黑与机甲",
+   "commercial_ok": true
   },
   {
    "id": "volumetric-light-shafts",
@@ -11564,7 +11934,8 @@
     "tyndall"
    ],
    "group": "光影色调",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "depth-of-field-focus",
@@ -11580,7 +11951,8 @@
     "聚焦"
    ],
    "group": "光影色调",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "rim-light-volume",
@@ -11596,7 +11968,8 @@
     "背光塑形"
    ],
    "group": "光影色调",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "plastic-sheen-surface",
@@ -11612,7 +11985,8 @@
     "胶面反光"
    ],
    "group": "材质",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "translucent-glass-render",
@@ -11628,7 +12002,8 @@
     "晶莹"
    ],
    "group": "材质",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "liquid-gloss-surface",
@@ -11644,7 +12019,8 @@
     "湿润感"
    ],
    "group": "材质",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "cloth-drape-volume",
@@ -11660,7 +12036,8 @@
     "布料模拟"
    ],
    "group": "材质",
-   "from_family": "半写实二次元·角色渲染"
+   "from_family": "半写实二次元·角色渲染",
+   "commercial_ok": true
   },
   {
    "id": "soft-vinyl-texture",
@@ -11676,7 +12053,8 @@
     "搪胶感"
    ],
    "group": "材质",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "beveled-hard-surface",
@@ -11692,7 +12070,8 @@
     "硬表面"
    ],
    "group": "材质",
-   "from_family": "半写实二次元·角色渲染"
+   "from_family": "半写实二次元·角色渲染",
+   "commercial_ok": true
   },
   {
    "id": "specular-pop-highlights",
@@ -11708,7 +12087,8 @@
     "亮点缀"
    ],
    "group": "光影色调",
-   "from_family": "三渲二"
+   "from_family": "三渲二",
+   "commercial_ok": true
   },
   {
    "id": "environment-reflection",
@@ -11724,7 +12104,8 @@
     "倒影映射"
    ],
    "group": "材质",
-   "from_family": "半写实二次元·角色渲染"
+   "from_family": "半写实二次元·角色渲染",
+   "commercial_ok": true
   },
   {
    "id": "wet-look-surface",
@@ -11740,7 +12121,8 @@
     "水膜高光"
    ],
    "group": "材质",
-   "from_family": "半写实二次元·角色渲染"
+   "from_family": "半写实二次元·角色渲染",
+   "commercial_ok": true
   },
   {
    "id": "translucent-layer-overlay",
@@ -11756,7 +12138,8 @@
     "叠透"
    ],
    "group": "光影色调",
-   "from_family": "手绘贴图风格化3D"
+   "from_family": "手绘贴图风格化3D",
+   "commercial_ok": true
   },
   {
    "id": "inner-glow-material",
@@ -11772,7 +12155,8 @@
     "光介质"
    ],
    "group": "光影色调",
-   "from_family": "柔光二次元3D"
+   "from_family": "柔光二次元3D",
+   "commercial_ok": true
   },
   {
    "id": "gem-facet-sparkle",
@@ -11788,7 +12172,8 @@
     "晶面光"
    ],
    "group": "光影色调",
-   "from_family": "半写实二次元·角色渲染"
+   "from_family": "半写实二次元·角色渲染",
+   "commercial_ok": true
   },
   {
    "id": "posterized-color-banding",
@@ -11803,7 +12188,8 @@
     "posterize shading"
    ],
    "group": "光影色调",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "veil-tonal-anime",
@@ -11818,7 +12204,8 @@
     "veil tonal"
    ],
    "group": "光影色调",
-   "from_family": "清透半厚涂与空气感"
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
   },
   {
    "id": "seventies-anime-film",
@@ -11833,7 +12220,8 @@
     "70s anime film"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "chroma-bleed-retro",
@@ -11848,7 +12236,8 @@
     "chroma bleed"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "crt-aperture-grille",
@@ -11863,7 +12252,8 @@
     "aperture grille"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "dithered-anime-gradient",
@@ -11878,7 +12268,8 @@
     "像素级渐变"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "anime-reissue-remaster",
@@ -11893,7 +12284,8 @@
     "remastered anime"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "cel-dust-gate-jitter",
@@ -11908,7 +12300,8 @@
     "gate weave"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "elemental-effect-anim",
@@ -11923,7 +12316,8 @@
     "effect animation"
    ],
    "group": "光影色调",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "retro-theatrical-film",
@@ -11938,7 +12332,8 @@
     "retro theatrical film"
    ],
    "group": "复古劣化",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "cyber-anime-hud",
@@ -11953,7 +12348,8 @@
     "cyber HUD"
    ],
    "group": "光影色调",
-   "from_family": "暗黑与机甲"
+   "from_family": "暗黑与机甲",
+   "commercial_ok": true
   },
   {
    "id": "low-contrast-air",
@@ -11968,7 +12364,8 @@
     "low contrast airy"
    ],
    "group": "光影色调",
-   "from_family": "清透半厚涂与空气感"
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
   },
   {
    "id": "early-cd-rom-anime",
@@ -11983,7 +12380,8 @@
     "cd-rom anime"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "analog-broadcast-anime",
@@ -11998,7 +12396,8 @@
     "analog broadcast"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "photocopy-cel-degradation",
@@ -12013,7 +12412,8 @@
     "photocopy cel"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "photographed-cel-film",
@@ -12028,7 +12428,8 @@
     "photographed cel"
    ],
    "group": "复古劣化",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "cyber-neon-wireframe",
@@ -12043,7 +12444,8 @@
     "neon wireframe"
    ],
    "group": "光影色调",
-   "from_family": "暗黑与机甲"
+   "from_family": "暗黑与机甲",
+   "commercial_ok": true
   },
   {
    "id": "cel-anime-vhs-broadcast",
@@ -12057,7 +12459,8 @@
     "vhs cel"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "retro-anime-print-tone",
@@ -12071,7 +12474,8 @@
     "print toning"
    ],
    "group": "复古劣化",
-   "from_family": "赛璐璐与平涂"
+   "from_family": "赛璐璐与平涂",
+   "commercial_ok": true
   },
   {
    "id": "anime-film-grain",
@@ -12085,7 +12489,8 @@
     "film grain anime"
    ],
    "group": "复古劣化",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "theatrical-emotion-light",
@@ -12099,7 +12504,8 @@
     "emotional lighting"
    ],
    "group": "光影色调",
-   "from_family": "剧场动画与背景光感"
+   "from_family": "剧场动画与背景光感",
+   "commercial_ok": true
   },
   {
    "id": "high-key-skin",
@@ -12115,7 +12521,8 @@
     "high key"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
   },
   {
    "id": "hard-chiaroscuro",
@@ -12131,7 +12538,8 @@
     "chiaroscuro"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
   },
   {
    "id": "golden-hour-skin",
@@ -12147,7 +12555,8 @@
     "golden hour"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
   },
   {
    "id": "painted-knit-surface-rendering",
@@ -12164,7 +12573,8 @@
     "surface"
    ],
    "group": "材质",
-   "from_family": "手绘贴图风格化3D"
+   "from_family": "手绘贴图风格化3D",
+   "commercial_ok": true
   },
   {
    "id": "hair-strands-rendering",
@@ -12181,7 +12591,8 @@
     "strands"
    ],
    "group": "材质",
-   "from_family": "半写实二次元·角色渲染"
+   "from_family": "半写实二次元·角色渲染",
+   "commercial_ok": false
   },
   {
    "id": "silhouette-shading",
@@ -12197,7 +12608,8 @@
     "high contrast silhouette"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": false
   },
   {
    "id": "duotone-color-separation-shading",
@@ -12215,7 +12627,8 @@
     "双色分色"
    ],
    "group": "光影色调",
-   "from_family": "暗房与古典工艺"
+   "from_family": "暗房与古典工艺",
+   "commercial_ok": false
   },
   {
    "id": "bokeh-blur-shading",
@@ -12232,7 +12645,8 @@
     "bokeh"
    ],
    "group": "光影色调",
-   "from_family": "纪实·时尚·光学实验"
+   "from_family": "纪实·时尚·光学实验",
+   "commercial_ok": false
   },
   {
    "id": "lens-flare-glow-shading",
@@ -12248,7 +12662,8 @@
     "flare"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
   },
   {
    "id": "spotlight-dark-field-shading",
@@ -12266,7 +12681,8 @@
     "field"
    ],
    "group": "光影色调",
-   "from_family": "古典油画与学院"
+   "from_family": "古典油画与学院",
+   "commercial_ok": false
   },
   {
    "id": "film-noir-shading",
@@ -12282,7 +12698,8 @@
     "cinematic noir"
    ],
    "group": "光影色调",
-   "from_family": "纪实·时尚·光学实验"
+   "from_family": "纪实·时尚·光学实验",
+   "commercial_ok": false
   },
   {
    "id": "soft-diffuse-shading",
@@ -12299,7 +12716,8 @@
     "diffuse"
    ],
    "group": "光影色调",
-   "from_family": "人像与棚拍光"
+   "from_family": "人像与棚拍光",
+   "commercial_ok": false
   },
   {
    "id": "monochrome-desaturation-shading",
@@ -12316,7 +12734,8 @@
     "desaturation"
    ],
    "group": "光影色调",
-   "from_family": "胶片与颗粒"
+   "from_family": "胶片与颗粒",
+   "commercial_ok": true
   }
  ],
  "content_tags": [
@@ -13409,5 +13828,122 @@
    "from_family": "人像与棚拍光",
    "group": "婚礼与时尚"
   }
- ]
+ ],
+ "restricted_ids": [
+  "specular-highlight-rendering",
+  "subsurface-scattering-rendering",
+  "subsurface-cartoon-rendering",
+  "plastic-toy-rendering",
+  "faceted-polygon-rendering",
+  "voxel-cube-rendering",
+  "origami-fold-rendering",
+  "layered-paper-diorama-rendering",
+  "stone-carved-sculpture-rendering",
+  "glowing-wireframe-holographic-rendering",
+  "procedural-fractal-rendering",
+  "clay-texture-stop-motion-rendering",
+  "knitted-texture-rendering",
+  "matte-vinyl-toy-rendering",
+  "stylized-outline-rendering",
+  "star-trail-photography-art",
+  "silky-water-long-exposure-art",
+  "light-streak-exposure-art",
+  "35mm-film-grain-art",
+  "polaroid-frame-art",
+  "documentary-photojournalism-art",
+  "motion-blur-action-art",
+  "double-exposure-art",
+  "daguerreotype-plate-art",
+  "cyanotype-blueprint-art",
+  "soft-focus-bokeh-art",
+  "selective-color-art",
+  "hdr-exposure-art",
+  "wet-bleed-wash-painting",
+  "water-bloom-watercolor-painting",
+  "translucent-wash-watercolor-painting",
+  "layered-drybrush-watercolor-painting",
+  "paper-grain-watercolor-painting",
+  "paint-splatter-painting",
+  "loose-broad-watercolor-painting",
+  "watercolor-ink-painting",
+  "fluid-acrylic-pour-painting",
+  "impasto-acrylic-painting",
+  "chalky-pastel-painting",
+  "colored-pencil-painting",
+  "crayon-texture-painting",
+  "digital-watercolor-painting",
+  "monochrome-ink-wash-painting",
+  "digital-impasto-anime-rendering",
+  "toon-plastic-3d-rendering",
+  "hard-band-cel-rendering",
+  "airbrush-digital-painting",
+  "digital-palette-knife-painting",
+  "particle-haze-dark-painting",
+  "polygon-mesh-concept-painting",
+  "blueprint-line-concept-painting",
+  "scales-and-feathers-painting",
+  "gilded-pigment-oriental-painting",
+  "floral-filigree-nouveau-illustration",
+  "screen-print-poster-illustration",
+  "vector-line-icon-illustration",
+  "torn-paper-collage-illustration",
+  "pixel-grid-art",
+  "pixel-glitch-art",
+  "neon-grid-vaporwave-art",
+  "neon-particle-urban-art",
+  "graphite-hatching-print",
+  "charcoal-smudge-print",
+  "ink-on-paper-print",
+  "crosshatch-ink-print",
+  "woodcut-carving-print",
+  "burin-engraving-print",
+  "screen-print-halftone-print",
+  "blueprint-technical-print",
+  "uniform-line-doodle-print",
+  "gongbi-wash-detail-painting",
+  "woodblock-engraved-line-painting",
+  "gilded-ukiyo-e-painting",
+  "folk-paper-cut-painting",
+  "pigment-paper-miniature-painting",
+  "mandala-geometric-line-painting",
+  "plaster-fresco-painting",
+  "baroque-ceiling-fresco-painting",
+  "academic-panel-oil-painting",
+  "gilded-manuscript-painting",
+  "plein-air-brushwork-painting",
+  "fauvist-flat-brush-painting",
+  "expressive-brushstroke-painting",
+  "drip-action-painting",
+  "minimalist-geometric-painting",
+  "op-art-swirl-painting",
+  "layered-paper-cutout-art",
+  "torn-paper-mixed-media-art",
+  "lead-came-stained-glass-art",
+  "mosaic-tile-art",
+  "glazed-porcelain-ceramic-art",
+  "embroidery-thread-art",
+  "wood-carved-relief-art",
+  "felt-plush-toy-art",
+  "bauhaus-geometric-illustration",
+  "memphis-pattern-illustration",
+  "crayon-children-illustration",
+  "cartoon-mascot-illustration",
+  "hand-painted-pixel-art",
+  "sumi-ink-splatter-painting",
+  "gilded-ink-wash-painting",
+  "layered-calligraphy-painting",
+  "sparse-ink-calligraphy-painting",
+  "east-asian-ink-wash-painting",
+  "genre-oil-painting",
+  "victorian-gothic-painting",
+  "surreal-collage-painting",
+  "botanical-dreamscape-painting",
+  "geometric-origami-art",
+  "paper-craft-fold-art"
+ ],
+ "restricted_counts": {
+  "styles": 110,
+  "modifiers": 7,
+  "variant_archive": 8
+ }
 }
