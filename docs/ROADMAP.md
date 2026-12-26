@@ -7,27 +7,30 @@
 
 | 项 | 数值 | 复现命令 |
 |---|---|---|
-| 条目 / 家族 | 362 / 43 | `python3 tools/build.py --check` |
-| 大类分布 | A 164 · B 56 · C 114 · D 28 | 同上 |
-| 修饰 / 题材标签 | 67 / 73 | 同上 |
-| 变体别名 / 变体档案 | 77 / 77 | `python3 tests/smoke.py` |
-| 来源（条目） | 常识补全 177 · MegaStyle 筛选改写 110 · 项目补写 75 | `python3 tests/audit_data.py` |
+| 条目 / 家族 | 353 / 43 | `python3 tools/build.py --check` |
+| 大类分布 | A 150 · B 59 · C 116 · D 28 | 同上 |
+| 修饰 / 题材标签 | 73 / 74 | 同上 |
+| 变体别名 / 变体档案 | 85 / 86 | `python3 tests/smoke.py` |
+| 来源（条目） | 常识补全 163 · MegaStyle 筛选改写 110 · 项目补写 80 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
 | 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 88 / 88（100%） | `python3 tests/coverage_probe.py` |
 | 独立广度检查（clio 414 个风格名称，仅名称） | 181 / 414 按词元粗匹配（44%），其余需人工分类 | `python3 tests/independent_coverage.py` |
-| 搜索基准 | 128 / 128（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
-| 参考图 | 143 / 362 条目有图：公有领域原作 94 · clio 渲染 45 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
+| 搜索基准 | 138 / 138（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 参考图 | 171 / 353 条有图：公有领域原作 94 · clio 渲染 73 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
 | 原作缓存体积 | `img/` 94 个 WebP（400px q72）共 1.1 MB，平均 12 KB/张 | `du -sh img` |
-| 搜索零结果率（332 条基准） | 当前 15%（英文 9% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 45%）；P0-1′ 之前为 36% | `python3 tests/bench_zero_result.py`（需 `SE_URL` 指向页面，上限 25%） |
-| 检索耗时 | 页面内 `runQuery` 中位 7.6 ms，最慢 116 ms（后者是多词模糊扩展） | `python3 tests/bench_zero_result.py` 末尾两行 |
-| 测试总量 | smoke 24 · dataset 19 · mcp 12 · UI 31 · 搜索用例 128 · 零结果基准 1 | `tests/` |
-| 浏览器检查 | UI 31 / 31；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
+| 搜索零结果率（332 条基准） | 当前 14%（英文 6% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 45%），门禁上限 15%；P0-1′ 之前为 36% |
+| 首条相关率（48 条人工标注集，P0-A） | Top1 90%（43/48，门禁 ≥85%）· Top3 96%（46/48，门禁 ≥95%）；已知未命中：漫画（第5）、二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9） | `python3 tests/bench_zero_result.py`（需 `SE_URL` 指向页面，上限 25%） |
+| 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |
+| 测试总量 | smoke 24 · dataset 19 · mcp 12 · UI 32 · 搜索用例 138 · 零结果+首条门禁 1（332+48 条） | `tests/` |
+| 浏览器检查 | UI 32 / 32；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
 
 ## 1. 已完成
 
 | 编号 | 内容 | 结果 |
 |---|---|---|
+| 所有者裁定（2026-12-26） | 自有样图取消任务测试：以条目文字与生成图内容逻辑一致为准（人像三风格差异可辨，所有者确认），试点 6 张为合格样例；放量按「文字最难区分优先」选条目 | 见《决策执行报告》§4 |
+| 决策执行（2026-12-26） | 用户批准续审六个决策点并全部按建议执行：P0-A 首条门禁（零结果上限 25%→15% + Top1/Top3 门禁，反向验证权重拍平后 Top1 90%→79% 破线）；P0-B 构建双向引用校验（补 `light-painting-trails` 档案）+ 色彩规则单实现；P0-D 移动端首条 699→266px 并断言化；P1-B 碎片降层（6 条入修饰、8 条折变体）+ 修饰去二次元化（35 条，构建门禁）；P1-C 别名治理（≥3 目标归零）；P1-D 新增 5 条（美柔汀/灰色单色画/夜视/X光/卫星影像）+ 故事板标签；P1-E 家族配额改证据制（2 家族豁免登记）；P1-A clio 扩映射 +28（23 目视新选 + 5 历史配对回填）与自有样图试点 6 张（未入图库）；P2-A MCP/dataset 冻结 experimental；P2-C 文档计数收敛与本表对账 | 见《决策执行报告-2026-12-26》；`build --check` warnings=0、138/138 用例、bench 首条门禁全绿 |
 | P0-1 ~ P0-3 | 顶栏偏移、家族吸顶（去掉 `.fam` 的 `overflow:hidden`）、搜索态收起与回顶 | 浏览器实测通过 |
 | P0-4 | 审计脚本转正进仓库（`tests/`）；冒烟测试与 CI | 冒烟测试本地通过；CI 尚未在 GitHub 实跑 |
 | P1-1 | 检索：分词 AND、同义词、复合词切分、自有字段优先、家族名回退、高亮、拼音可搜 | 「水彩 透明」11 条、「日系动画」10 条、「shuicai」7 条 |
@@ -64,14 +67,14 @@
 |---|---|---|---|
 | 覆盖 | 探针未命中（乐高已入库为积木玩具渲染）：琉璃、青绿山水、渐变网格、纸箱手工（候选新增，待确认）。浮世绘师、莫奈、梵高、沃霍尔、穆夏、Funko、tenebrism 已补别名（2026-12-25） | `coverage_probe.py` | 见下方「广度缺口」 |
 | 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 逐项分类：别名 / 新条目候选（需确认）/ 不收录（IP、人名单独） |
-| 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 决定是否把人工分类结果写入 `tests/search_cases.json` 作为基准 |
-| 覆盖 | 探针中 `criança`（葡萄牙语「儿童」）与 `脏辫`（发型）不是画风词，按口径应剔除，剔除后为 83/88（94.3%） | 同上 | 调整探针口径时再改；目前仍报告 83/90 |
-| 基准 | 搜索基准 78 条，已超过原计划 60 条 | `tests/search_cases.json` | 已补齐（2026-12-25）；后续新增条目时同步补用例 |
+| 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 已由 P0-A 首条相关率门禁替代（48 条人工标注）；外部清单 218 条未覆盖名的人工分类仍待做（一次约半天，之后按准入六问逐条裁决） |
+| 覆盖·方法（已处置） | `criança` 与 `脏辫` 已从探针剔除（探针实现 88 词，2026-12-26 复测 88/88）；该手写探针已退役为历史附件，不再作覆盖门禁，覆盖改看首条相关率（P0-A，`tests/ref/top1_cases.json` 48 条）与外部清单人工分类 | `tests/coverage_probe.py`、`tests/bench_zero_result.py` | 无 |
+| 基准 | 搜索基准 138 条（2026-12-25 补齐 78，2026-12-26 执行轮 +10） | `tests/search_cases.json` | 后续新增条目时同步补用例 |
 | P1-3 余项 | 同族高重叠对 3 组（名称词元 Jaccard 0.5） | `audit_data.py` 第 10 节 | 人工复核，不机械合并 |
 | P1-3 余项 | 题材标签 `light-novel-illustration` 的 name_en 仍被标记为含画风词 | `audit_data.py` 第 7 节 | 复核后决定是否改写 |
 | 构建警告（已清零） | 6 条 name_en 色彩词已去掉：cyberpunk-neon-noir、neon-grid-vaporwave-art、neon-particle-urban-art、lacquer-painting、high-key-studio-photography、albumen-print；旧名写入 aliases，搜索基准 46/46 不变 | `build.py --check` 警告 0 | 无 |
 | P0-4 余项 | CI 的浏览器任务与 Lighthouse 任务尚未在 GitHub 实跑 | 推送后查看 `browser`、`lighthouse` 任务 | 失败则修正依赖安装步骤；Lighthouse 的 CHROME_PATH 方式未在 CI 验证 |
-| P0-4 余项 | 仓库尚无提交历史，CI 中的 `git diff --exit-code` 对首次提交没有意义 | `git log` 为空 | 首次提交后确认该步骤有效 |
+| P0-4 余项（已解决） | 仓库已有完整提交历史，CI 的 `git diff --exit-code` 步骤有意义 | `git log --oneline` | 无（GitHub 实跑仍待推送后确认，见上行） |
 
 ## 3. 许可决定（已定）
 
@@ -99,10 +102,10 @@
 
 | 编号 | 内容 | 状态 | 说明 |
 |---|---|---|---|
-| P3-1 | 生产链归档：`scripts/` 的一次性导入脚本移入 `research/` | 未开始 | 归档后是否还需要保留重跑能力 |
+| P3-1 | 生产链归档：`scripts/` 的一次性导入脚本移入 `research/` | **已完成** | 已归档至 `research/`（见 §1 P3′）；保留作研究层重跑能力 |
 | P3-2 | 移除 neat-freak 技能目录（`.agents/skills/neat-freak/`） | **延后**（用户：不急） | **删除性操作**，需要用户明确同意后再做 |
-| P3-3 | 数据资产化：以受控词表发布（HF dataset / Zenodo） | 未开始 | 发布渠道；是否公开仓库 |
-| P3-4 | 两个事实源（`styles.json`、`taxonomy.json`）加 JSON Schema，并进 CI | 未开始 | 无 |
+| P3-3 | 数据资产化：以受控词表发布（HF dataset / Zenodo） | **冻结（2026-12-26 决策）** | dataset/MCP 转 experimental：不单独发文、不维护版本号、不再与网页检索同步；正式发布另行拍板 |
+| P3-4 | 两个事实源（`styles.json`、`taxonomy.json`）加 JSON Schema，并进 CI | **已完成** | `dataset/schema.json` 随构建生成并校验（冻结后 CI non-blocking） |
 
 ## 5. 决策日志
 
@@ -151,7 +154,8 @@ pip install playwright && python3 -m playwright install chromium
 python3 tests/browser_ui.py
 python3 tests/browser_search.py
 python3 tests/browser_p2.py           # P2：参考图、收藏、最近复制、深链、断网降级、移动端
-python3 tests/browser_search_cases.py # 搜索基准（46 条，门槛 90%）
+python3 tests/browser_search_cases.py # 搜索基准（138 条，门槛 90%）
+SE_URL=http://127.0.0.1:8010/index.html python3 tests/bench_zero_result.py # 零结果率（≤15%）+ 首条相关率（Top1≥85%/Top3≥95%）
 CHROME_PATH=/path/to/chrome python3 tests/lighthouse_gate.py   # 需要 npx 与 Chrome
 ```
 

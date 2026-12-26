@@ -2,12 +2,14 @@
 
 由 `data/styles.json` 与 `data/taxonomy.json` 构建生成，**不要手改这个目录里的文件**：改 `data/`，然后 `python3 tools/build.py`。
 
+> **状态（2026-12-26）**：本目录与 `mcp/server.py` 已冻结为 experimental——不单独发文、不维护版本号、检索规则不再随网页端同步更新。构建仍顺带导出以保持产物一致，CI 中相关测试为 non-blocking。正式对外发布时再行解冻。
+
 | 文件 | 内容 |
 |---|---|
-| `styles.json` | 全部 362 条风格 + 67 项修饰 + 73 个题材标签 + 分类骨架 + 许可声明 |
+| `styles.json` | 全部 353 条风格 + 73 项修饰 + 74 个题材标签 + 分类骨架 + 许可声明 |
 | `schema.json` | JSON Schema（draft 2020-12），校验上面这份数据集 |
 | `presets.json` | 生成器拼接约定 + 4 套平台模板（不含逐风格数据，避免第二个真相源） |
-| `styles-commercial.json` | **可商用子集**：剔除全部 MegaStyle 来源记录（即风格 362 → 252、修饰 7 项被剔除），结构同上 |
+| `styles-commercial.json` | **可商用子集**：剔除全部 MegaStyle 来源记录（即风格 353 → 243、修饰 7 项被剔除），结构同上 |
 
 ## 数据结构（每条风格）
 

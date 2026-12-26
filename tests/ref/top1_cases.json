@@ -1,0 +1,306 @@
+{
+ "description": "首条相关率基准（2026-12-26）：查询 -> 可接受首条集合（允许同族合理条目）。门禁：首条命中率>=85%，前3命中率>=95%。背景见 docs/reports 首性原理续审 §3/P0-A。",
+ "cases": [
+  {
+   "q": "浮世绘",
+   "accept": [
+    "ukiyo-e-woodblock"
+   ]
+  },
+  {
+   "q": "浮世绘师",
+   "accept": [
+    "ukiyo-e-woodblock"
+   ]
+  },
+  {
+   "q": "ukiyo-e",
+   "accept": [
+    "ukiyo-e-woodblock"
+   ]
+  },
+  {
+   "q": "水墨写意",
+   "accept": [
+    "chinese-ink-freehand"
+   ]
+  },
+  {
+   "q": "水墨",
+   "accept": [
+    "chinese-ink-freehand",
+    "east-asian-ink-wash-painting"
+   ]
+  },
+  {
+   "q": "青花瓷",
+   "accept": [
+    "glazed-porcelain-ceramic-art"
+   ]
+  },
+  {
+   "q": "蒸汽朋克",
+   "accept": [
+    "steampunk-victorian-industrial"
+   ]
+  },
+  {
+   "q": "赛博朋克",
+   "accept": [
+    "cyberpunk-neon-noir"
+   ]
+  },
+  {
+   "q": "白描",
+   "accept": [
+    "baimiao-ink-line-drawing"
+   ]
+  },
+  {
+   "q": "唐卡",
+   "accept": [
+    "thangka-buddhist-painting"
+   ]
+  },
+  {
+   "q": "thangka",
+   "accept": [
+    "thangka-buddhist-painting"
+   ]
+  },
+  {
+   "q": "美柔汀",
+   "accept": [
+    "mezzotint-print"
+   ]
+  },
+  {
+   "q": "mezzotint",
+   "accept": [
+    "mezzotint-print"
+   ]
+  },
+  {
+   "q": "灰色单色画",
+   "accept": [
+    "grisaille-painting"
+   ]
+  },
+  {
+   "q": "夜视",
+   "accept": [
+    "night-vision-imaging"
+   ]
+  },
+  {
+   "q": "night vision",
+   "accept": [
+    "night-vision-imaging"
+   ]
+  },
+  {
+   "q": "卫星影像",
+   "accept": [
+    "satellite-imaging"
+   ]
+  },
+  {
+   "q": "satellite imagery",
+   "accept": [
+    "satellite-imaging"
+   ]
+  },
+  {
+   "q": "X光",
+   "accept": [
+    "x-ray-radiograph"
+   ]
+  },
+  {
+   "q": "水彩",
+   "accept": [
+    "wet-on-wet-watercolor",
+    "translucent-wash-watercolor-painting"
+   ]
+  },
+  {
+   "q": "油画",
+   "accept": [
+    "baroque-oil-painting",
+    "impasto-oil-technique",
+    "academic-panel-oil-painting"
+   ]
+  },
+  {
+   "q": "厚涂",
+   "accept": [
+    "painterly-anime",
+    "impasto-oil-technique"
+   ]
+  },
+  {
+   "q": "赛璐璐",
+   "accept": [
+    "cel-shaded-anime"
+   ]
+  },
+  {
+   "q": "像素",
+   "accept": [
+    "pixel-art-16bit",
+    "pixel-grid-art"
+   ]
+  },
+  {
+   "q": "故障",
+   "accept": [
+    "pixel-glitch-art",
+    "datamosh-compression-glitch"
+   ]
+  },
+  {
+   "q": "漫画",
+   "accept": [
+    "bold-comic-book"
+   ]
+  },
+  {
+   "q": "二次元",
+   "accept": [
+    "semi-realistic-anime",
+    "cel-shaded-anime",
+    "painterly-anime"
+   ]
+  },
+  {
+   "q": "photorealism",
+   "accept": [
+    "digital-portrait-painting-realistic"
+   ]
+  },
+  {
+   "q": "claymation",
+   "accept": [
+    "clay-texture-stop-motion-rendering"
+   ]
+  },
+  {
+   "q": "黏土",
+   "accept": [
+    "clay-texture-stop-motion-rendering"
+   ]
+  },
+  {
+   "q": "steampunk",
+   "accept": [
+    "steampunk-victorian-industrial"
+   ]
+  },
+  {
+   "q": "cyberpunk",
+   "accept": [
+    "cyberpunk-neon-noir"
+   ]
+  },
+  {
+   "q": "baroque",
+   "accept": [
+    "baroque-oil-painting"
+   ]
+  },
+  {
+   "q": "lithograph",
+   "accept": [
+    "lithograph-print"
+   ]
+  },
+  {
+   "q": "screen printing",
+   "accept": [
+    "pop-art-screenprint",
+    "screen-print-halftone-print"
+   ]
+  },
+  {
+   "q": "de stijl",
+   "accept": [
+    "de-stijl-grid"
+   ]
+  },
+  {
+   "q": "pinhole",
+   "accept": [
+    "pinhole-camera-photography"
+   ]
+  },
+  {
+   "q": "shuicai",
+   "accept": [
+    "wet-on-wet-watercolor",
+    "translucent-wash-watercolor-painting"
+   ]
+  },
+  {
+   "q": "表现主义",
+   "accept": [
+    "expressive-brushstroke-painting"
+   ]
+  },
+  {
+   "q": "立体派",
+   "accept": [
+    "cubist-fragmentation"
+   ]
+  },
+  {
+   "q": "蒸汽波",
+   "accept": [
+    "vaporwave-retrowave"
+   ]
+  },
+  {
+   "q": "chiaroscuro",
+   "accept": [
+    "mod:chiaroscuro-lighting"
+   ]
+  },
+  {
+   "q": "果冻半透",
+   "accept": [
+    "mod:jelly-texture-anime"
+   ]
+  },
+  {
+   "q": "storyboard",
+   "accept": [
+    "tag:storyboard-frames"
+   ]
+  },
+  {
+   "q": "剪纸",
+   "accept": [
+    "folk-paper-cut-painting",
+    "layered-paper-cut"
+   ]
+  },
+  {
+   "q": "马赛克",
+   "accept": [
+    "mosaic-tile-art"
+   ]
+  },
+  {
+   "q": "刺绣",
+   "accept": [
+    "embroidery-textile-craft",
+    "embroidery-thread-art"
+   ]
+  },
+  {
+   "q": "丁达尔光",
+   "accept": [
+    "mod:volumetric-light-shafts"
+   ]
+  }
+ ]
+}

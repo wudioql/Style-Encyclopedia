@@ -2,11 +2,12 @@
 # -*- coding: utf-8 -*-
 """Style Encyclopedia MCP server (stdio, stdlib only).
 
-暴露四个工具，让 Claude Desktop / Cursor / 任何 MCP 客户端直接检索这份画风数据：
+暴露五个工具（experimental，2026-12-26 起冻结：检索规则不再与网页端同步更新，两端结果可能不一致），让 Claude Desktop / Cursor / 任何 MCP 客户端直接检索这份画风数据：
   search_styles   按关键词（中/英/别名/拼音）检索风格，返回 id、名称、可复制短语
   get_style       取一条风格的完整记录（含变体、别名、观感、质感短语）
   list_families   列出大类 / 子类 / 家族结构
   compose_prompt  把风格 + 修饰组装成一段可直接粘贴的提示词
+  random_style    随机抽一条风格（可按大类/家族过滤）
 
 启动（Claude Desktop 配置示例）：
   {"mcpServers": {"style-encyclopedia": {"command": "python3",

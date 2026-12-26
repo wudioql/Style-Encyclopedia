@@ -67,7 +67,7 @@
   ],
   [
    "ghibli",
-   "ghibli-line-softness"
+   "anime-background-painting"
   ],
   [
    "浮世绘风景",
@@ -512,6 +512,46 @@
   [
    "欧漫",
    "ligne-claire-comic"
+  ],
+  [
+   "美柔汀",
+   "mezzotint-print"
+  ],
+  [
+   "mezzotint",
+   "mezzotint-print"
+  ],
+  [
+   "灰色单色画",
+   "grisaille-painting"
+  ],
+  [
+   "夜视",
+   "night-vision-imaging"
+  ],
+  [
+   "night vision",
+   "night-vision-imaging"
+  ],
+  [
+   "X光",
+   "x-ray-radiograph"
+  ],
+  [
+   "卫星影像",
+   "satellite-imaging"
+  ],
+  [
+   "satellite imagery",
+   "satellite-imaging"
+  ],
+  [
+   "storyboard",
+   "tag:storyboard-frames"
+  ],
+  [
+   "果冻半透",
+   "mod:jelly-texture-anime"
   ]
  ]
 }

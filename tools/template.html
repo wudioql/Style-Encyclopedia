@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="画风百科：按分类钻取 326 条画风，看中文印象与视觉要素确认，一键复制英文提示词。单文件、离线可用，参考图为可选外链。">
+<meta name="description" content="画风百科：按分类钻取画风，看中文印象与视觉要素确认，一键复制英文提示词。单文件、离线可用，参考图为可选外链。">
 <meta property="og:title" content="Style Encyclopedia · 画风百科">
 <meta property="og:description" content="按分类钻取画风、看中文印象确认、一键复制英文提示词的检索工具。离线可用。">
 <meta property="og:type" content="website">
@@ -176,6 +176,17 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   #contextbar label .lt{display:none}
   #contextbar label .st{display:inline}
 }
+/* 移动端首屏（2026-12-26）：导航压成一行、隐藏说明段，把第一条条目提到 450px 以上 */
+@media(max-width:700px){
+  .strip{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .strip .chip{white-space:nowrap;flex:0 0 auto}
+  .strip + .hintline{display:none}
+  .branchhead{margin:14px 0 2px}
+  .branchhead .bnote{display:none}
+  .subhead{margin:12px 0 6px}
+  .fam.tile .prev div:nth-child(n+2){display:none}
+  main{padding-top:10px}
+}
 @media(max-width:460px){ .famgrid{grid-template-columns:1fr} #contextbar [data-act=collapseAll]{display:none} }
 </style></head><body>
 
@@ -215,7 +226,7 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 
 <script>
 const DATA = __DATA_JSON__;
-const state = { q:"", expanded:new Set(["A|赛璐璐与平涂"]), closedBranch:new Set(), closedSub:new Set() };
+const state = { q:"", expanded:new Set([window.innerWidth<1024?"A|数字绘画与概念设定":"A|赛璐璐与平涂"]), closedBranch:new Set(), closedSub:new Set() };
 const sideClosedBranch = new Set(), sideClosedSub = new Set();
 let openEntry = null, baseEntry = null;
 const pickedMods = new Set();
@@ -372,6 +383,12 @@ function scoreGroups(groups){
         cov=hit/Math.max(1,lit[0].length);
       }
       total*=0.6+0.4*cov;
+      /* 家族名命中加成（2026-12-26）：泛概念词与家族名同字时（水墨↔中国水墨与工笔、厚涂↔日系厚涂与绘画感）
+         该族条目优先于仅在名称里蹭到该词的跨族条目。只加成排序，不单独构成命中。 */
+      const famName = DOCS[di].family || DOCS[di].from_family || "";
+      if(famName && litN>0){
+        for(const lg of lit){ if(lg[0] && famName.includes(lg[0])){ total*=1.35; break; } }
+      }
       scored.push({doc:DOCS[di],score:total,matched,litN,weak:weakN===matched});
     }
   }

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # Repo-relative paths. Run: python3 tests/<file>.py
-import os, pathlib
+import os, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+from build import color_hits  # 色彩词规则唯一实现（与 build --check 同口径）
 import json, collections, re
 d = json.load(open(str(ROOT)+'/data/styles.json'))
 tax = json.load(open(str(ROOT)+'/data/taxonomy.json'))
@@ -42,15 +44,14 @@ VALID = {'MegaStyle 筛选改写','常识补全','项目补写'}
 bad_origin = [(r['id'], r.get('origin')) for pool in (entries,mods,tags,arch) for r in pool if r.get('origin') not in VALID]
 print("非法 origin:", bad_origin)
 
-print("\n== 5. name_en 写作规则抽查（in the style of / 句号 / 色彩词） ==")
-COLOR = {"red","orange","yellow","green","blue","purple","pink","brown","black","white","gray","grey","gold","silver","violet","cyan","magenta","beige","cream","turquoise","teal","navy","maroon","olive","coral","ivory","charcoal","crimson","scarlet","amber"}
+print("\n== 5. name_en 写作规则抽查（in the style of / 句号 / 色彩词，规则与 build 共用 color_hits） ==")
 rule_hits = []
 for pool,name in ((entries,'entries'),(mods,'modifiers'),(tags,'content_tags')):
     for r in pool:
         n = r['name_en']
         if 'in the style of' in n.lower() or n.strip().endswith('.'): rule_hits.append((name,r['id'],'phrase'))
-        cw = set(re.findall(r'[a-z]+', n.lower())) & COLOR
-        if cw: rule_hits.append((name,r['id'],'color:'+','.join(sorted(cw))))
+        cw = color_hits(n)
+        if cw: rule_hits.append((name,r['id'],'color:'+','.join(sorted(set(cw)))))
 print("违规:", len(rule_hits)); [print("  ", x) for x in rule_hits[:10]]
 
 print("\n== 6. 跨池近重复（同名/同短语） ==")
@@ -81,6 +82,13 @@ noalias = [e['id'] for e in entries if not e.get('aliases')]
 print("无别名条目:", len(noalias), noalias[:10])
 ascii_alias = sum(1 for e in entries for a in e.get('aliases',[]) if re.search(r'[a-zA-Z]', a))
 print("含英文别名总数:", ascii_alias)
+alias_targets = collections.defaultdict(list)
+for e in entries:
+    for a in {x.lower() for x in e.get('aliases',[])}:
+        alias_targets[a].append(e['id'])
+multi3 = {k:v for k,v in alias_targets.items() if len(v)>=3}
+print("别名指向 >=3 条目:", len(multi3))
+for k,v in sorted(multi3.items(), key=lambda x:-len(x[1]))[:15]: print("  ", repr(k), v)
 
 print("\n== 9. id 稳定性/格式 ==")
 IDRX = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')

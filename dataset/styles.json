@@ -9,16 +9,16 @@
   "attribution": "Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）"
  },
  "counts": {
-  "entries": 362,
-  "modifiers": 67,
-  "content_tags": 73,
-  "variant_aliases": 77,
-  "variant_archive": 77
+  "entries": 353,
+  "modifiers": 73,
+  "content_tags": 74,
+  "variant_aliases": 85,
+  "variant_archive": 86
  },
  "by_branch": {
-  "A": 164,
-  "B": 56,
-  "C": 114,
+  "A": 150,
+  "B": 59,
+  "C": 116,
   "D": 28
  },
  "taxonomy": {
@@ -42,15 +42,15 @@
      },
      {
       "name": "日系厚涂与绘画感",
-      "count": 7
+      "count": 5
      },
      {
       "name": "清透半厚涂与空气感",
-      "count": 7
+      "count": 3
      },
      {
       "name": "剧场动画与背景光感",
-      "count": 7
+      "count": 4
      },
      {
       "name": "Q版与萌系",
@@ -62,7 +62,7 @@
      },
      {
       "name": "韩漫与条漫",
-      "count": 6
+      "count": 4
      },
      {
       "name": "手绘媒材二次元",
@@ -78,7 +78,7 @@
      },
      {
       "name": "半写实二次元·角色渲染",
-      "count": 8
+      "count": 6
      },
      {
       "name": "三渲二",
@@ -86,7 +86,7 @@
      },
      {
       "name": "柔光二次元3D",
-      "count": 4
+      "count": 3
      },
      {
       "name": "手绘贴图风格化3D",
@@ -121,12 +121,12 @@
       "count": 9
      }
     ],
-    "count": 164,
+    "count": 150,
     "subgroups": [
      {
       "id": "A1",
       "label": "A1 · 2D 虚拟绘画",
-      "count": 85,
+      "count": 74,
       "families": [
        {
         "name": "数字绘画与概念设定",
@@ -142,15 +142,15 @@
        },
        {
         "name": "日系厚涂与绘画感",
-        "count": 7
+        "count": 5
        },
        {
         "name": "清透半厚涂与空气感",
-        "count": 7
+        "count": 3
        },
        {
         "name": "剧场动画与背景光感",
-        "count": 7
+        "count": 4
        },
        {
         "name": "Q版与萌系",
@@ -162,7 +162,7 @@
        },
        {
         "name": "韩漫与条漫",
-        "count": 6
+        "count": 4
        },
        {
         "name": "手绘媒材二次元",
@@ -181,11 +181,11 @@
      {
       "id": "A2",
       "label": "A2 · 2.5D 半写实与三渲二",
-      "count": 21,
+      "count": 18,
       "families": [
        {
         "name": "半写实二次元·角色渲染",
-        "count": 8
+        "count": 6
        },
        {
         "name": "三渲二",
@@ -193,7 +193,7 @@
        },
        {
         "name": "柔光二次元3D",
-        "count": 4
+        "count": 3
        },
        {
         "name": "手绘贴图风格化3D",
@@ -252,7 +252,7 @@
     "families": [
      {
       "name": "纪实·时尚·光学实验",
-      "count": 14
+      "count": 17
      },
      {
       "name": "胶片与颗粒",
@@ -275,16 +275,16 @@
       "count": 5
      }
     ],
-    "count": 56,
+    "count": 59,
     "subgroups": [
      {
       "id": "B",
       "label": "摄影影像",
-      "count": 56,
+      "count": 59,
       "families": [
        {
         "name": "纪实·时尚·光学实验",
-        "count": 14
+        "count": 17
        },
        {
         "name": "胶片与颗粒",
@@ -333,7 +333,7 @@
      },
      {
       "name": "古典油画与学院",
-      "count": 13
+      "count": 14
      },
      {
       "name": "水彩与透明系",
@@ -349,7 +349,7 @@
      },
      {
       "name": "版画与印刷",
-      "count": 7
+      "count": 8
      },
      {
       "name": "水粉·丙烯·不透明媒材",
@@ -364,7 +364,7 @@
       "count": 8
      }
     ],
-    "count": 114,
+    "count": 116,
     "subgroups": [
      {
       "id": "C1",
@@ -388,7 +388,7 @@
      {
       "id": "C2",
       "label": "C2 · 西方古典与近现代",
-      "count": 36,
+      "count": 37,
       "families": [
        {
         "name": "现代艺术运动",
@@ -396,14 +396,14 @@
        },
        {
         "name": "古典油画与学院",
-        "count": 13
+        "count": 14
        }
       ]
      },
      {
       "id": "C3",
       "label": "C3 · 媒材技法",
-      "count": 37,
+      "count": 38,
       "families": [
        {
         "name": "水彩与透明系",
@@ -419,7 +419,7 @@
        },
        {
         "name": "版画与印刷",
-        "count": 7
+        "count": 8
        },
        {
         "name": "水粉·丙烯·不透明媒材",
@@ -817,7 +817,18 @@
     "半写实",
     "厚涂写实",
     "semi-realistic",
-    "banxieshierciyuan"
+    "banxieshierciyuan",
+    "发丝体积",
+    "头发渲染",
+    "hair render",
+    "天使环",
+    "maofatijixuanran",
+    "silky hair and fabric",
+    "hair strands 3d rendering",
+    "smooth reflective fabric",
+    "silky",
+    "fabric",
+    "silvmaofazhiwuxuanran"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -840,6 +851,16 @@
      "id": "gradient-airbrush-anime-rendering",
      "name_zh": "柔边空气感上色",
      "name_en": "gradient airbrush anime rendering"
+    },
+    {
+     "id": "hair-volume-render",
+     "name_zh": "毛发体积渲染",
+     "name_en": "hair volume anime rendering"
+    },
+    {
+     "id": "silky-hair-and-fabric-rendering",
+     "name_zh": "丝缕毛发织物渲染",
+     "name_en": "silky hair and fabric rendering"
     }
    ],
    "visual_zh": {
@@ -858,7 +879,6 @@
    "texture_phrase_en": "three-dimensional forms flattened into crisp two-tone shading, clean contour outlines, sharp edge highlights, smooth matte surface",
    "origin": "常识补全",
    "aliases": [
-    "2.5D",
     "卡通渲染",
     "toon shading",
     "cel-shaded 3D",
@@ -887,11 +907,15 @@
    "texture_phrase_en": "rounded volumetric anime forms, smooth gradient shading, glossy layered highlights, fine weave detail, clean polished CG finish",
    "origin": "常识补全",
    "aliases": [
-    "2.5D",
     "二次元3D",
     "国创动画感",
     "anime 3D render",
-    "rouguangerciyuan3D"
+    "rouguangerciyuan3D",
+    "AO上色",
+    "缝隙暗部",
+    "ambient occlusion",
+    "接触阴影",
+    "huanjingguangzhebishangse"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -899,7 +923,13 @@
    "sub_id": "A2",
    "sub_label": "A2 · 2.5D 半写实与三渲二",
    "tags": [],
-   "variants": [],
+   "variants": [
+    {
+     "id": "ambient-occlusion-shading",
+     "name_zh": "环境光遮蔽上色",
+     "name_en": "ambient occlusion anime shading"
+    }
+   ],
    "visual_zh": {
     "构图": "圆润体积柔构图",
     "色彩": "粉彩低对比",
@@ -916,7 +946,6 @@
    "texture_phrase_en": "refined semi-realistic modeling, layered translucent drapery, fine strand-level detail, intricate metal filigree, silky polished rendering",
    "origin": "常识补全",
    "aliases": [
-    "2.5D",
     "国风CG",
     "仙侠建模感",
     "古风3D",
@@ -948,7 +977,6 @@
    "texture_phrase_en": "volumetric forms wrapped in hand-painted brush textures, visible paint strokes, graphic shadow shapes, sketchy edge accents",
    "origin": "常识补全",
    "aliases": [
-    "2.5D",
     "双城之战风",
     "Arcane",
     "笔触3D",
@@ -984,7 +1012,6 @@
    "origin": "常识补全",
    "aliases": [
     "数字绘画",
-    "厚涂",
     "板绘",
     "digital painting",
     "CG绘画",
@@ -1280,9 +1307,7 @@
     "stepped geometric deco",
     "radial lines",
     "geometric plating",
-    "art deco",
     "stepped",
-    "geometric",
     "阶梯几何",
     "装饰艺术阶梯",
     "zhuangshiyishujihe"
@@ -1943,7 +1968,6 @@
    "texture_phrase_en": "thick heavy impasto paint, broad palette knife ridges, tactile layered surface, visible brush load, rough textured finish",
    "origin": "常识补全",
    "aliases": [
-    "厚涂",
     "impasto",
     "刀触",
     "颜料堆叠",
@@ -2000,7 +2024,6 @@
     "碎色",
     "外光派",
     "莫奈风",
-    "impressionism",
     "yinxiangpaisuisebichu"
    ],
    "branch": "C",
@@ -2080,7 +2103,6 @@
     "faceted cubist",
     "geometric panels",
     "oil on canvas",
-    "cubism",
     "faceted",
     "cubist",
     "立体派拼合",
@@ -2129,7 +2151,6 @@
     "halftone pop",
     "halftone dots pop art",
     "dot matrix print pop art",
-    "pop art",
     "halftone",
     "网点波普",
     "波普",
@@ -2196,7 +2217,6 @@
    "aliases": [
     "拼贴",
     "综合材料",
-    "collage",
     "剪贴",
     "mixed media",
     "hunhemeijiepintie"
@@ -2449,35 +2469,6 @@
     "色彩": "阴影带彩色",
     "光线": "环境色反光",
     "质感": "平整赛璐璐"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "luminous-skin-shading",
-   "name_zh": "通透皮肤上色",
-   "name_en": "luminous translucent skin shading",
-   "impression_zh": "皮肤像被光从里面照亮，关节处透出淡淡血色，边缘一圈柔光化开。",
-   "texture_phrase_en": "subsurface-like glow in skin, soft blush gradients, translucent edge light, smooth blended shading, delicate highlight dots",
-   "origin": "常识补全",
-   "aliases": [
-    "透明感皮肤",
-    "血色上色",
-    "luminous skin",
-    "通透感",
-    "tongtoupifushangse"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "清透半厚涂与空气感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "面部焦点构图",
-    "色彩": "粉透血色",
-    "光线": "透亮高光",
-    "质感": "细腻肤感"
    },
    "commercial_ok": true
   },
@@ -2834,35 +2825,6 @@
    "commercial_ok": true
   },
   {
-   "id": "ambient-occlusion-shading",
-   "name_zh": "环境光遮蔽上色",
-   "name_en": "ambient occlusion anime shading",
-   "impression_zh": "所有缝隙和贴合处悄悄积了一层暗色，物件像真的压在彼此身上。",
-   "texture_phrase_en": "soft occlusion in crevices, contact shadow accents, grounded surface seating, subtle crevice darkening, believable 2.5D placement",
-   "origin": "常识补全",
-   "aliases": [
-    "AO上色",
-    "缝隙暗部",
-    "ambient occlusion",
-    "接触阴影",
-    "huanjingguangzhebishangse"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "柔光二次元3D",
-   "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "缝隙加深构图",
-    "色彩": "低饱和环境色",
-    "光线": "接触阴影",
-    "质感": "柔软体积"
-   },
-   "commercial_ok": true
-  },
-  {
    "id": "subsurface-glow-skin",
    "name_zh": "次表面透光皮肤",
    "name_en": "subsurface glow anime skin",
@@ -2872,7 +2834,6 @@
    "aliases": [
     "SSS皮肤",
     "透光肌",
-    "subsurface",
     "血色透光",
     "cibiaomiantouguangpifu"
    ],
@@ -2888,35 +2849,6 @@
     "色彩": "血色透橘",
     "光线": "透射柔光",
     "质感": "通透肤质"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "hair-volume-render",
-   "name_zh": "毛发体积渲染",
-   "name_en": "hair volume anime rendering",
-   "impression_zh": "一缕缕头发分成组堆出厚度，头顶一道天使环亮带随形走，蓬松得能弹。",
-   "texture_phrase_en": "grouped strand clumps, layered hair mass, halo highlight band following form, fluffy volume, rhythmic hair flow",
-   "origin": "常识补全",
-   "aliases": [
-    "发丝体积",
-    "头发渲染",
-    "hair render",
-    "天使环",
-    "maofatijixuanran"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "半写实二次元·角色渲染",
-   "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "发丝流向构图",
-    "色彩": "光泽渐变",
-    "光线": "环状高光",
-    "质感": "丝缕分明"
    },
    "commercial_ok": true
   },
@@ -3037,118 +2969,6 @@
    "commercial_ok": true
   },
   {
-   "id": "dewy-fresh-anime",
-   "name_zh": "露感清新肤质",
-   "name_en": "dewy fresh skin shading",
-   "impression_zh": "皮肤像带了层薄薄水光，透亮但不油，气色从底层慢慢渗出来。",
-   "texture_phrase_en": "dewy surface sheen, softly blended midtones, delicate contour lines, translucent shading layers, smooth airy finish",
-   "origin": "常识补全",
-   "aliases": [
-    "露感上色",
-    "水润肤质",
-    "dewy shading",
-    "luganqingxinfuzhi"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "清透半厚涂与空气感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "清爽人像构图",
-    "色彩": "清透浅色",
-    "光线": "水感高光",
-    "质感": "露珠光泽"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "porcelain-skin-anime",
-   "name_zh": "瓷肌细腻上色",
-   "name_en": "porcelain smooth skin rendering",
-   "impression_zh": "皮肤处理得像上釉的瓷，几乎看不到笔触，明暗过渡细到没有颗粒。",
-   "texture_phrase_en": "smooth porcelain-like skin rendering, subtle tone gradients across planes, gently blended shading, fine clean outlines, translucent matte finish",
-   "origin": "常识补全",
-   "aliases": [
-    "瓷肌上色",
-    "细腻肤质",
-    "porcelain skin",
-    "cijixinishangse"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "清透半厚涂与空气感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "精致面部构图",
-    "色彩": "白皙微粉",
-    "光线": "均匀柔光",
-    "质感": "瓷釉细腻"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "jelly-texture-anime",
-   "name_zh": "果冻半透质感",
-   "name_en": "jelly translucent anime rendering",
-   "impression_zh": "上色像果冻一样半透带Q弹，里面藏着一层若隐若现的厚度。",
-   "texture_phrase_en": "jelly-like translucent fills, glossy inner depth, softly rounded shading, delicate outlines, bouncy smooth surface",
-   "origin": "常识补全",
-   "aliases": [
-    "果冻质感",
-    "Q弹透感",
-    "jelly texture",
-    "guodongbantouzhigan"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "清透半厚涂与空气感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "圆润透亮构图",
-    "色彩": "半透糖果色",
-    "光线": "内部透光",
-    "质感": "果冻Q弹"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "impasto-anime-strokes",
-   "name_zh": "厚堆笔触",
-   "name_en": "impasto anime brushwork",
-   "impression_zh": "颜料像直接堆在画面上，笔触一道道立着，厚得几乎能摸出高度。",
-   "texture_phrase_en": "thick opaque brush deposits, visible stroke ridges, painterly edge breaks, no flat fills, textured painted surface",
-   "origin": "常识补全",
-   "aliases": [
-    "堆砌笔触",
-    "厚涂肌理",
-    "impasto strokes",
-    "houduibichu"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "日系厚涂与绘画感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "笔势粗放构图",
-    "色彩": "浓郁堆叠",
-    "光线": "侧光显厚",
-    "质感": "隆起笔触"
-   },
-   "commercial_ok": true
-  },
-  {
    "id": "form-sculpted-anime",
    "name_zh": "形体雕琢厚涂",
    "name_en": "form-sculpted anime painting",
@@ -3187,7 +3007,15 @@
     "韩系网漫",
     "webtoon清透",
     "韩漫上色",
-    "hanxiwangmanqingtou"
+    "hanxiwangmanqingtou",
+    "平涂条漫",
+    "色块韩漫",
+    "flat manhwa color",
+    "hanmanpingtushangse",
+    "立体韩漫",
+    "厚光影条漫",
+    "sculpted manhwa",
+    "hanmandiaosuganshangse"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3225,6 +3053,16 @@
      "id": "manhwa-tension-ink",
      "name_zh": "韩漫张力墨线",
      "name_en": "tension ink manhwa hatching"
+    },
+    {
+     "id": "manhwa-flat-color",
+     "name_zh": "韩漫平涂上色",
+     "name_en": "flat clean manhwa coloring"
+    },
+    {
+     "id": "manhwa-sculpted-shade",
+     "name_zh": "韩漫雕塑感上色",
+     "name_en": "sculpted shading manhwa style"
     }
    ],
    "visual_zh": {
@@ -3435,35 +3273,6 @@
    "commercial_ok": true
   },
   {
-   "id": "ghibli-line-softness",
-   "name_zh": "手绘软线质感",
-   "name_en": "soft hand-drawn line quality",
-   "impression_zh": "线条是手画的那种软，粗细会呼吸，转折处带着一点自然的抖。",
-   "texture_phrase_en": "soft hand-drawn line quality, gentle weight variation, organic contour wobble, relaxed rhythm, natural painted edges",
-   "origin": "常识补全",
-   "aliases": [
-    "软线手绘",
-    "吉卜力线感",
-    "soft hand line",
-    "shouhuiruanxianzhigan",
-    "ghibli"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "剧场动画与背景光感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "柔和日常构图",
-    "色彩": "清新自然色",
-    "光线": "温暖散射光",
-    "质感": "铅笔软线"
-   },
-   "commercial_ok": true
-  },
-  {
    "id": "shinkai-light-bloom",
    "name_zh": "剧场光晕",
    "name_en": "luminous theatrical light bloom",
@@ -3489,34 +3298,6 @@
     "色彩": "青蓝金橙",
     "光线": "强烈光晕溢出",
     "质感": "光辉弥漫"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "hand-ink-over-digital",
-   "name_zh": "手描线数码上色",
-   "name_en": "hand ink over digital fills",
-   "impression_zh": "线是手描的还带着抖，面是数码涂的很顺滑，两种质感叠在一起。",
-   "texture_phrase_en": "hand-inked line base under digital fills, organic line jitter, smooth digital shading, hybrid analog-digital finish, lively crisp edges",
-   "origin": "常识补全",
-   "aliases": [
-    "手线数码上色",
-    "混合上色",
-    "hand-inked digital",
-    "shoumiaoxianshumashangse"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "剧场动画与背景光感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "线稿主导构图",
-    "色彩": "数码清色",
-    "光线": "柔和分层光",
-    "质感": "线色分明"
    },
    "commercial_ok": true
   },
@@ -3730,34 +3511,6 @@
    "commercial_ok": true
   },
   {
-   "id": "wet-blend-anime",
-   "name_zh": "湿混过渡",
-   "name_en": "wet blended anime painting",
-   "impression_zh": "颜料还湿着就被搅在一起，边界你中有我，笔触带着水分走。",
-   "texture_phrase_en": "wet-on-wet blending, fluid pigment mixing, soft brush transitions, visible moisture trails, organic painted surface",
-   "origin": "常识补全",
-   "aliases": [
-    "湿画混色",
-    "水感厚涂",
-    "wet blending",
-    "shihunguodu"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "日系厚涂与绘画感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "柔化边线构图",
-    "色彩": "湿混渐色",
-    "光线": "朦胧光",
-    "质感": "水乳交融"
-   },
-   "commercial_ok": true
-  },
-  {
    "id": "glaze-layer-anime",
    "name_zh": "透明罩染",
    "name_en": "glazed layer anime painting",
@@ -3956,34 +3709,6 @@
    "commercial_ok": true
   },
   {
-   "id": "manhwa-flat-color",
-   "name_zh": "韩漫平涂上色",
-   "name_en": "flat clean manhwa coloring",
-   "impression_zh": "色块铺得平平整整，几乎不见渐变，竖屏里读起来清爽又现代。",
-   "texture_phrase_en": "flat clean color blocks, even fill layers, minimal gradients, crisp boundary lines, tidy digital surface",
-   "origin": "常识补全",
-   "aliases": [
-    "平涂条漫",
-    "色块韩漫",
-    "flat manhwa color",
-    "hanmanpingtushangse"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "韩漫与条漫",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "清晰块面构图",
-    "色彩": "鲜亮平涂",
-    "光线": "平光",
-    "质感": "整洁无噪"
-   },
-   "commercial_ok": true
-  },
-  {
    "id": "manhwa-moody-atmos",
    "name_zh": "韩漫氛围暗调",
    "name_en": "moody atmospheric manhwa art",
@@ -4008,34 +3733,6 @@
     "色彩": "低饱和深色",
     "光线": "戏剧光影",
     "质感": "细腻氛围"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "manhwa-sculpted-shade",
-   "name_zh": "韩漫雕塑感上色",
-   "name_en": "sculpted shading manhwa style",
-   "impression_zh": "面部结构被光影雕出来，既平面又立体，韩漫的高级感就在这。",
-   "texture_phrase_en": "sculpted shading planes, defined facial structure, firm shadow edges, smooth rendering polish, confident graphic finish",
-   "origin": "常识补全",
-   "aliases": [
-    "立体韩漫",
-    "厚光影条漫",
-    "sculpted manhwa",
-    "hanmandiaosuganshangse"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "韩漫与条漫",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "立体打光构图",
-    "色彩": "厚重渐变",
-    "光线": "强烈明暗",
-    "质感": "雕塑般体积"
    },
    "commercial_ok": true
   },
@@ -4375,35 +4072,6 @@
     "色彩": "品牌亮色",
     "光线": "平光",
     "质感": "圆润简洁"
-   },
-   "commercial_ok": true
-  },
-  {
-   "id": "ghibli-painterly-nature",
-   "name_zh": "手绘自然质感",
-   "name_en": "hand painted anime film texture",
-   "impression_zh": "手绘的风、草、光都能摸到质感，剧场动画的呼吸感全在笔头。",
-   "texture_phrase_en": "hand painted surface, visible brush tooth, organic edge wobble, layered gouache density, filmic paint grain",
-   "origin": "常识补全",
-   "aliases": [
-    "吉卜力自然剧场",
-    "hand painted anime",
-    "吉卜力手绘自然",
-    "shouhuiziranzhigan",
-    "ghibli"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "剧场动画与背景光感",
-   "sub_id": "A1",
-   "sub_label": "A1 · 2D 虚拟绘画",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "田园风景构图",
-    "色彩": "水绿天蓝",
-    "光线": "充沛自然光",
-    "质感": "水彩手感"
    },
    "commercial_ok": true
   },
@@ -4774,8 +4442,6 @@
     "subsurface scattering",
     "subsurface scattering 3d rendering",
     "plastic 3d rendering",
-    "3d cartoon rendering",
-    "subsurface",
     "scattering",
     "cibiaomiantouguangcaizhi"
    ],
@@ -4836,7 +4502,6 @@
     "subsurface scattering 3d rendering",
     "smooth plastic",
     "3d cartoon rendering",
-    "subsurface",
     "cartoon",
     "cibiaomianruanjiaokatong"
    ],
@@ -4926,7 +4591,6 @@
    "aliases": [
     "voxel cube",
     "blocky voxels 3d rendering",
-    "pixel grid",
     "voxel art",
     "voxel",
     "lifangtisuduiqi"
@@ -4988,8 +4652,6 @@
     "layered paper cut 3d rendering",
     "matte layered paper",
     "paper cutout diorama",
-    "layered",
-    "paper",
     "fencengzhidiaoliti"
    ],
    "branch": "A",
@@ -5114,7 +4776,6 @@
     "clay texture stop motion",
     "felt texture claymation",
     "stop motion animation",
-    "texture",
     "motion",
     "niantuzhiwendingge",
     "黏土定格"
@@ -5147,7 +4808,6 @@
     "interlocking loops",
     "knitted miniature",
     "knitted",
-    "texture",
     "zhenzhimaoxianliti"
    ],
    "branch": "A",
@@ -5673,36 +5333,6 @@
    "commercial_ok": true
   },
   {
-   "id": "silky-hair-and-fabric-rendering",
-   "name_zh": "丝缕毛发织物渲染",
-   "name_en": "silky hair and fabric rendering",
-   "impression_zh": "发丝与薄纱呈细密丝缕反光，边缘柔和带透光感。",
-   "texture_phrase_en": "hair strands 3d rendering, long fur 3d rendering, smooth reflective fabric",
-   "origin": "常识补全",
-   "aliases": [
-    "silky hair and fabric",
-    "hair strands 3d rendering",
-    "smooth reflective fabric",
-    "silky",
-    "fabric",
-    "silvmaofazhiwuxuanran"
-   ],
-   "branch": "A",
-   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
-   "family": "半写实二次元·角色渲染",
-   "sub_id": "A2",
-   "sub_label": "A2 · 2.5D 半写实与三渲二",
-   "tags": [],
-   "variants": [],
-   "visual_zh": {
-    "构图": "飘逸动态构图",
-    "色彩": "光泽渐变",
-    "光线": "丝光高光",
-    "质感": "丝缕织纹"
-   },
-   "commercial_ok": true
-  },
-  {
    "id": "stylized-outline-rendering",
    "name_zh": "卡通粗描边渲染",
    "name_en": "stylized outline rendering",
@@ -5838,7 +5468,6 @@
     "grain 35mm photograph",
     "photographic grain photograph",
     "grainy documentary",
-    "grain",
     "35 haomijiaopiankeli"
    ],
    "branch": "B",
@@ -5866,7 +5495,6 @@
    "aliases": [
     "polaroid frame",
     "grain film polaroid",
-    "grainy matte finish",
     "vintage polaroid",
     "polaroid",
     "frame",
@@ -6022,7 +5650,6 @@
     "worn edges cyanotype",
     "aged paper grain",
     "cyanotype",
-    "blueprint",
     "lanshaiqingbanyinxiang"
    ],
    "branch": "B",
@@ -6142,7 +5769,6 @@
     "grain noise experimental",
     "grainy noise photograph",
     "noise grain digital art",
-    "grain",
     "noise",
     "experimental",
     "kelizaodianshiyanyingxiang"
@@ -6173,7 +5799,6 @@
     "wet bleed wash",
     "wet on wet bleed watercolor",
     "wet edges watercolor",
-    "watercolor",
     "bleed",
     "shihuashense"
    ],
@@ -6202,7 +5827,6 @@
    "aliases": [
     "water bloom watercolor",
     "water blooms watercolor",
-    "paper grain watercolor",
     "watercolor painting",
     "water",
     "bloom",
@@ -6264,9 +5888,7 @@
    "aliases": [
     "layered drybrush watercolor",
     "fine light drybrush",
-    "paper grain watercolor",
     "watercolor sketch",
-    "layered",
     "drybrush",
     "ganbidiesekehua"
    ],
@@ -6296,9 +5918,6 @@
     "paper grain watercolor",
     "watercolor washes watercolor painting",
     "watercolor painting",
-    "paper",
-    "grain",
-    "watercolor",
     "zhiwenkeliliubai"
    ],
    "branch": "C",
@@ -6357,7 +5976,6 @@
    "aliases": [
     "loose broad watercolor",
     "broad loose wash",
-    "wet edges watercolor",
     "loose watercolor",
     "loose",
     "broad",
@@ -6390,7 +6008,6 @@
     "watercolor and ink",
     "fine layered ink",
     "whimsical watercolor",
-    "watercolor",
     "shuicaiyumoxianhuiben"
    ],
    "branch": "C",
@@ -6480,7 +6097,6 @@
     "acrylic on canvas",
     "broad layered impasto",
     "fluid acrylic pour",
-    "impasto",
     "acrylic",
     "houtuguadaojili"
    ],
@@ -6509,7 +6125,6 @@
    "aliases": [
     "chalky pastel",
     "chalky texture pastel",
-    "grainy matte finish",
     "soft pastel painting",
     "chalky",
     "pastel",
@@ -6574,7 +6189,6 @@
     "matte paper grain",
     "childlike crayon drawing",
     "crayon",
-    "texture",
     "labicukelituca"
    ],
    "branch": "C",
@@ -6603,8 +6217,6 @@
     "digital watercolor",
     "watercolor wash finish",
     "splatter dots",
-    "digital",
-    "watercolor",
     "shuzishuicaipenjian"
    ],
    "branch": "C",
@@ -6662,9 +6274,6 @@
     "digital impasto anime",
     "visible brushstrokes digital painting",
     "fine layered drybrush",
-    "digital painting",
-    "digital",
-    "impasto",
     "shuzibichubanxieshihoutu"
    ],
    "branch": "A",
@@ -6693,7 +6302,6 @@
     "toon plastic 3d",
     "plastic texture 3d rendering",
     "matte plastic finish",
-    "3d cartoon rendering",
     "plastic",
     "suliaozhigankatongxuanran"
    ],
@@ -6753,7 +6361,6 @@
     "wood grain",
     "wood grain wood carving",
     "painted",
-    "texture",
     "shouhuimuwentietu"
    ],
    "branch": "A",
@@ -6782,9 +6389,7 @@
     "airbrush digital",
     "airbrush 2d digital",
     "soft edges digital painting",
-    "digital painting",
     "airbrush",
-    "digital",
     "penqiangrouhuaguodu"
    ],
    "branch": "A",
@@ -6814,7 +6419,6 @@
     "thick impasto ridges",
     "rough impasto paint",
     "impasto oil painting",
-    "digital",
     "palette",
     "shuziguadaoduidie"
    ],
@@ -6908,7 +6512,6 @@
     "blueprint lines technical drawing",
     "grid lines",
     "technical blueprint",
-    "blueprint",
     "concept",
     "xiankuanglantusheding"
    ],
@@ -6972,7 +6575,6 @@
     "cracked paint gold leaf painting",
     "swirl motifs",
     "chinese fantasy art",
-    "gilded",
     "pigment",
     "jinboyunwenzhuangshi"
    ],
@@ -7001,7 +6603,6 @@
    "aliases": [
     "floral filigree nouveau",
     "swirling filigree",
-    "fine layered line",
     "art nouveau",
     "floral",
     "filigree",
@@ -7095,8 +6696,6 @@
     "torn paper edges collage",
     "flat color blocks",
     "3d paper collage",
-    "paper",
-    "collage",
     "sizhibianyuanpintie"
    ],
    "branch": "D",
@@ -7155,8 +6754,6 @@
    "aliases": [
     "pixel grid",
     "pixel 2d digital",
-    "pixel art",
-    "pixel",
     "xiangsugedianxianse"
    ],
    "branch": "A",
@@ -7184,9 +6781,7 @@
    "aliases": [
     "pixel sorting",
     "pixel glitch",
-    "pixel 2d digital",
     "digital glitch art",
-    "pixel",
     "glitch",
     "xiangsucuoweiguzhang"
    ],
@@ -7337,8 +6932,6 @@
    "origin": "常识补全",
    "aliases": [
     "pixel sprite",
-    "pixel 2d digital",
-    "pixel",
     "sprite",
     "jinglingdianzhenzhenhua"
    ],
@@ -7398,7 +6991,6 @@
    "aliases": [
     "charcoal smudge",
     "charcoal strokes charcoal drawing",
-    "grainy matte finish",
     "charcoal sketch",
     "charcoal",
     "smudge",
@@ -7430,7 +7022,6 @@
     "ink on paper",
     "paper texture ink drawing",
     "sketch",
-    "paper",
     "zhimiangangbisuxie"
    ],
    "branch": "C",
@@ -7488,7 +7079,6 @@
    "aliases": [
     "fine layered line",
     "wrinkled lines",
-    "layered",
     "xixiandieyabiji"
    ],
    "branch": "C",
@@ -7611,7 +7201,6 @@
     "fine flat line",
     "sharp edge outline",
     "technical blueprint",
-    "blueprint",
     "technical",
     "lantuxixianshiyi"
    ],
@@ -7671,7 +7260,6 @@
    "aliases": [
     "gongbi wash detail",
     "paper texture ink wash painting",
-    "black thin outline",
     "chinese gongbi",
     "gongbi",
     "detail",
@@ -7735,7 +7323,6 @@
     "gold leaf texture ukiyo e",
     "paper grain ink wash painting",
     "japanese ukiyo e",
-    "gilded",
     "ukiyo",
     "jinbodisemuban"
    ],
@@ -7766,7 +7353,6 @@
     "paper cut collage",
     "flat color blocks",
     "folk art",
-    "paper",
     "jianzhipintienianhua"
    ],
    "branch": "C",
@@ -7794,10 +7380,8 @@
    "aliases": [
     "pigment paper miniature",
     "pigment on paper miniature painting",
-    "fine layered line",
     "persian miniature",
     "pigment",
-    "paper",
     "zhibenkuangwuyanliaoximihua"
    ],
    "branch": "C",
@@ -7828,7 +7412,6 @@
     "radial lines",
     "intricate mandala art",
     "mandala",
-    "geometric",
     "duichenmantuoluoxianwen"
    ],
    "branch": "C",
@@ -7963,7 +7546,6 @@
     "gold leaf illumination manuscript",
     "pigment on vellum illuminated manuscript",
     "medieval illuminated manuscript",
-    "gilded",
     "manuscript",
     "jinbonijinshouchaoben"
    ],
@@ -7991,7 +7573,6 @@
    "origin": "MegaStyle 筛选改写",
    "aliases": [
     "plein air brushwork",
-    "visible brushstrokes oil painting",
     "thick paint impasto oil painting",
     "impressionism",
     "plein",
@@ -8036,7 +7617,6 @@
     "宽平涂解放色块",
     "野兽派",
     "野兽主义",
-    "Fauvism",
     "yeshoupaipingtu"
    ],
    "branch": "C",
@@ -8142,7 +7722,6 @@
     "geometric lattice",
     "modern minimalist",
     "minimalist",
-    "geometric",
     "单一几何块面",
     "极简主义",
     "极少主义",
@@ -8210,8 +7789,6 @@
     "layered paper cutout",
     "layered paper cutouts paper art",
     "paper cutout 3d rendering",
-    "layered",
-    "paper",
     "cutout",
     "zhipiancengdiejianying"
    ],
@@ -8242,7 +7819,6 @@
     "torn paper collage mixed media",
     "paper cut collage mixed media",
     "mixed media collage",
-    "paper",
     "mixed",
     "sizhihunhemeijiepintie"
    ],
@@ -8465,7 +8041,6 @@
     "rectangular grid",
     "bauhaus graphic design",
     "bauhaus",
-    "geometric",
     "baohaosiyuansejihe"
    ],
    "branch": "D",
@@ -8587,11 +8162,8 @@
    "origin": "MegaStyle 筛选改写",
    "aliases": [
     "hand painted pixel",
-    "pixel grid",
     "irregular strokes",
-    "pixel art",
     "painted",
-    "pixel",
     "shouhuidianzhenbichu"
    ],
    "branch": "A",
@@ -8651,7 +8223,6 @@
     "gold leaf texture sumi e",
     "matte paper finish",
     "japanese ink wash",
-    "gilded",
     "jinboshuimopingfengshuimo",
     "金箔水墨",
     "屏风水墨",
@@ -8682,9 +8253,7 @@
    "aliases": [
     "layered calligraphy",
     "fine layered calligraphy",
-    "black thin outline",
     "abstract calligraphy",
-    "layered",
     "calligraphy",
     "cengdiehuihaoshuji"
    ],
@@ -8744,7 +8313,6 @@
    "aliases": [
     "east asian ink wash",
     "ink wash painting",
-    "wet edges watercolor",
     "asian",
     "dongyazhibenshuimo"
    ],
@@ -8772,7 +8340,6 @@
    "origin": "MegaStyle 筛选改写",
    "aliases": [
     "genre oil",
-    "visible brushstrokes oil painting",
     "rough matte textured",
     "19th century genre painting",
     "genre",
@@ -8803,7 +8370,6 @@
    "aliases": [
     "victorian gothic",
     "dark ornate gothic",
-    "grainy matte finish",
     "dark victorian gothic",
     "victorian",
     "gothic",
@@ -8836,7 +8402,6 @@
     "paper collage mixed media",
     "halftone dots",
     "surreal",
-    "collage",
     "超现实主义",
     "surrealism",
     "pinheyimengchaoxianshi"
@@ -8900,7 +8465,6 @@
     "geometric origami",
     "paper folds origami",
     "paper cutout 3d rendering",
-    "geometric",
     "origami",
     "jihezhezhidiaosu"
    ],
@@ -8931,7 +8495,6 @@
     "paper folds papercraft",
     "layered paper",
     "digital origami art",
-    "paper",
     "craft",
     "zhiyizhehencengdie",
     "纸箱手工",
@@ -9527,7 +9090,20 @@
     "背景美术",
     "anime background",
     "动漫背景画",
-    "dongmanbeijingmeishu"
+    "dongmanbeijingmeishu",
+    "软线手绘",
+    "吉卜力线感",
+    "soft hand line",
+    "shouhuiruanxianzhigan",
+    "ghibli",
+    "手线数码上色",
+    "混合上色",
+    "hand-inked digital",
+    "shoumiaoxianshumashangse",
+    "吉卜力自然剧场",
+    "hand painted anime",
+    "吉卜力手绘自然",
+    "shouhuiziranzhigan"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -9537,7 +9113,23 @@
    "tags": [
     "补写"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "id": "ghibli-line-softness",
+     "name_zh": "手绘软线质感",
+     "name_en": "soft hand-drawn line quality"
+    },
+    {
+     "id": "hand-ink-over-digital",
+     "name_zh": "手描线数码上色",
+     "name_en": "hand ink over digital fills"
+    },
+    {
+     "id": "ghibli-painterly-nature",
+     "name_zh": "手绘自然质感",
+     "name_en": "hand painted anime film texture"
+    }
+   ],
    "visual_zh": {
     "构图": "场景纵深构图",
     "色彩": "清新风景色",
@@ -10075,7 +9667,6 @@
    "aliases": [
     "City Pop",
     "城市流行",
-    "city pop",
     "80年代日系封面",
     "chengshiliuxingfengmianchahua"
    ],
@@ -10570,7 +10161,8 @@
     "双钩",
     "baimiao",
     "纯线描",
-    "baimiaoxianmiao"
+    "baimiaoxianmiao",
+    "line art"
    ],
    "branch": "C",
    "family": "中国水墨与工笔",
@@ -11921,6 +11513,157 @@
     "质感": "丝印荧光墨"
    },
    "commercial_ok": true
+  },
+  {
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "family": "版画与印刷",
+   "sub_id": "C3",
+   "sub_label": "C3 · 媒材技法",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "id": "mezzotint-print",
+   "name_zh": "美柔汀版画",
+   "name_en": "mezzotint tonal engraving print",
+   "impression_zh": "铜版表面被摇得细密如绒，暗部像天鹅绒一样柔和堆起，画面在深黑与浅灰之间缓慢过渡。",
+   "texture_phrase_en": "velvet-like mezzotint tonal gradation, rocked burr surface texture, deep soft blacks, smooth dark-to-light transitions",
+   "origin": "项目补写",
+   "aliases": [
+    "美柔汀",
+    "mezzotint",
+    "摇毯铜版",
+    "meiyoutingbanhua"
+   ],
+   "visual_zh": {
+    "构图": "满版暗调构图",
+    "色彩": "单色深灰阶",
+    "光线": "柔和散射光",
+    "质感": "绒面铜版颗粒"
+   },
+   "commercial_ok": true
+  },
+  {
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "family": "古典油画与学院",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "id": "grisaille-painting",
+   "name_zh": "灰色单色画",
+   "name_en": "grisaille monochrome painting",
+   "impression_zh": "整幅画只有分层的灰：从近黑的暗面到近白的高光，像用灰调先把体积全部推完。",
+   "texture_phrase_en": "grisaille monochrome underpainting, layered gray tonal modelling, smooth tonal gradation, matte paint surface",
+   "origin": "项目补写",
+   "aliases": [
+    "灰色单色画",
+    "grisaille",
+    "灰调底画",
+    "huisedansehua"
+   ],
+   "visual_zh": {
+    "构图": "学院式人物主体",
+    "色彩": "灰阶单色",
+    "光线": "柔和棚内光",
+    "质感": "哑光油彩薄层"
+   },
+   "commercial_ok": true
+  },
+  {
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "family": "纪实·时尚·光学实验",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "id": "night-vision-imaging",
+   "name_zh": "夜视成像",
+   "name_en": "night vision imaging",
+   "impression_zh": "微弱的光被放大成满屏噪点，视野边缘收成圆形暗角，像透过夜视仪看世界。",
+   "texture_phrase_en": "amplified low-light imaging, phosphor monochrome display, heavy sensor grain, vignetted circular field of view",
+   "origin": "项目补写",
+   "aliases": [
+    "夜视",
+    "夜视仪",
+    "night vision",
+    "yeshichengxiang"
+   ],
+   "visual_zh": {
+    "构图": "圆形视野构图",
+    "色彩": "荧光单色",
+    "光线": "微光放大",
+    "质感": "粗颗粒噪点"
+   },
+   "commercial_ok": true
+  },
+  {
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "family": "纪实·时尚·光学实验",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "id": "x-ray-radiograph",
+   "name_zh": "X光影像",
+   "name_en": "x-ray radiograph imaging",
+   "impression_zh": "皮肉退成半透明的灰影，只剩骨骼与内部结构亮着，画面像一张摊开的身体地图。",
+   "texture_phrase_en": "x-ray radiograph, translucent overlapping internal structures, high-contrast monochrome tones, sharp skeletal silhouettes",
+   "origin": "项目补写",
+   "aliases": [
+    "X光",
+    "x光片",
+    "radiograph",
+    "x-ray",
+    "xguangyingxiang"
+   ],
+   "visual_zh": {
+    "构图": "内部结构平铺",
+    "色彩": "黑灰单色",
+    "光线": "穿透式成像",
+    "质感": "半透叠影"
+   },
+   "commercial_ok": true
+  },
+  {
+   "branch": "B",
+   "branch_label": "摄影影像",
+   "family": "纪实·时尚·光学实验",
+   "sub_id": "B",
+   "sub_label": "摄影影像",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "id": "satellite-imaging",
+   "name_zh": "卫星影像",
+   "name_en": "satellite top-down imagery",
+   "impression_zh": "从高空垂直俯瞰大地，田野、道路与海岸线拼成抽象的色块地图，细节却纤毫毕现。",
+   "texture_phrase_en": "satellite top-down imagery, fine terrain texture detail, muted aerial tonal blocks, vast geographic patterns",
+   "origin": "项目补写",
+   "aliases": [
+    "卫星影像",
+    "卫星图",
+    "satellite imagery",
+    "weixingyingxiang"
+   ],
+   "visual_zh": {
+    "构图": "垂直俯瞰构图",
+    "色彩": "大地色块",
+    "光线": "正午顶光",
+    "质感": "遥感纹理细密"
+   },
+   "commercial_ok": true
   }
  ],
  "modifiers": [
@@ -12087,7 +11830,7 @@
   {
    "id": "high-contrast-anime",
    "name_zh": "高对比戏剧光日系",
-   "name_en": "dramatic high-contrast anime",
+   "name_en": "dramatic high-contrast lighting",
    "impression_zh": "亮部大面积留白，暗部整片压下去，人物像被舞台灯劈出来，情绪一下子紧张。",
    "texture_phrase_en": "stark light-dark division, dramatic rim illumination, deep cast shadows, luminous highlight blowout, theatrical contrast",
    "origin": "常识补全",
@@ -12104,7 +11847,7 @@
   {
    "id": "vignette-atmosphere",
    "name_zh": "晕影氛围日系",
-   "name_en": "atmospheric vignette anime art",
+   "name_en": "atmospheric vignette",
    "impression_zh": "四角悄悄压暗，视线被收拢到画面中心，空气里像浮着一层薄薄的颗粒。",
    "texture_phrase_en": "soft corner vignetting, centered light concentration, hazy floating atmosphere, gentle grain overlay, muted peripheral falloff",
    "origin": "常识补全",
@@ -12121,7 +11864,7 @@
   {
    "id": "soft-focus-dreamy",
    "name_zh": "柔焦朦胧日系",
-   "name_en": "soft-focus dreamy anime",
+   "name_en": "soft-focus dreamy finish",
    "impression_zh": "整体像隔了层毛玻璃，边缘轻轻化开，高光晕成一团，梦里滤镜没关。",
    "texture_phrase_en": "diffused soft-focus edges, glowing highlight halos, hazy dreamlike blur, gentle tonal melting, ethereal light bleed",
    "origin": "常识补全",
@@ -12138,7 +11881,7 @@
   {
    "id": "particulate-glow",
    "name_zh": "光斑粒子特效日系",
-   "name_en": "particulate glow anime effects",
+   "name_en": "particulate glow effects",
    "impression_zh": "画面里飘满发光的尘粒和光斑，逆光处一片金蒙蒙，空气本身在发亮。",
    "texture_phrase_en": "floating luminous particles, glowing dust motes, radiant backlight scatter, shimmering effect overlays, bright airy haze",
    "origin": "常识补全",
@@ -12155,7 +11898,7 @@
   {
    "id": "neon-glow-coloring",
    "name_zh": "霓虹光感上色",
-   "name_en": "neon glow anime coloring",
+   "name_en": "neon glow coloring",
    "impression_zh": "高光带着电流感的亮边，暗部泛着冷光，像整张图插着电源在发光。",
    "texture_phrase_en": "electric edge glow, luminous accent lighting, vibrant neon sheen, dark luminous contrasts, charged bright highlights",
    "origin": "常识补全",
@@ -12172,7 +11915,7 @@
   {
    "id": "heavy-shadow-anime",
    "name_zh": "阴影厚重日系",
-   "name_en": "heavy shadow anime rendering",
+   "name_en": "heavy shadow rendering",
    "impression_zh": "阴影面积比亮部还大，人物半张脸埋在暗色里，气氛沉得能拧出水。",
    "texture_phrase_en": "dominant shadow coverage, low-key tonal balance, dense dark modeling, subdued light presence, weighty atmosphere",
    "origin": "常识补全",
@@ -12189,7 +11932,7 @@
   {
    "id": "vivid-saturated",
    "name_zh": "高饱和鲜艳日系",
-   "name_en": "vivid saturated anime color",
+   "name_en": "vivid saturated color",
    "impression_zh": "颜色全都拉到最艳的档位，撞色撞得理直气壮，画面亮得像糖果柜窗。",
    "texture_phrase_en": "punchy saturated palette, bold color contrast, glossy vivid fills, lively chroma intensity, crisp bright finishing",
    "origin": "常识补全",
@@ -12206,7 +11949,7 @@
   {
    "id": "muted-low-sat",
    "name_zh": "低饱和灰调日系",
-   "name_en": "muted low-saturation anime",
+   "name_en": "muted low-saturation finish",
    "impression_zh": "所有颜色都蒙了层灰纱，对比压得低低的，看着安静又有点旧照片的疏离。",
    "texture_phrase_en": "desaturated tonal palette, low-contrast coloring, dusty muted fills, subdued chroma, quiet aged atmosphere",
    "origin": "常识补全",
@@ -12223,7 +11966,7 @@
   {
    "id": "glowing-outline",
    "name_zh": "描边发光日系",
-   "name_en": "glowing outline anime style",
+   "name_en": "glowing outline style",
    "impression_zh": "轮廓线外侧泛着一圈亮边，人物像从背景上浮起来，自带背光灯的效果。",
    "texture_phrase_en": "luminous contour halo, rim-lit outlines, floating subject separation, radiant edge bloom, crisp glowing borders",
    "origin": "常识补全",
@@ -12240,7 +11983,7 @@
   {
    "id": "volumetric-light-shafts",
    "name_zh": "体积光束日系",
-   "name_en": "volumetric light shaft anime",
+   "name_en": "volumetric light shaft",
    "impression_zh": "光变成能摸到的实体光柱斜切画面，尘粒在里面翻滚，空间立刻有了厚度。",
    "texture_phrase_en": "solid light shafts cutting space, drifting dust within beams, hazy ray scattering, dimensional glow falloff, atmospheric depth",
    "origin": "常识补全",
@@ -12259,7 +12002,7 @@
   {
    "id": "depth-of-field-focus",
    "name_zh": "景深虚实日系",
-   "name_en": "depth-of-field anime focus",
+   "name_en": "depth-of-field focus",
    "impression_zh": "焦点咬住主体清清楚楚，前后景全化成柔虚，镜头感一下子立起来。",
    "texture_phrase_en": "sharp focal subject, blurred fore and background layers, optical bokeh softness, selective focus clarity, lens-like falloff",
    "origin": "常识补全",
@@ -12293,7 +12036,7 @@
   {
    "id": "plastic-sheen-surface",
    "name_zh": "塑料光泽表面",
-   "name_en": "plastic sheen anime surface",
+   "name_en": "plastic sheen surface",
    "impression_zh": "表面滑溜溜反着一块块规整的亮斑，像刚脱模的塑胶壳。",
    "texture_phrase_en": "smooth glossy sheen patches, clean specular blocks, slick plastic-like surface, uniform reflective highlights, polished finish",
    "origin": "常识补全",
@@ -12310,7 +12053,7 @@
   {
    "id": "translucent-glass-render",
    "name_zh": "玻璃透光渲染",
-   "name_en": "translucent glass anime rendering",
+   "name_en": "translucent glass rendering",
    "impression_zh": "光在材质里拐弯、折射、憋出一道亮棱，边缘透得能看见后面的颜色。",
    "texture_phrase_en": "refracted light bending within material, bright edge caustics, see-through layering, crisp transmissive highlights, crystalline clarity",
    "origin": "常识补全",
@@ -12327,7 +12070,7 @@
   {
    "id": "liquid-gloss-surface",
    "name_zh": "液态光泽表面",
-   "name_en": "liquid gloss anime surface",
+   "name_en": "liquid gloss surface",
    "impression_zh": "表面像覆了层水膜，高光随着曲面流动拉长，润得能滴出水来。",
    "texture_phrase_en": "water-film gloss, elongated flowing highlights, wet-looking curvature sheen, liquid specular trails, glossy seamless skin",
    "origin": "常识补全",
@@ -12344,7 +12087,7 @@
   {
    "id": "cloth-drape-volume",
    "name_zh": "布料垂坠体积",
-   "name_en": "cloth drape volume anime",
+   "name_en": "cloth drape volume",
    "impression_zh": "衣褶按着重力堆叠垂落，受力点拉出放射状深褶，布料的软硬厚薄一眼能摸出来。",
    "texture_phrase_en": "gravity-driven fold stacking, radiating tension creases, fabric weight readability, soft yet structured drapery, dimensional cloth planes",
    "origin": "常识补全",
@@ -12361,7 +12104,7 @@
   {
    "id": "soft-vinyl-texture",
    "name_zh": "软胶Q弹质感",
-   "name_en": "soft vinyl anime texture",
+   "name_en": "soft vinyl texture",
    "impression_zh": "表面哑光带点弹性反光，边角圆润钝化，捏一下好像会凹下去。",
    "texture_phrase_en": "matte elastic surface, softened rounded corners, gentle bounce highlights, rubbery tactile finish, toy-like suppleness",
    "origin": "常识补全",
@@ -12378,7 +12121,7 @@
   {
    "id": "beveled-hard-surface",
    "name_zh": "硬边倒角立体",
-   "name_en": "beveled hard-surface anime",
+   "name_en": "beveled hard-surface form",
    "impression_zh": "每条棱都削出一道细倒角接住高光，硬朗的工业感里透着精致。",
    "texture_phrase_en": "fine beveled edge highlights, crisp machined planes, sharp industrial contours, clean hard-surface transitions, precise geometric creases",
    "origin": "常识补全",
@@ -12395,7 +12138,7 @@
   {
    "id": "specular-pop-highlights",
    "name_zh": "高光点缀立体",
-   "name_en": "specular pop anime highlights",
+   "name_en": "specular pop highlights",
    "impression_zh": "关键转折处啪地点上一颗锐利高光，形体瞬间立住，像给画面开了闪光。",
    "texture_phrase_en": "crisp pinpoint speculars, strategic highlight accents, sharp bright pops, dimensional emphasis points, glossy focal glints",
    "origin": "常识补全",
@@ -12412,7 +12155,7 @@
   {
    "id": "environment-reflection",
    "name_zh": "镜面环境反射",
-   "name_en": "environment reflection anime",
+   "name_en": "environment reflection",
    "impression_zh": "光亮的表面偷偷映出周围环境的色块和形状，物件和空间咬合在一起。",
    "texture_phrase_en": "mirrored environment patches on gloss, reflected color blocks, spatially locked reflections, polished mirror-like planes, contextual sheen",
    "origin": "常识补全",
@@ -12429,7 +12172,7 @@
   {
    "id": "wet-look-surface",
    "name_zh": "湿面反光质感",
-   "name_en": "wet-look anime surface",
+   "name_en": "wet-look surface",
    "impression_zh": "表面像刚淋过水，反光碎成一片片晃动的亮斑，颜色也显得更深一档。",
    "texture_phrase_en": "scattered trembling reflections, water-slick sheen, deepened surface tone, broken glossy glints, damp luminous patches",
    "origin": "常识补全",
@@ -12446,7 +12189,7 @@
   {
    "id": "translucent-layer-overlay",
    "name_zh": "半透材质叠加",
-   "name_en": "translucent layer anime overlay",
+   "name_en": "translucent layer overlay",
    "impression_zh": "好几层半透明材质叠在一起，下层的形透上来互相搅和，厚度是叠出来的。",
    "texture_phrase_en": "stacked translucent sheets, underlying forms bleeding through, layered opacity buildup, overlapping veils, dimensional transparency",
    "origin": "常识补全",
@@ -12463,7 +12206,7 @@
   {
    "id": "inner-glow-material",
    "name_zh": "发光内透材质",
-   "name_en": "inner glow anime material",
+   "name_en": "inner glow material",
    "impression_zh": "光像被封在材质内部，从里面往外透，边缘最亮，实体感反而更足。",
    "texture_phrase_en": "light trapped inside material, luminous edge brightening, radiating internal brightness, glowing translucent core, self-illuminated mass",
    "origin": "常识补全",
@@ -12480,7 +12223,7 @@
   {
    "id": "gem-facet-sparkle",
    "name_zh": "宝石切面闪折",
-   "name_en": "gem facet anime sparkle",
+   "name_en": "gem facet sparkle",
    "impression_zh": "切面一个接一个弹出细碎的星芒闪光，硬边折射把光线切成几何碎片。",
    "texture_phrase_en": "tiny starburst glints per facet, geometric refracted shards, crisp angular flash points, crystalline sparkle scatter, hard-edged brilliance",
    "origin": "常识补全",
@@ -12513,7 +12256,7 @@
   {
    "id": "veil-tonal-anime",
    "name_zh": "薄纱色调叠加",
-   "name_en": "veiled tonal overlay anime",
+   "name_en": "veiled tonal overlay",
    "impression_zh": "像蒙了层极薄的纱，所有颜色都被压得服帖，情绪安静而朦胧。",
    "texture_phrase_en": "thin veiled tonal overlays, muted soft transitions, barely-there shadow layers, delicate outlines, airy matte surface",
    "origin": "常识补全",
@@ -12529,7 +12272,7 @@
   {
    "id": "seventies-anime-film",
    "name_zh": "七十年代老番胶片",
-   "name_en": "vintage seventies anime film",
+   "name_en": "vintage seventies film texture",
    "impression_zh": "老胶片上的赛璐璐，颗粒粗、颜色沉，线条带着手描的抖动。",
    "texture_phrase_en": "vintage film cel look, coarse analog grain, slightly faded flat fills, heavy ink outlines, aged emulsion texture",
    "origin": "常识补全",
@@ -12577,7 +12320,7 @@
   {
    "id": "dithered-anime-gradient",
    "name_zh": "抖动渐变",
-   "name_en": "dithered gradient anime finish",
+   "name_en": "dithered gradient finish",
    "impression_zh": "渐变不是顺滑的，是用密密麻麻的小点一点点拌出来的老数字感。",
    "texture_phrase_en": "dithered gradient transitions, stippled tone mixing, pixel-level banding breakup, flat underlying fills, crisp retro finish",
    "origin": "常识补全",
@@ -12593,7 +12336,7 @@
   {
    "id": "anime-reissue-remaster",
    "name_zh": "修复重制感",
-   "name_en": "cleaned remaster anime finish",
+   "name_en": "cleaned remaster finish",
    "impression_zh": "老片被翻新了一遍，线条重新描过，噪点压下去，旧底子新皮肤。",
    "texture_phrase_en": "cleaned remaster surfaces, refined line redraw, reduced grain, refreshed flat fills, smooth modernized vintage finish",
    "origin": "常识补全",
@@ -12657,7 +12400,7 @@
   {
    "id": "cyber-anime-hud",
    "name_zh": "赛博界面叠层",
-   "name_en": "holographic HUD overlay anime",
+   "name_en": "holographic HUD overlay",
    "impression_zh": "画面上浮着一层全息界面，扫描线和数据格闪着，赛博味立刻出来。",
    "texture_phrase_en": "holographic HUD overlays, data-grid decorations, scanline interface elements, glowing UI accents, techno anime finish",
    "origin": "常识补全",
@@ -12673,7 +12416,7 @@
   {
    "id": "low-contrast-air",
    "name_zh": "低反差空气感",
-   "name_en": "low-contrast airy anime finish",
+   "name_en": "low-contrast airy finish",
    "impression_zh": "对比压得很低，亮部暗部都收着，像隔了层早晨的空气。",
    "texture_phrase_en": "low-contrast tonal range, softly lifted shadows, gentle highlight restraint, delicate outlines, airy matte finish",
    "origin": "常识补全",
@@ -12689,7 +12432,7 @@
   {
    "id": "early-cd-rom-anime",
    "name_zh": "光盘时代动画",
-   "name_en": "early cd-rom anime rendering",
+   "name_en": "early cd-rom rendering",
    "impression_zh": "九十年代光盘游戏的动画，压缩感和噪点糊在一起，很有年代味。",
    "texture_phrase_en": "compressed cd-rom video look, macroblock artifacts, posterized banding, interlaced scan texture, retro digital finish",
    "origin": "常识补全",
@@ -12705,7 +12448,7 @@
   {
    "id": "analog-broadcast-anime",
    "name_zh": "模拟广播信号感",
-   "name_en": "analog broadcast anime texture",
+   "name_en": "analog broadcast texture",
    "impression_zh": "模拟信号时代的广播画面，扫描线和信号噪点叠在赛璐璐上。",
    "texture_phrase_en": "analog broadcast texture, horizontal scan lines, signal noise speckle, slight vertical roll, vintage transmission finish",
    "origin": "常识补全",
@@ -12753,7 +12496,7 @@
   {
    "id": "cyber-neon-wireframe",
    "name_zh": "赛博线框叠层",
-   "name_en": "glowing wireframe anime overlay",
+   "name_en": "glowing wireframe overlay",
    "impression_zh": "线框网格顺着形体爬上来，发光的结构线把画面切成赛博的里外两层。",
    "texture_phrase_en": "glowing wireframe overlays, structural grid lines, holographic contour glow, techno edge accents, layered cyber finish",
    "origin": "常识补全",
@@ -12784,7 +12527,7 @@
   {
    "id": "retro-anime-print-tone",
    "name_zh": "老番印刷调",
-   "name_en": "retro anime print toning",
+   "name_en": "retro print toning",
    "impression_zh": "像老动画的印刷衍生册，网点粗、纸黄、颜色压得沉。",
    "texture_phrase_en": "coarse print halftone, aged paper tooth, muted ink laydown, slight misregistration, vintage press texture",
    "origin": "常识补全",
@@ -12799,7 +12542,7 @@
   {
    "id": "anime-film-grain",
    "name_zh": "动画胶片颗粒",
-   "name_en": "anime film grain texture",
+   "name_en": "film grain texture",
    "impression_zh": "画面浮着一层细颗粒，像老胶片放映机打出来的动画。",
    "texture_phrase_en": "fine film grain overlay, subtle emulsion noise, soft photographic texture, slight exposure variation, analog cell warmth",
    "origin": "常识补全",
@@ -12814,7 +12557,7 @@
   {
    "id": "theatrical-emotion-light",
    "name_zh": "剧场情绪光感",
-   "name_en": "emotional theatrical anime lighting",
+   "name_en": "emotional theatrical lighting",
    "impression_zh": "光跟着情绪走，该亮的地方炸开，该暗的地方沉下去。",
    "texture_phrase_en": "emotion driven light staging, heightened value contrast, glowing highlight bloom, deep tone pooling, dramatic wash",
    "origin": "常识补全",
@@ -13054,6 +12797,109 @@
    ],
    "group": "光影色调",
    "from_family": "胶片与颗粒",
+   "commercial_ok": true
+  },
+  {
+   "id": "luminous-skin-shading",
+   "name_zh": "通透皮肤上色",
+   "name_en": "luminous translucent skin shading",
+   "impression_zh": "皮肤像被光从里面照亮，关节处透出淡淡血色，边缘一圈柔光化开。",
+   "texture_phrase_en": "subsurface-like glow in skin, soft blush gradients, translucent edge light, smooth blended shading, delicate highlight dots",
+   "origin": "常识补全",
+   "aliases": [
+    "透明感皮肤",
+    "血色上色",
+    "luminous skin",
+    "通透感",
+    "tongtoupifushangse"
+   ],
+   "group": "材质",
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
+  },
+  {
+   "id": "dewy-fresh-anime",
+   "name_zh": "露感清新肤质",
+   "name_en": "dewy fresh skin shading",
+   "impression_zh": "皮肤像带了层薄薄水光，透亮但不油，气色从底层慢慢渗出来。",
+   "texture_phrase_en": "dewy surface sheen, softly blended midtones, delicate contour lines, translucent shading layers, smooth airy finish",
+   "origin": "常识补全",
+   "aliases": [
+    "露感上色",
+    "水润肤质",
+    "dewy shading",
+    "luganqingxinfuzhi"
+   ],
+   "group": "材质",
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
+  },
+  {
+   "id": "porcelain-skin-anime",
+   "name_zh": "瓷肌细腻上色",
+   "name_en": "porcelain smooth skin rendering",
+   "impression_zh": "皮肤处理得像上釉的瓷，几乎看不到笔触，明暗过渡细到没有颗粒。",
+   "texture_phrase_en": "smooth porcelain-like skin rendering, subtle tone gradients across planes, gently blended shading, fine clean outlines, translucent matte finish",
+   "origin": "常识补全",
+   "aliases": [
+    "瓷肌上色",
+    "细腻肤质",
+    "porcelain skin",
+    "cijixinishangse"
+   ],
+   "group": "材质",
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
+  },
+  {
+   "id": "jelly-texture-anime",
+   "name_zh": "果冻半透质感",
+   "name_en": "jelly translucent rendering",
+   "impression_zh": "上色像果冻一样半透带Q弹，里面藏着一层若隐若现的厚度。",
+   "texture_phrase_en": "jelly-like translucent fills, glossy inner depth, softly rounded shading, delicate outlines, bouncy smooth surface",
+   "origin": "常识补全",
+   "aliases": [
+    "果冻质感",
+    "Q弹透感",
+    "jelly texture",
+    "guodongbantouzhigan"
+   ],
+   "group": "材质",
+   "from_family": "清透半厚涂与空气感",
+   "commercial_ok": true
+  },
+  {
+   "id": "impasto-anime-strokes",
+   "name_zh": "厚堆笔触",
+   "name_en": "impasto brushwork",
+   "impression_zh": "颜料像直接堆在画面上，笔触一道道立着，厚得几乎能摸出高度。",
+   "texture_phrase_en": "thick opaque brush deposits, visible stroke ridges, painterly edge breaks, no flat fills, textured painted surface",
+   "origin": "常识补全",
+   "aliases": [
+    "堆砌笔触",
+    "厚涂肌理",
+    "impasto strokes",
+    "houduibichu"
+   ],
+   "group": "材质",
+   "from_family": "日系厚涂与绘画感",
+   "commercial_ok": true
+  },
+  {
+   "id": "wet-blend-anime",
+   "name_zh": "湿混过渡",
+   "name_en": "wet blended painting",
+   "impression_zh": "颜料还湿着就被搅在一起，边界你中有我，笔触带着水分走。",
+   "texture_phrase_en": "wet-on-wet blending, fluid pigment mixing, soft brush transitions, visible moisture trails, organic painted surface",
+   "origin": "常识补全",
+   "aliases": [
+    "湿画混色",
+    "水感厚涂",
+    "wet blending",
+    "shihunguodu"
+   ],
+   "group": "材质",
+   "from_family": "日系厚涂与绘画感",
    "commercial_ok": true
   }
  ],
@@ -14146,6 +13992,22 @@
    ],
    "from_family": "人像与棚拍光",
    "group": "婚礼与时尚"
+  },
+  {
+   "id": "storyboard-frames",
+   "name_zh": "故事板分镜",
+   "name_en": "storyboard frames",
+   "impression_zh": "按镜头顺序排开的草图序列，用简单线条交代景别、机位与动作，是影视制作的视觉脚本。",
+   "texture_phrase_en": "rough storyboard sketch frames, sequential panel layout, pencil linework, directional arrows and camera notes",
+   "origin": "项目补写",
+   "aliases": [
+    "故事板",
+    "分镜",
+    "storyboard",
+    "gushibanfenjing"
+   ],
+   "from_family": "",
+   "group": "动画与影视"
   }
  ],
  "restricted_ids": [

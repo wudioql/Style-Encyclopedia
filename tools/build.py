@@ -46,8 +46,29 @@ ORIGINAL_LICENSES = re.compile(r"^(CC0( 1\.0)?|Public domain|PD-.*)$")
 COMMONS_THUMB_HOSTS = ("https://thumb.wikimedia.org/", "https://upload.wikimedia.org/")
 COMMONS_PAGE_HOST = "https://commons.wikimedia.org/"
 COMMONS_LICENSE = re.compile(r"^(CC0|Public domain|PD-|CC BY(-SA)?( \d\.\d)?$)")
-# colour words that should not appear in a style name_en (B5: downgraded to warning)
+# 家族条数下限（<4）的证据豁免：配额改证据（2026-12-26 决策）。
+# 豁免家族必须仍有 ≥3 条 texture 互异的配方，且理由在此登记；新家族不豁免。
+FAMILY_EXEMPTIONS = {
+    "清透半厚涂与空气感": "皮肤上色/肤质类碎片降层后剩 3 条可区分配方（半厚涂空气感、眼神光细描、透感发丝）",
+    "柔光二次元3D": "环境光遮蔽上色折叠为宿主变体后剩 3 条（柔光二次元3D、软体挤压弹性、磨砂哑光立体）",
+}
+# colour words that should not appear in a style name_en (B5: downgraded to warning).
+# 唯一实现：build 与 tests/audit_data.py 共用 color_hits()；材料名词与固定光影搭配豁免。
 COLOR_WORDS = re.compile(r"\b(red|blue|green|yellow|pink|purple|golden|gold|silver|black|white|neon|teal|orange)\b", re.I)
+COLOR_EXEMPT_PHRASES = ("charcoal", "blue hour", "golden hour", "golden age", "neon glow")
+
+
+def color_hits(name_en):
+    """name_en 中的色彩词（已剔除材料名词/固定搭配：charcoal、blue hour、golden hour、neon glow）。"""
+    s = (name_en or "").lower()
+    for ph in COLOR_EXEMPT_PHRASES:
+        s = s.replace(ph, " ")
+    return COLOR_WORDS.findall(s)
+
+
+# 修饰层中性化（2026-12-26 决策）：修饰可叠加任意画风，name_en 不得绑定 anime/japanese 出身；
+# 二次元检索词留在 name_zh/aliases 中。
+MODIFIER_ORIGIN_RE = re.compile(r"\b(anime|japanese)\b", re.I)
 
 
 def load_json(path):
@@ -92,6 +113,22 @@ def validate_and_sync(data, taxonomy):
         elif disp == "tag_alias" and host not in tag_ids:
             errors.append(f"variant_archive/{rec['id']}: host_id {host!r} is not a content_tag (disposition=tag_alias)")
 
+    # --- 反向引用：宿主 variants 索引 <-> variant_archive 必须双向一致（2026-12-26 补，原只查单向） ---
+    entry_by_id = {e["id"]: e for e in entries}
+    arch_by_id = {a["id"]: a for a in archive}
+    for e in entries:
+        for v in e.get("variants", []):
+            vid = v.get("id")
+            if vid not in arch_by_id:
+                errors.append(f"entry {e['id']}: variant {vid!r} has no variant_archive record")
+            elif arch_by_id[vid].get("host_id") != e["id"]:
+                errors.append(f"variant {vid!r}: archive host_id {arch_by_id[vid].get('host_id')!r} != hosting entry {e['id']!r}")
+    for a in archive:
+        if a.get("disposition") in ("variant", "merged"):
+            host = entry_by_id.get(a.get("host_id"))
+            if host is not None and a["id"] not in {v.get("id") for v in host.get("variants", [])}:
+                errors.append(f"variant_archive/{a['id']}: not listed in host {a.get('host_id')!r} variants index")
+
     # --- taxonomy structure: family -> (branch, subgroup) membership ---
     fam_home = {}
     for b in taxonomy.get("branches", []):
@@ -116,20 +153,26 @@ def validate_and_sync(data, taxonomy):
             errors.append(f"entry {e['id']}: branch {e.get('branch')} != taxonomy branch {b['id']}")
         if e.get("sub_id") != sg["id"]:
             errors.append(f"entry {e['id']}: sub_id {e.get('sub_id')} != taxonomy subgroup {sg['id']}")
-        if COLOR_WORDS.search(e.get("name_en", "")):
+        if color_hits(e.get("name_en", "")):
             warnings.append(f"entry {e['id']}: name_en contains a colour word (check it is not a subject/finish): {e['name_en']}")
         vz = e.get("visual_zh")
         if not isinstance(vz, dict) or any(not isinstance(vz.get(k), str) or not vz.get(k).strip() for k in VISUAL_KEYS):
             errors.append(f"entry {e['id']}: visual_zh must have non-empty {VISUAL_KEYS}")
 
     for (bid, fname), n in fam_counter.items():
-        if n < 4:
-            errors.append(f"family {bid}/{fname} has only {n} entries (<4); merge or fill it")
+        if n < 3:
+            errors.append(f"family {bid}/{fname} has only {n} entries (<3 minimum even with exemption); merge or fill it")
+        elif n < 4 and fname not in FAMILY_EXEMPTIONS:
+            errors.append(f"family {bid}/{fname} has only {n} entries (<4); merge, fill it, or register an evidence exemption")
 
     # --- modifiers and content tags: group enum + from_family must be real or empty ---
     for m in modifiers:
         if m.get("group") not in MOD_GROUPS:
             errors.append(f"modifier {m['id']}: group {m.get('group')!r} not in {sorted(MOD_GROUPS)}")
+        if MODIFIER_ORIGIN_RE.search(m.get("name_en", "")):
+            errors.append(f"modifier {m['id']}: name_en contains anime/japanese (modifiers are origin-neutral; keep in aliases): {m['name_en']}")
+        if color_hits(m.get("name_en", "")):
+            warnings.append(f"modifier {m['id']}: name_en contains a colour word (check it is not a subject/finish): {m['name_en']}")
         ff = m.get("from_family", "")
         if ff and ff not in fam_home:
             errors.append(f"modifier {m['id']}: from_family {ff!r} is not a taxonomy family")

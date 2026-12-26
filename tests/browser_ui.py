@@ -140,6 +140,8 @@ with sync_playwright() as p:
     check("A9 mobile contextbar no horizontal clipping", overflow <= 1, f"overflow={overflow}")
     docw = m.evaluate("document.documentElement.scrollWidth")
     check("mobile no page horizontal scroll", docw <= 391, docw)
+    first_top = m.evaluate("""() => { const el=document.querySelector('[data-entry]'); return el ? el.getBoundingClientRect().top : -1; }""")
+    check("mobile first entry above 450px (first screen not eaten by nav)", 0 <= first_top < 450, f"top={first_top:.0f}")
     m.evaluate("document.querySelector('[data-toggle-fam]').click()")
     m.wait_for_timeout(150)
     m.screenshot(path=os.path.join(SHOT, "v2_mobile.png"))

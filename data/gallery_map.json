@@ -12,18 +12,6 @@
    "page": "https://commons.wikimedia.org/",
    "policy": "每条只取关键词搜索的第一条结果；许可须为 CC0 / 公有领域 / CC BY / CC BY-SA；仅外链，不下载、不复制；标注为「关键词首条」，不代表同风格。",
    "image_license": "逐张见 license 字段，作者与来源页逐条注明"
-  },
-  "cma": {
-   "name": "Cleveland Museum of Art · Open Access",
-   "page": "https://www.clevelandart.org/open-access",
-   "policy": "仅收录 share_license_status=CC0 的作品；图片与元数据均为公有领域，可下载、可缓存、可再分发。",
-   "image_license": "CC0 1.0"
-  },
-  "aic": {
-   "name": "Art Institute of Chicago · Public Domain",
-   "page": "https://api.artic.edu/docs/",
-   "policy": "仅收录 is_public_domain=true 的作品；图片为公有领域。",
-   "image_license": "Public domain"
   }
  },
  "match_levels": {
@@ -33,274 +21,882 @@
  },
  "map": {
   "cel-shaded-anime": {
+   "kind": "render",
    "style": "Cel Shading",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cel%20Shading.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cel%20Shading.jpg"
   },
   "chibi-kawaii-sticker": {
+   "kind": "render",
    "style": "Chibi Anime",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Chibi%20Anime.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Chibi%20Anime.jpg"
   },
   "semi-realistic-anime": {
+   "kind": "render",
    "style": "Crisp Semi-Realistic Anime Illustration",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Crisp%20Semi-Realistic%20Anime%20Illustration.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Crisp%20Semi-Realistic%20Anime%20Illustration.jpg"
   },
   "toon-shaded-3d": {
+   "kind": "render",
    "style": "Toon Shader",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Toon%20Shader.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Toon%20Shader.jpg"
   },
   "dark-fantasy-digital": {
+   "kind": "render",
    "style": "Dark Fantasy Illustration",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Dark%20Fantasy%20Illustration.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Dark%20Fantasy%20Illustration.jpg"
   },
   "low-poly-voxel": {
+   "kind": "render",
    "style": "Low Poly",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Low%20Poly.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Low%20Poly.jpg"
   },
   "flat-vector-illustration": {
+   "kind": "render",
    "style": "Flat Illustration",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Flat%20Illustration.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Flat%20Illustration.jpg"
   },
   "pixel-art-16bit": {
+   "kind": "render",
    "style": "8-Bit Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/8-Bit%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/8-Bit%20Style.jpg"
+  },
+  "wet-on-wet-watercolor": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1958.30/1958.30_web.jpg",
+   "page": "https://clevelandart.org/art/1958.30",
+   "title": "Landscape with Wheelbarrow",
+   "creator": "Vincent van Gogh (Dutch, 1853–1890)",
+   "date": "1883",
+   "medium": "watercolor and opaque watercolor with black chalk on cream paper",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1958.30",
+   "id": "wet-on-wet-watercolor",
+   "query": "watercolor landscape",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Vincent van Gogh (Dutch, 1853–1890)，Landscape with Wheelbarrow，1883（The Cleveland Museum of Art，CC0）",
+   "local": "img/wet-on-wet-watercolor.webp",
+   "bytes": 9668,
+   "src_bytes": 816027,
+   "w": 400,
+   "h": 283
+  },
+  "charcoal-tonal-drawing": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/2020.63/2020.63_web.jpg",
+   "page": "https://clevelandart.org/art/2020.63",
+   "title": "Quasimodo",
+   "creator": "Odilon Redon (French, 1840–1916)",
+   "date": "c. 1875–80",
+   "medium": "charcoal with fabricated black chalk and touches of white and gray gouache on gray wove paper",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "2020.63",
+   "id": "charcoal-tonal-drawing",
+   "query": "charcoal drawing",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Odilon Redon (French, 1840–1916)，Quasimodo，c. 1875–80（The Cleveland Museum of Art，CC0）",
+   "local": "img/charcoal-tonal-drawing.webp",
+   "bytes": 12020,
+   "src_bytes": 355487,
+   "w": 359,
+   "h": 400
+  },
+  "woodcut-relief-print": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1926.112/1926.112_web.jpg",
+   "page": "https://clevelandart.org/art/1926.112",
+   "title": "The Last Supper",
+   "creator": "Albrecht Dürer (German, 1471–1528)",
+   "date": "1510",
+   "medium": "woodcut",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1926.112",
+   "id": "woodcut-relief-print",
+   "query": "accession:1926.112",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Albrecht Dürer (German, 1471–1528)，The Last Supper，1510（The Cleveland Museum of Art，CC0）",
+   "local": "img/woodcut-relief-print.webp",
+   "bytes": 26396,
+   "src_bytes": 557919,
+   "w": 297,
+   "h": 400
+  },
+  "etching-intaglio": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1998.69/1998.69_web.jpg",
+   "page": "https://clevelandart.org/art/1998.69",
+   "title": "Fear",
+   "creator": "Odilon Redon (French, 1840–1916)",
+   "date": "1866",
+   "medium": "etching",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1998.69",
+   "id": "etching-intaglio",
+   "query": "etching",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Odilon Redon (French, 1840–1916)，Fear，1866（The Cleveland Museum of Art，CC0）",
+   "local": "img/etching-intaglio.webp",
+   "bytes": 10348,
+   "src_bytes": 807676,
+   "w": 400,
+   "h": 248
+  },
+  "chinese-ink-freehand": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1955.36/1955.36_web.jpg",
+   "page": "https://clevelandart.org/art/1955.36",
+   "title": "Landscape after Guo Zhongshu",
+   "creator": "Bada Shanren (Chinese, 1626–1705)",
+   "date": "c. 1680–1705",
+   "medium": "Hanging scroll; ink on paper",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1955.36",
+   "id": "chinese-ink-freehand",
+   "query": "chinese ink landscape",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Bada Shanren (Chinese, 1626–1705)，Landscape after Guo Zhongshu，c. 1680–1705（The Cleveland Museum of Art，CC0）",
+   "local": "img/chinese-ink-freehand.webp",
+   "bytes": 8626,
+   "src_bytes": 276175,
+   "w": 173,
+   "h": 400
+  },
+  "ukiyo-e-woodblock": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1985.271/1985.271_web.jpg",
+   "page": "https://clevelandart.org/art/1985.271",
+   "title": "A Beauty",
+   "creator": "Gion Seitoku (Japanese, active late 1700s–early 1800s)",
+   "date": "early 1800s",
+   "medium": "hanging scroll; ink and color on paper",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1985.271",
+   "id": "ukiyo-e-woodblock",
+   "query": "ukiyo-e",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Gion Seitoku (Japanese, active late 1700s–early 1800s)，A Beauty，early 1800s（The Cleveland Museum of Art，CC0）",
+   "local": "img/ukiyo-e-woodblock.webp",
+   "bytes": 7730,
+   "src_bytes": 223808,
+   "w": 313,
+   "h": 400
+  },
+  "cubist-fragmentation": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/2006.139/2006.139_web.jpg",
+   "page": "https://clevelandart.org/art/2006.139",
+   "title": "Night Café",
+   "creator": "Louis Marcoussis (French, born Poland, 1883–1941)",
+   "date": "c. 1923",
+   "medium": "oil on canvas",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "2006.139",
+   "id": "cubist-fragmentation",
+   "query": "cubist painting",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Louis Marcoussis (French, born Poland, 1883–1941)，Night Café，c. 1923（The Cleveland Museum of Art，CC0）",
+   "local": "img/cubist-fragmentation.webp",
+   "bytes": 17956,
+   "src_bytes": 817414,
+   "w": 400,
+   "h": 318
+  },
+  "layered-paper-cut": {
+   "kind": "render",
+   "style": "Paper Cutout",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Paper%20Cutout.jpg"
+  },
+  "mixed-media-collage": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1963.1/1963.1_web.jpg",
+   "page": "https://clevelandart.org/art/1963.1",
+   "title": "Little Dance",
+   "creator": "Kurt Schwitters (German, 1887–1948)",
+   "date": "1920",
+   "medium": "collage",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1963.1",
+   "id": "mixed-media-collage",
+   "query": "collage",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Kurt Schwitters (German, 1887–1948)，Little Dance，1920（The Cleveland Museum of Art，CC0）",
+   "local": "img/mixed-media-collage.webp",
+   "bytes": 5942,
+   "src_bytes": 139016,
+   "w": 298,
+   "h": 400
+  },
+  "stained-glass-mosaic": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1919.1.2/1919.1.2_web.jpg",
+   "page": "https://clevelandart.org/art/1919.1.2",
+   "title": "Stained Glass Panel with Female Donor",
+   "creator": "France",
+   "date": "c. 1480",
+   "medium": "pot metal, white glass with silver stain ",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1919.1.2",
+   "id": "stained-glass-mosaic",
+   "query": "stained glass",
+   "kind": "original",
+   "match": "原作",
+   "credit": "France，Stained Glass Panel with Female Donor，c. 1480（The Cleveland Museum of Art，CC0）",
+   "local": "img/stained-glass-mosaic.webp",
+   "bytes": 10582,
+   "src_bytes": 79122,
+   "w": 177,
+   "h": 400
+  },
+  "impasto-oil-technique": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_web.jpg",
+   "page": "https://clevelandart.org/art/1941.14",
+   "title": "Roses in a Vase",
+   "creator": "Pierre-Auguste Renoir (French, 1841–1919)",
+   "date": "c. 1890",
+   "medium": "oil on fabric",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1941.14",
+   "id": "impasto-oil-technique",
+   "query": "impasto oil",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Pierre-Auguste Renoir (French, 1841–1919)，Roses in a Vase，c. 1890（The Cleveland Museum of Art，CC0）",
+   "local": "img/impasto-oil-technique.webp",
+   "bytes": 9152,
+   "src_bytes": 251269,
+   "w": 400,
+   "h": 291
+  },
+  "impressionist-broken-color": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_web.jpg",
+   "page": "https://clevelandart.org/art/1951.356",
+   "title": "Edge of the Woods Near L'Hermitage, Pontoise",
+   "creator": "Camille Pissarro (French, 1830–1903)",
+   "date": "1879",
+   "medium": "oil on fabric",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1951.356",
+   "id": "impressionist-broken-color",
+   "query": "impressionist landscape",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Camille Pissarro (French, 1830–1903)，Edge of the Woods Near L'Hermitage, Pontoise，1879（The Cleveland Museum of Art，CC0）",
+   "local": "img/impressionist-broken-color.webp",
+   "bytes": 21696,
+   "src_bytes": 378308,
+   "w": 400,
+   "h": 307
+  },
+  "neoclassical-academic": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_web.jpg",
+   "page": "https://clevelandart.org/art/1962.37",
+   "title": "Cupid and Psyche",
+   "creator": "Jacques-Louis David (French, 1748–1825)",
+   "date": "1817",
+   "medium": "oil on canvas",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1962.37",
+   "id": "neoclassical-academic",
+   "query": "neoclassical painting",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Jacques-Louis David (French, 1748–1825)，Cupid and Psyche，1817（The Cleveland Museum of Art，CC0）",
+   "local": "img/neoclassical-academic.webp",
+   "bytes": 11822,
+   "src_bytes": 698707,
+   "w": 400,
+   "h": 303
   },
   "drip-action-painting": {
+   "kind": "render",
    "style": "Jackson Pollock Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Jackson%20Pollock%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Jackson%20Pollock%20Style.jpg"
+  },
+  "fauvist-flat-brush-painting": {
+   "kind": "render",
+   "style": "Henri Matisse Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Henri%20Matisse%20Style.jpg"
+  },
+  "minimalist-geometric-painting": {
+   "kind": "render",
+   "style": "Minimalism",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Minimalism.jpg"
+  },
+  "op-art-swirl-painting": {
+   "kind": "render",
+   "style": "Op-Art Style",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Op-Art%20Style.jpg"
   },
   "bauhaus-geometric-illustration": {
+   "kind": "render",
    "style": "Bauhaus",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bauhaus.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bauhaus.jpg"
   },
   "art-deco-decorative": {
+   "kind": "render",
    "style": "Art Deco Gold Highlights",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Art%20Deco%20Gold%20Highlights.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Art%20Deco%20Gold%20Highlights.jpg"
   },
   "art-nouveau-ornamental": {
+   "kind": "render",
    "style": "Alphonse Mucha Masterwork",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Alphonse%20Mucha%20Masterwork.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Alphonse%20Mucha%20Masterwork.jpg"
+  },
+  "spray-paint-mural": {
+   "kind": "render",
+   "style": "Graffiti Painting",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Graffiti%20Painting.jpg"
+  },
+  "mosaic-tile-art": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_web.jpg",
+   "page": "https://clevelandart.org/art/1969.115",
+   "title": "Fragment of a Floor Mosaic: Adam and Eve",
+   "creator": "early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century",
+   "date": "late 400s–early 500s CE",
+   "medium": "marble and stone tesserae",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1969.115",
+   "id": "mosaic-tile-art",
+   "query": "mosaic",
+   "kind": "original",
+   "match": "原作",
+   "credit": "early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century，Fragment of a Floor Mosaic: Adam and Eve，late 400s–early 500s CE（The Cleveland Museum of Art，CC0）",
+   "local": "img/mosaic-tile-art.webp",
+   "bytes": 33318,
+   "src_bytes": 619643,
+   "w": 303,
+   "h": 400
   },
   "constructivist-propaganda-poster": {
+   "kind": "render",
    "style": "Soviet Propaganda Poster",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Soviet%20Propaganda%20Poster.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Soviet%20Propaganda%20Poster.jpg"
   },
   "isometric-room-render": {
+   "kind": "render",
    "style": "Isometric 3D Graphic",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Isometric%203D%20Graphic.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Isometric%203D%20Graphic.jpg"
   },
   "steampunk-victorian-industrial": {
+   "kind": "render",
    "style": "Steampunk",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Steampunk.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Steampunk.jpg"
   },
-  "ghibli-line-softness": {
+  "anime-background-painting": {
+   "kind": "render",
    "style": "Ghibli Style",
-   "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Ghibli%20Style.jpg",
-   "kind": "render"
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Ghibli%20Style.jpg"
+  },
+  "dry-layered-watercolor": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1939.267/1939.267_web.jpg",
+   "page": "https://clevelandart.org/art/1939.267",
+   "title": "A Rishi Stirring Up a Storm",
+   "creator": "John La Farge (American, 1835–1910)",
+   "date": "1897",
+   "medium": "watercolor and gouache over graphite",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1939.267",
+   "id": "dry-layered-watercolor",
+   "query": "watercolor figure study",
+   "kind": "original",
+   "match": "原作",
+   "credit": "John La Farge (American, 1835–1910)，A Rishi Stirring Up a Storm，1897（The Cleveland Museum of Art，CC0）",
+   "local": "img/dry-layered-watercolor.webp",
+   "bytes": 11982,
+   "src_bytes": 218101,
+   "w": 400,
+   "h": 275
   },
   "anime-watercolor-bloom": {
+   "kind": "render",
    "style": "Watercolor Anime Illustration",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Watercolor%20Anime%20Illustration.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Watercolor%20Anime%20Illustration.jpg"
   },
   "anime-marker-render": {
+   "kind": "render",
    "style": "Traditional Marker Illustration",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Traditional%20Marker%20Illustration.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Traditional%20Marker%20Illustration.jpg"
   },
   "hazard-striped-mecha": {
+   "kind": "render",
    "style": "Mecha Anime Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Mecha%20Anime%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Mecha%20Anime%20Style.jpg"
   },
   "theatrical-high-detail": {
+   "kind": "render",
    "style": "Cinematic Anime",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cinematic%20Anime.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cinematic%20Anime.jpg"
   },
   "cinematic-matte-painting": {
+   "kind": "render",
    "style": "Atmospheric Matte Painting",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Atmospheric%20Matte%20Painting.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Atmospheric%20Matte%20Painting.jpg"
   },
   "monochrome-manga-screentone": {
+   "kind": "render",
    "style": "Manga Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Manga%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Manga%20Style.jpg"
   },
   "bold-comic-book": {
+   "kind": "render",
    "style": "Bold Contour Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bold%20Contour%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bold%20Contour%20Style.jpg"
   },
   "graphic-novel-realism": {
+   "kind": "render",
    "style": "Graphic Novel",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Graphic%20Novel.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Graphic%20Novel.jpg"
   },
   "webtoon-soft-render": {
+   "kind": "render",
    "style": "Manhwa Ultradetailed Art",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Manhwa%20Ultradetailed%20Art.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Manhwa%20Ultradetailed%20Art.jpg"
   },
   "ligne-claire-comic": {
+   "kind": "render",
    "style": "Bande Dessinée (Hergé/Goscinny Tradition)",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bande%20Dessin%C3%A9e%20%28Herg%C3%A9Goscinny%20Tradition%29.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Bande%20Dessin%C3%A9e%20%28Herg%C3%A9Goscinny%20Tradition%29.jpg"
   },
   "halftone-pop-comic": {
+   "kind": "render",
    "style": "Variable-Size Ben-Day Dots Illustration",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Variable-Size%20Ben-Day%20Dots%20Illustration.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Variable-Size%20Ben-Day%20Dots%20Illustration.jpg"
   },
   "rubberhose-vintage-cartoon": {
+   "kind": "render",
    "style": "Rubber Hose Cartoon",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Rubber%20Hose%20Cartoon.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Rubber%20Hose%20Cartoon.jpg"
   },
   "thick-outline-cartoon": {
+   "kind": "render",
    "style": "Cartoon Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cartoon%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cartoon%20Style.jpg"
   },
   "stylized-3d-cartoon": {
+   "kind": "render",
    "style": "Pixar  Animation",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Pixar%20%20Animation.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Pixar%20%20Animation.jpg"
   },
   "high-key-studio-photography": {
+   "kind": "render",
    "style": "High-Key Lighting Photography",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/High-Key%20Lighting%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/High-Key%20Lighting%20Photography.jpg"
   },
   "low-key-studio-photography": {
+   "kind": "render",
    "style": "Low-Key Photography",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Low-Key%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Low-Key%20Photography.jpg"
   },
   "documentary-photojournalism-art": {
+   "kind": "render",
    "style": "Black And White Documentary",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Black%20And%20White%20Documentary.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Black%20And%20White%20Documentary.jpg"
   },
   "underwater-photography": {
+   "kind": "render",
    "style": "Underwater Photography",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Underwater%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Underwater%20Photography.jpg"
   },
   "fashion-editorial-photography": {
+   "kind": "render",
    "style": "Editorial Photography",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Editorial%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Editorial%20Photography.jpg"
   },
   "motion-blur-action-art": {
+   "kind": "render",
    "style": "Motion Blur Photography",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Motion%20Blur%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Motion%20Blur%20Photography.jpg"
   },
   "astrophotography-night-sky": {
+   "kind": "render",
    "style": "Night Photography",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Night%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Night%20Photography.jpg"
   },
   "hdr-exposure-art": {
+   "kind": "render",
    "style": "HDR Photography",
    "match": "同风格",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/HDR%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/HDR%20Photography.jpg"
   },
   "vaporwave-retrowave": {
+   "kind": "render",
    "style": "Hyper Synthwave",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Hyper%20Synthwave.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Hyper%20Synthwave.jpg"
   },
   "cyberpunk-neon-noir": {
+   "kind": "render",
    "style": "Neon Photography",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Neon%20Photography.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Neon%20Photography.jpg"
+  },
+  "graphite-pencil-sketch": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1986.18/1986.18_web.jpg",
+   "page": "https://clevelandart.org/art/1986.18",
+   "title": "Study for \"The Hireling Shepherd\"",
+   "creator": "William Holman Hunt (British, 1827–1910)",
+   "date": "1851",
+   "medium": "graphite",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1986.18",
+   "id": "graphite-pencil-sketch",
+   "query": "pencil drawing study",
+   "kind": "original",
+   "match": "原作",
+   "credit": "William Holman Hunt (British, 1827–1910)，Study for \"The Hireling Shepherd\"，1851（The Cleveland Museum of Art，CC0）",
+   "local": "img/graphite-pencil-sketch.webp",
+   "bytes": 5530,
+   "src_bytes": 673316,
+   "w": 400,
+   "h": 252
+  },
+  "soft-pastel-drawing": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1978.54/1978.54_web.jpg",
+   "page": "https://clevelandart.org/art/1978.54",
+   "title": "François Tronchin",
+   "creator": "Jean-Etienne Liotard (Swiss, 1702–1789)",
+   "date": "1757",
+   "medium": "pastel on parchment",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1978.54",
+   "id": "soft-pastel-drawing",
+   "query": "pastel drawing portrait",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Jean-Etienne Liotard (Swiss, 1702–1789)，François Tronchin，1757（The Cleveland Museum of Art，CC0）",
+   "local": "img/soft-pastel-drawing.webp",
+   "bytes": 9048,
+   "src_bytes": 641866,
+   "w": 400,
+   "h": 332
+  },
+  "uniform-line-doodle-print": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1961.38.a/1961.38.a_web.jpg",
+   "page": "https://clevelandart.org/art/1961.38.a",
+   "title": "Navicella (recto)",
+   "creator": "Parri Spinelli (Italian, 1387–c. 1453)",
+   "date": "c. 1410s",
+   "medium": "pen and brown ink (iron gall)",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1961.38.a",
+   "id": "uniform-line-doodle-print",
+   "query": "accession:1961.38.a",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Parri Spinelli (Italian, 1387–c. 1453)，Navicella (recto)，c. 1410s（The Cleveland Museum of Art，CC0）",
+   "local": "img/uniform-line-doodle-print.webp",
+   "bytes": 19446,
+   "src_bytes": 967820,
+   "w": 400,
+   "h": 296
+  },
+  "ink-on-paper-print": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg",
+   "page": "https://clevelandart.org/art/1925.1188",
+   "title": "Venus and Cupid in a Chariot",
+   "creator": "Guercino (Italian, 1591–1666)",
+   "date": "1615–17",
+   "medium": "Pen and brown ink and brush and brown wash over red chalk",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1925.1188",
+   "id": "ink-on-paper-print",
+   "query": "pen and ink drawing",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Guercino (Italian, 1591–1666)，Venus and Cupid in a Chariot，1615–17（The Cleveland Museum of Art，CC0）",
+   "local": "img/ink-on-paper-print.webp",
+   "bytes": 7688,
+   "src_bytes": 186366,
+   "w": 400,
+   "h": 262
+  },
+  "crosshatch-ink-print": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1924.514/1924.514_web.jpg",
+   "page": "https://clevelandart.org/art/1924.514",
+   "title": "Virgin and Child with the Infant Saint John",
+   "creator": "Cristofano Robetta (Italian, 1462–1534)",
+   "date": "1500–1520",
+   "medium": "engraving",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1924.514",
+   "id": "crosshatch-ink-print",
+   "query": "crosshatch engraving",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Cristofano Robetta (Italian, 1462–1534)，Virgin and Child with the Infant Saint John，1500–1520（The Cleveland Museum of Art，CC0）",
+   "local": "img/crosshatch-ink-print.webp",
+   "bytes": 18498,
+   "src_bytes": 277283,
+   "w": 298,
+   "h": 400
+  },
+  "blueprint-technical-print": {
+   "source": "cma",
+   "remote": "https://openaccess-cdn.clevelandart.org/1924.587/1924.587_web.jpg",
+   "page": "https://clevelandart.org/art/1924.587",
+   "title": "Design for a Chalice (recto) Architectural Plan (verso)",
+   "creator": "Luzio Romano (Italian, active 1528–75)",
+   "date": "mid-1500s",
+   "medium": "pen and brown ink and brush and brown wash over black chalk",
+   "license": "CC0",
+   "holding": "The Cleveland Museum of Art",
+   "accession": "1924.587",
+   "id": "blueprint-technical-print",
+   "query": "accession:1924.587",
+   "kind": "original",
+   "match": "原作",
+   "credit": "Luzio Romano (Italian, active 1528–75)，Design for a Chalice (recto) Architectural Plan (verso)，mid-1500s（The Cleveland Museum of Art，CC0）",
+   "local": "img/blueprint-technical-print.webp",
+   "bytes": 4768,
+   "src_bytes": 223046,
+   "w": 400,
+   "h": 312
   },
   "crayon-children-illustration": {
+   "kind": "render",
    "style": "Children's Book Drawing",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Childrens%20Book%20Drawing.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Childrens%20Book%20Drawing.jpg"
   },
   "memphis-pattern-illustration": {
+   "kind": "render",
    "style": "Playful Retro Pop",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Playful%20Retro%20Pop.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Playful%20Retro%20Pop.jpg"
   },
   "felt-stop-motion-scene": {
+   "kind": "render",
    "style": "Coraline Stop-Motion Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Coraline%20Stop-Motion%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Coraline%20Stop-Motion%20Style.jpg"
   },
   "clay-texture-stop-motion-rendering": {
+   "kind": "render",
    "style": "Claymation",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Claymation.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Claymation.jpg"
   },
   "surreal-collage-painting": {
+   "kind": "render",
    "style": "Salvador Dalí Style",
    "match": "近似参考",
-   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Salvador%20Dal%C3%AD%20Style.jpg",
-   "kind": "render"
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Salvador%20Dal%C3%AD%20Style.jpg"
+  },
+  "frutiger-aero-aesthetic": {
+   "kind": "render",
+   "style": "Frutiger Aero",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Frutiger%20Aero.jpg"
+  },
+  "quilled-paper-filigree": {
+   "kind": "render",
+   "style": "Quilling",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Quilling.jpg"
+  },
+  "geometric-origami-art": {
+   "kind": "render",
+   "style": "Origami",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Origami.jpg"
+  },
+  "tessellation-pattern-art": {
+   "kind": "render",
+   "style": "Tessellation-Based Illustration",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Tessellation-Based%20Illustration.jpg"
+  },
+  "topographic-contour-lines": {
+   "kind": "render",
+   "style": "Topographic Linework Illustration",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Topographic%20Linework%20Illustration.jpg"
+  },
+  "negative-space-illustration": {
+   "kind": "render",
+   "style": "Negative Space Focused Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Negative%20Space%20Focused%20Illustration.jpg"
+  },
+  "cctv-surveillance-still": {
+   "kind": "render",
+   "style": "Surveillance Camera Photo",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Surveillance%20Camera%20Photo.jpg"
+  },
+  "kodachrome-film-look": {
+   "kind": "render",
+   "style": "Kodachrome",
+   "match": "同风格",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Kodachrome.jpg"
+  },
+  "blacklight-uv-poster": {
+   "kind": "render",
+   "style": "Blacklight Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Blacklight%20Style.jpg"
+  },
+  "x-ray-radiograph": {
+   "kind": "render",
+   "style": "X-Ray Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/X-Ray%20Style.jpg"
+  },
+  "kintsugi-repair-art": {
+   "kind": "render",
+   "style": "Kintsugi-Inspired Digital Art",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Kintsugi-Inspired%20Digital%20Art.jpg"
+  },
+  "shojo-manga-illustration": {
+   "kind": "render",
+   "style": "Classic Shojo Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Classic%20Shojo%20Illustration.jpg"
+  },
+  "psychedelic-poster-art": {
+   "kind": "render",
+   "style": "Psychedelia Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Psychedelia%20Style.jpg"
+  },
+  "editorial-concept-illustration": {
+   "kind": "render",
+   "style": "Editorial Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Editorial%20Illustration.jpg"
+  },
+  "victorian-gothic-painting": {
+   "kind": "render",
+   "style": "Contemporary Gothic Art",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Contemporary%20Gothic%20Art.jpg"
+  },
+  "digital-palette-knife-painting": {
+   "kind": "render",
+   "style": "Impasto",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Impasto.jpg"
+  },
+  "airbrush-digital-painting": {
+   "kind": "render",
+   "style": "Airbrush Fantasy",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Airbrush%20Fantasy.jpg"
+  },
+  "hard-band-cel-rendering": {
+   "kind": "render",
+   "style": "Western Cel-Shaded Illustration",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Western%20Cel-Shaded%20Illustration.jpg"
+  },
+  "guofeng-semi-real-cg": {
+   "kind": "render",
+   "style": "Glossy Semi-Realistic",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Glossy%20Semi-Realistic.jpg"
+  },
+  "pop-art-screenprint": {
+   "kind": "render",
+   "style": "Andy Warhol Style",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Andy%20Warhol%20Style.jpg"
+  },
+  "blueprint-line-concept-painting": {
+   "kind": "render",
+   "style": "Technical Drawing",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Technical%20Drawing.jpg"
+  },
+  "vector-line-icon-illustration": {
+   "kind": "render",
+   "style": "Vector Art",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Vector%20Art.jpg"
+  },
+  "neon-particle-urban-art": {
+   "kind": "render",
+   "style": "Cyberpunk Photography",
+   "match": "近似参考",
+   "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Cyberpunk%20Photography.jpg"
   },
   "tilt-shift-miniature-photography": {
    "style": "File:Tilt shift at sea (3494224131).jpg",
@@ -456,28 +1052,6 @@
    "w": 101,
    "h": 400
   },
-  "blueprint-technical-print": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1924.587/1924.587_web.jpg",
-   "page": "https://clevelandart.org/art/1924.587",
-   "title": "Design for a Chalice (recto) Architectural Plan (verso)",
-   "creator": "Luzio Romano (Italian, active 1528–75)",
-   "date": "mid-1500s",
-   "medium": "pen and brown ink and brush and brown wash over black chalk",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1924.587",
-   "id": "blueprint-technical-print",
-   "query": "accession:1924.587",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Luzio Romano (Italian, active 1528–75)，Design for a Chalice (recto) Architectural Plan (verso)，mid-1500s（The Cleveland Museum of Art，CC0）",
-   "local": "img/blueprint-technical-print.webp",
-   "bytes": 4768,
-   "src_bytes": 223046,
-   "w": 400,
-   "h": 312
-  },
   "botanical-dreamscape-painting": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/2020.133/2020.133_web.jpg",
@@ -566,50 +1140,6 @@
    "w": 222,
    "h": 400
   },
-  "charcoal-tonal-drawing": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/2020.63/2020.63_web.jpg",
-   "page": "https://clevelandart.org/art/2020.63",
-   "title": "Quasimodo",
-   "creator": "Odilon Redon (French, 1840–1916)",
-   "date": "c. 1875–80",
-   "medium": "charcoal with fabricated black chalk and touches of white and gray gouache on gray wove paper",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "2020.63",
-   "id": "charcoal-tonal-drawing",
-   "query": "charcoal drawing",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Odilon Redon (French, 1840–1916)，Quasimodo，c. 1875–80（The Cleveland Museum of Art，CC0）",
-   "local": "img/charcoal-tonal-drawing.webp",
-   "bytes": 12020,
-   "src_bytes": 355487,
-   "w": 359,
-   "h": 400
-  },
-  "chinese-ink-freehand": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1955.36/1955.36_web.jpg",
-   "page": "https://clevelandart.org/art/1955.36",
-   "title": "Landscape after Guo Zhongshu",
-   "creator": "Bada Shanren (Chinese, 1626–1705)",
-   "date": "c. 1680–1705",
-   "medium": "Hanging scroll; ink on paper",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1955.36",
-   "id": "chinese-ink-freehand",
-   "query": "chinese ink landscape",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Bada Shanren (Chinese, 1626–1705)，Landscape after Guo Zhongshu，c. 1680–1705（The Cleveland Museum of Art，CC0）",
-   "local": "img/chinese-ink-freehand.webp",
-   "bytes": 8626,
-   "src_bytes": 276175,
-   "w": 173,
-   "h": 400
-  },
   "cloisonne-enamel-craft": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/1939.364/1939.364_web.jpg",
@@ -676,50 +1206,6 @@
    "w": 271,
    "h": 400
   },
-  "crosshatch-ink-print": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1924.514/1924.514_web.jpg",
-   "page": "https://clevelandart.org/art/1924.514",
-   "title": "Virgin and Child with the Infant Saint John",
-   "creator": "Cristofano Robetta (Italian, 1462–1534)",
-   "date": "1500–1520",
-   "medium": "engraving",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1924.514",
-   "id": "crosshatch-ink-print",
-   "query": "crosshatch engraving",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Cristofano Robetta (Italian, 1462–1534)，Virgin and Child with the Infant Saint John，1500–1520（The Cleveland Museum of Art，CC0）",
-   "local": "img/crosshatch-ink-print.webp",
-   "bytes": 18498,
-   "src_bytes": 277283,
-   "w": 298,
-   "h": 400
-  },
-  "cubist-fragmentation": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/2006.139/2006.139_web.jpg",
-   "page": "https://clevelandart.org/art/2006.139",
-   "title": "Night Café",
-   "creator": "Louis Marcoussis (French, born Poland, 1883–1941)",
-   "date": "c. 1923",
-   "medium": "oil on canvas",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "2006.139",
-   "id": "cubist-fragmentation",
-   "query": "cubist painting",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Louis Marcoussis (French, born Poland, 1883–1941)，Night Café，c. 1923（The Cleveland Museum of Art，CC0）",
-   "local": "img/cubist-fragmentation.webp",
-   "bytes": 17956,
-   "src_bytes": 817414,
-   "w": 400,
-   "h": 318
-  },
   "cyanotype-blueprint-art": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/1995.26/1995.26_web.jpg",
@@ -763,28 +1249,6 @@
    "src_bytes": 328165,
    "w": 334,
    "h": 400
-  },
-  "dry-layered-watercolor": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1939.267/1939.267_web.jpg",
-   "page": "https://clevelandart.org/art/1939.267",
-   "title": "A Rishi Stirring Up a Storm",
-   "creator": "John La Farge (American, 1835–1910)",
-   "date": "1897",
-   "medium": "watercolor and gouache over graphite",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1939.267",
-   "id": "dry-layered-watercolor",
-   "query": "watercolor figure study",
-   "kind": "original",
-   "match": "原作",
-   "credit": "John La Farge (American, 1835–1910)，A Rishi Stirring Up a Storm，1897（The Cleveland Museum of Art，CC0）",
-   "local": "img/dry-layered-watercolor.webp",
-   "bytes": 11982,
-   "src_bytes": 218101,
-   "w": 400,
-   "h": 275
   },
   "east-asian-ink-wash-painting": {
    "source": "cma",
@@ -851,28 +1315,6 @@
    "src_bytes": 395180,
    "w": 400,
    "h": 389
-  },
-  "etching-intaglio": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1998.69/1998.69_web.jpg",
-   "page": "https://clevelandart.org/art/1998.69",
-   "title": "Fear",
-   "creator": "Odilon Redon (French, 1840–1916)",
-   "date": "1866",
-   "medium": "etching",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1998.69",
-   "id": "etching-intaglio",
-   "query": "etching",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Odilon Redon (French, 1840–1916)，Fear，1866（The Cleveland Museum of Art，CC0）",
-   "local": "img/etching-intaglio.webp",
-   "bytes": 10348,
-   "src_bytes": 807676,
-   "w": 400,
-   "h": 248
   },
   "expressive-brushstroke-painting": {
    "source": "cma",
@@ -1094,28 +1536,6 @@
    "w": 286,
    "h": 400
   },
-  "graphite-pencil-sketch": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1986.18/1986.18_web.jpg",
-   "page": "https://clevelandart.org/art/1986.18",
-   "title": "Study for \"The Hireling Shepherd\"",
-   "creator": "William Holman Hunt (British, 1827–1910)",
-   "date": "1851",
-   "medium": "graphite",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1986.18",
-   "id": "graphite-pencil-sketch",
-   "query": "pencil drawing study",
-   "kind": "original",
-   "match": "原作",
-   "credit": "William Holman Hunt (British, 1827–1910)，Study for \"The Hireling Shepherd\"，1851（The Cleveland Museum of Art，CC0）",
-   "local": "img/graphite-pencil-sketch.webp",
-   "bytes": 5530,
-   "src_bytes": 673316,
-   "w": 400,
-   "h": 252
-  },
   "impasto-acrylic-painting": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/1977.42/1977.42_web.jpg",
@@ -1137,72 +1557,6 @@
    "src_bytes": 690771,
    "w": 400,
    "h": 288
-  },
-  "impasto-oil-technique": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_web.jpg",
-   "page": "https://clevelandart.org/art/1941.14",
-   "title": "Roses in a Vase",
-   "creator": "Pierre-Auguste Renoir (French, 1841–1919)",
-   "date": "c. 1890",
-   "medium": "oil on fabric",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1941.14",
-   "id": "impasto-oil-technique",
-   "query": "impasto oil",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Pierre-Auguste Renoir (French, 1841–1919)，Roses in a Vase，c. 1890（The Cleveland Museum of Art，CC0）",
-   "local": "img/impasto-oil-technique.webp",
-   "bytes": 9152,
-   "src_bytes": 251269,
-   "w": 400,
-   "h": 291
-  },
-  "impressionist-broken-color": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_web.jpg",
-   "page": "https://clevelandart.org/art/1951.356",
-   "title": "Edge of the Woods Near L'Hermitage, Pontoise",
-   "creator": "Camille Pissarro (French, 1830–1903)",
-   "date": "1879",
-   "medium": "oil on fabric",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1951.356",
-   "id": "impressionist-broken-color",
-   "query": "impressionist landscape",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Camille Pissarro (French, 1830–1903)，Edge of the Woods Near L'Hermitage, Pontoise，1879（The Cleveland Museum of Art，CC0）",
-   "local": "img/impressionist-broken-color.webp",
-   "bytes": 21696,
-   "src_bytes": 378308,
-   "w": 400,
-   "h": 307
-  },
-  "ink-on-paper-print": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg",
-   "page": "https://clevelandart.org/art/1925.1188",
-   "title": "Venus and Cupid in a Chariot",
-   "creator": "Guercino (Italian, 1591–1666)",
-   "date": "1615–17",
-   "medium": "Pen and brown ink and brush and brown wash over red chalk",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1925.1188",
-   "id": "ink-on-paper-print",
-   "query": "pen and ink drawing",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Guercino (Italian, 1591–1666)，Venus and Cupid in a Chariot，1615–17（The Cleveland Museum of Art，CC0）",
-   "local": "img/ink-on-paper-print.webp",
-   "bytes": 7688,
-   "src_bytes": 186366,
-   "w": 400,
-   "h": 262
   },
   "lacquer-painting": {
    "source": "cma",
@@ -1380,28 +1734,6 @@
    "w": 400,
    "h": 191
   },
-  "mixed-media-collage": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1963.1/1963.1_web.jpg",
-   "page": "https://clevelandart.org/art/1963.1",
-   "title": "Little Dance",
-   "creator": "Kurt Schwitters (German, 1887–1948)",
-   "date": "1920",
-   "medium": "collage",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1963.1",
-   "id": "mixed-media-collage",
-   "query": "collage",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Kurt Schwitters (German, 1887–1948)，Little Dance，1920（The Cleveland Museum of Art，CC0）",
-   "local": "img/mixed-media-collage.webp",
-   "bytes": 5942,
-   "src_bytes": 139016,
-   "w": 298,
-   "h": 400
-  },
   "monochrome-ink-wash-painting": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/1986.45/1986.45_web.jpg",
@@ -1423,50 +1755,6 @@
    "src_bytes": 81659,
    "w": 230,
    "h": 400
-  },
-  "mosaic-tile-art": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_web.jpg",
-   "page": "https://clevelandart.org/art/1969.115",
-   "title": "Fragment of a Floor Mosaic: Adam and Eve",
-   "creator": "early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century",
-   "date": "late 400s–early 500s CE",
-   "medium": "marble and stone tesserae",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1969.115",
-   "id": "mosaic-tile-art",
-   "query": "mosaic",
-   "kind": "original",
-   "match": "原作",
-   "credit": "early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century，Fragment of a Floor Mosaic: Adam and Eve，late 400s–early 500s CE（The Cleveland Museum of Art，CC0）",
-   "local": "img/mosaic-tile-art.webp",
-   "bytes": 33318,
-   "src_bytes": 619643,
-   "w": 303,
-   "h": 400
-  },
-  "neoclassical-academic": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_web.jpg",
-   "page": "https://clevelandart.org/art/1962.37",
-   "title": "Cupid and Psyche",
-   "creator": "Jacques-Louis David (French, 1748–1825)",
-   "date": "1817",
-   "medium": "oil on canvas",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1962.37",
-   "id": "neoclassical-academic",
-   "query": "neoclassical painting",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Jacques-Louis David (French, 1748–1825)，Cupid and Psyche，1817（The Cleveland Museum of Art，CC0）",
-   "local": "img/neoclassical-academic.webp",
-   "bytes": 11822,
-   "src_bytes": 698707,
-   "w": 400,
-   "h": 303
   },
   "oil-pastel-painting": {
    "source": "cma",
@@ -1688,28 +1976,6 @@
    "w": 267,
    "h": 400
   },
-  "soft-pastel-drawing": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1978.54/1978.54_web.jpg",
-   "page": "https://clevelandart.org/art/1978.54",
-   "title": "François Tronchin",
-   "creator": "Jean-Etienne Liotard (Swiss, 1702–1789)",
-   "date": "1757",
-   "medium": "pastel on parchment",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1978.54",
-   "id": "soft-pastel-drawing",
-   "query": "pastel drawing portrait",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Jean-Etienne Liotard (Swiss, 1702–1789)，François Tronchin，1757（The Cleveland Museum of Art，CC0）",
-   "local": "img/soft-pastel-drawing.webp",
-   "bytes": 9048,
-   "src_bytes": 641866,
-   "w": 400,
-   "h": 332
-  },
   "sparse-ink-calligraphy-painting": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/2003.354/2003.354_web.jpg",
@@ -1752,28 +2018,6 @@
    "bytes": 7704,
    "src_bytes": 373074,
    "w": 313,
-   "h": 400
-  },
-  "stained-glass-mosaic": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1919.1.2/1919.1.2_web.jpg",
-   "page": "https://clevelandart.org/art/1919.1.2",
-   "title": "Stained Glass Panel with Female Donor",
-   "creator": "France",
-   "date": "c. 1480",
-   "medium": "pot metal, white glass with silver stain ",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1919.1.2",
-   "id": "stained-glass-mosaic",
-   "query": "stained glass",
-   "kind": "original",
-   "match": "原作",
-   "credit": "France，Stained Glass Panel with Female Donor，c. 1480（The Cleveland Museum of Art，CC0）",
-   "local": "img/stained-glass-mosaic.webp",
-   "bytes": 10582,
-   "src_bytes": 79122,
-   "w": 177,
    "h": 400
   },
   "sumi-ink-splatter-painting": {
@@ -1908,50 +2152,6 @@
    "w": 400,
    "h": 227
   },
-  "ukiyo-e-woodblock": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1985.271/1985.271_web.jpg",
-   "page": "https://clevelandart.org/art/1985.271",
-   "title": "A Beauty",
-   "creator": "Gion Seitoku (Japanese, active late 1700s–early 1800s)",
-   "date": "early 1800s",
-   "medium": "hanging scroll; ink and color on paper",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1985.271",
-   "id": "ukiyo-e-woodblock",
-   "query": "ukiyo-e",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Gion Seitoku (Japanese, active late 1700s–early 1800s)，A Beauty，early 1800s（The Cleveland Museum of Art，CC0）",
-   "local": "img/ukiyo-e-woodblock.webp",
-   "bytes": 7730,
-   "src_bytes": 223808,
-   "w": 313,
-   "h": 400
-  },
-  "uniform-line-doodle-print": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1961.38.a/1961.38.a_web.jpg",
-   "page": "https://clevelandart.org/art/1961.38.a",
-   "title": "Navicella (recto)",
-   "creator": "Parri Spinelli (Italian, 1387–c. 1453)",
-   "date": "c. 1410s",
-   "medium": "pen and brown ink (iron gall)",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1961.38.a",
-   "id": "uniform-line-doodle-print",
-   "query": "accession:1961.38.a",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Parri Spinelli (Italian, 1387–c. 1453)，Navicella (recto)，c. 1410s（The Cleveland Museum of Art，CC0）",
-   "local": "img/uniform-line-doodle-print.webp",
-   "bytes": 19446,
-   "src_bytes": 967820,
-   "w": 400,
-   "h": 296
-  },
   "water-bloom-watercolor-painting": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/1940.1203/1940.1203_web.jpg",
@@ -2040,28 +2240,6 @@
    "w": 330,
    "h": 400
   },
-  "wet-on-wet-watercolor": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1958.30/1958.30_web.jpg",
-   "page": "https://clevelandart.org/art/1958.30",
-   "title": "Landscape with Wheelbarrow",
-   "creator": "Vincent van Gogh (Dutch, 1853–1890)",
-   "date": "1883",
-   "medium": "watercolor and opaque watercolor with black chalk on cream paper",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1958.30",
-   "id": "wet-on-wet-watercolor",
-   "query": "watercolor landscape",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Vincent van Gogh (Dutch, 1853–1890)，Landscape with Wheelbarrow，1883（The Cleveland Museum of Art，CC0）",
-   "local": "img/wet-on-wet-watercolor.webp",
-   "bytes": 9668,
-   "src_bytes": 816027,
-   "w": 400,
-   "h": 283
-  },
   "wood-carved-relief-art": {
    "source": "cma",
    "remote": "https://openaccess-cdn.clevelandart.org/1921.1144/1921.1144_web.jpg",
@@ -2126,28 +2304,6 @@
    "bytes": 20110,
    "src_bytes": 524412,
    "w": 283,
-   "h": 400
-  },
-  "woodcut-relief-print": {
-   "source": "cma",
-   "remote": "https://openaccess-cdn.clevelandart.org/1926.112/1926.112_web.jpg",
-   "page": "https://clevelandart.org/art/1926.112",
-   "title": "The Last Supper",
-   "creator": "Albrecht Dürer (German, 1471–1528)",
-   "date": "1510",
-   "medium": "woodcut",
-   "license": "CC0",
-   "holding": "The Cleveland Museum of Art",
-   "accession": "1926.112",
-   "id": "woodcut-relief-print",
-   "query": "accession:1926.112",
-   "kind": "original",
-   "match": "原作",
-   "credit": "Albrecht Dürer (German, 1471–1528)，The Last Supper，1510（The Cleveland Museum of Art，CC0）",
-   "local": "img/woodcut-relief-print.webp",
-   "bytes": 26396,
-   "src_bytes": 557919,
-   "w": 297,
    "h": 400
   },
   "arts-and-crafts-ornament": {
