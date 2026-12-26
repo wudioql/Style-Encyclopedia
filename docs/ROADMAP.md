@@ -29,8 +29,8 @@
 
 | 编号 | 内容 | 结果 |
 |---|---|---|
-| 所有者裁定（2026-12-26） | 自有样图取消任务测试：以条目文字与生成图内容逻辑一致为准（人像三风格差异可辨，所有者确认），试点 6 张为合格样例；放量按「文字最难区分优先」选条目 | 见《决策执行报告》§4 |
-| 决策执行（2026-12-26） | 用户批准续审六个决策点并全部按建议执行：P0-A 首条门禁（零结果上限 25%→15% + Top1/Top3 门禁，反向验证权重拍平后 Top1 90%→79% 破线）；P0-B 构建双向引用校验（补 `light-painting-trails` 档案）+ 色彩规则单实现；P0-D 移动端首条 699→266px 并断言化；P1-B 碎片降层（6 条入修饰、8 条折变体）+ 修饰去二次元化（35 条，构建门禁）；P1-C 别名治理（≥3 目标归零）；P1-D 新增 5 条（美柔汀/灰色单色画/夜视/X光/卫星影像）+ 故事板标签；P1-E 家族配额改证据制（2 家族豁免登记）；P1-A clio 扩映射 +28（23 目视新选 + 5 历史配对回填）与自有样图试点 6 张（未入图库）；P2-A MCP/dataset 冻结 experimental；P2-C 文档计数收敛与本表对账 | 见《决策执行报告-2026-12-26》；`build --check` warnings=0、138/138 用例、bench 首条门禁全绿 |
+| 所有者裁定（2026-12-26） | 不做图片生成：自有样图试点否决、试点图已移除；参考图只用真实来源（AGENTS「本站不生成图片」）。A 支补图只走 clio 映射与 PD 原作查询 | 见《决策执行报告》§4 |
+| 决策执行（2026-12-26） | 用户批准续审六个决策点并全部按建议执行：P0-A 首条门禁（零结果上限 25%→15% + Top1/Top3 门禁，反向验证权重拍平后 Top1 90%→79% 破线）；P0-B 构建双向引用校验（补 `light-painting-trails` 档案）+ 色彩规则单实现；P0-D 移动端首条 699→266px 并断言化；P1-B 碎片降层（6 条入修饰、8 条折变体）+ 修饰去二次元化（35 条，构建门禁）；P1-C 别名治理（≥3 目标归零）；P1-D 新增 5 条（美柔汀/灰色单色画/夜视/X光/卫星影像）+ 故事板标签；P1-E 家族配额改证据制（2 家族豁免登记）；P1-A clio 扩映射 +28（23 目视新选 + 5 历史配对回填）（自有样图试点后经所有者否决、图已移除，见上行）；P2-A MCP/dataset 冻结 experimental；P2-C 文档计数收敛与本表对账 | 见《决策执行报告-2026-12-26》；`build --check` warnings=0、138/138 用例、bench 首条门禁全绿 |
 | P0-1 ~ P0-3 | 顶栏偏移、家族吸顶（去掉 `.fam` 的 `overflow:hidden`）、搜索态收起与回顶 | 浏览器实测通过 |
 | P0-4 | 审计脚本转正进仓库（`tests/`）；冒烟测试与 CI | 冒烟测试本地通过；CI 尚未在 GitHub 实跑 |
 | P1-1 | 检索：分词 AND、同义词、复合词切分、自有字段优先、家族名回退、高亮、拼音可搜 | 「水彩 透明」11 条、「日系动画」10 条、「shuicai」7 条 |
@@ -66,8 +66,8 @@
 | 编号 | 缺口 | 证据（复现命令） | 下一步 |
 |---|---|---|---|
 | 覆盖 | 探针未命中（乐高已入库为积木玩具渲染）：琉璃、青绿山水、渐变网格、纸箱手工（候选新增，待确认）。浮世绘师、莫奈、梵高、沃霍尔、穆夏、Funko、tenebrism 已补别名（2026-12-25） | `coverage_probe.py` | 见下方「广度缺口」 |
-| 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 逐项分类：别名 / 新条目候选（需确认）/ 不收录（IP、人名单独） |
-| 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 已由 P0-A 首条相关率门禁替代（48 条人工标注）；外部清单 218 条未覆盖名的人工分类仍待做（一次约半天，之后按准入六问逐条裁决） |
+| 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 首遍分类已完成（2026-12-26，`docs/coverage_candidates.md` §6）：别名 138 · 新条目建议 7 · 修饰候选 3 · 不收录 71；确认后落别名批 + 立项新条目（≤15/轮） |
+| 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 已由 P0-A 首条相关率门禁替代（48 条人工标注）；外部清单 218 条未覆盖名首遍分类已完成（`docs/coverage_candidates.md` §6，2026-12-26），确认后落别名批并立项新条目 |
 | 覆盖·方法（已处置） | `criança` 与 `脏辫` 已从探针剔除（探针实现 88 词，2026-12-26 复测 88/88）；该手写探针已退役为历史附件，不再作覆盖门禁，覆盖改看首条相关率（P0-A，`tests/ref/top1_cases.json` 48 条）与外部清单人工分类 | `tests/coverage_probe.py`、`tests/bench_zero_result.py` | 无 |
 | 基准 | 搜索基准 138 条（2026-12-25 补齐 78，2026-12-26 执行轮 +10） | `tests/search_cases.json` | 后续新增条目时同步补用例 |
 | P1-3 余项 | 同族高重叠对 3 组（名称词元 Jaccard 0.5） | `audit_data.py` 第 10 节 | 人工复核，不机械合并 |
