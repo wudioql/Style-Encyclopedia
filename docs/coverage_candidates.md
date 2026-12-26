@@ -121,3 +121,276 @@
 | 情绪词（nocturnal、melancholic、uncanny…） | 未收 | 写进提示词只会让画面发糊（第 5 节） |
 
 新增条目均带中文观感、可直接复制的英文质感短语、中文别名与英文别名；搜索基准同步加 33 条用例（`tests/search_cases.json`，78 → 111 条，全部通过）。
+
+## 6. clio 未命中 218 名逐条分类（2026-12-26 第二遍）
+
+背景：`tests/independent_coverage.py` 显示 clio 414 名中 196 名已有词元覆盖、218 名未命中（token-missing）。本节逐条处置，口径为 §4 六项准入标准。分类结论：
+
+| 处置 | 名数 | 说明 |
+|---|---:|---|
+| 别名 | 138 | 人名/IP 指向最接近的现存条目（高 31 · 中 70 · 低 37 置信）；其中 3 名落点为拟新增条目，立项后才落数据 |
+| 新条目候选 | 6 | 另有 3 名（Junji Ito、Granblue Pin-Up、2020s Pin-Up）以别名形式指向 2 条拟新增条目；合计建议立项 7 条（见 6.1），在每轮 ≤15 条上限内 |
+| 修饰候选 | 3 | 光影 2（backlit、butterfly lighting）+ 构图 1（dutch angle，归组待定） |
+| 不收录 | 71 | fluff 堆叠、品牌/模型/checkpoint 名、拍摄类短语、出版商品牌、小众画师、§4 D 类历史派系 |
+
+统一规则（本遍执行）：① 人名/IP 只进别名，落点取「画面最接近的现存条目」；纯出版商/频道品牌（Marvel、DC、Nickelodeon 等）无单一画面，不收录。② 职业画师只有在名字本身常被当作风格提示词搜索时才进别名（如 Moebius、Loish、Artgerm），其余不收录，避免低价值别名噪声。③ 程度词堆叠（Hyper-Stylized、Absolute、Ultrarealistic+X 类）不收录。④ 图库来源名（条目已有图但词元不在条目字段内，如 Western Cel-Shaded、Ben-Day Dots）补别名，置信度高。
+
+### 6.1 新条目建议（7 条，六问判定，待所有者确认）
+
+| 拟新增条目 id | 覆盖外部名 | 建议级别 | 六问要点 |
+|---|---|---|---|
+| corporate-memphis-flat-illustration | Corporate Memphis | A 立项 | 粗扁平几何人物+有限配色，画面可辨；clio 及常见清单均有；与 memphis-pattern-illustration（80 年代波普拼贴图案）不重复 |
+| lowbrow-pop-surrealism | Lowbrow Style | A 立项 | 波普超现实怪诞幽默，画面可辨；与 psychedelic-poster-art、surreal-collage-painting 不重复 |
+| horror-manga-illustration | Junji Ito Style（别名落点） | A 立项 | 浓墨恐怖漫画，画面可辨、搜索需求明确；与 monochrome-manga-screentone（网点技法条目）类型不同（题材画风 vs 技法） |
+| vintage-pin-up-poster-illustration | Granblue Fantasy Pin-Up Style、2020s Pin-Up（别名落点）；Polished Ultrarealistic Anime Pin-Up 本身不收录 | A 立项 | 中世纪 pin-up 海报画面可辨；clio 内 3 名出现；name_en 可复制（vintage pin-up poster illustration） |
+| giallo-grindhouse-poster-illustration | Giallo Poster Art、Grindhouse Poster Illustration | A 立项 | 剥削电影手绘海报（浓艳拼贴+血红字），与迷幻/昭和海报不同源 |
+| cloisonnism-painting | Cloisonnism | B 待核 | 深色粗轮廓平涂如景泰蓝掐丝，画面可辨；第二清单需求待核 |
+| tattoo-flash-illustration | Vignette Tattoo Design (Flat Print Format) | B 待核 | 纹身闪光图画面明确；需求量待第二清单核 |
+
+### 6.2 修饰候选说明
+
+- `butterfly-lighting`（蝴蝶光）：正面顶光人像布光法，光影组，独立于现有轮廓光修饰。
+- `backlit-portrait-lighting`（逆光人像）：主体逆光剪影+轮廓，与 rim-light-volume（轮廓光体积）近邻但构图不同，建议单立修饰。
+- `dutch-angle`（荷兰角）：构图法；现有修饰只有光影/材质/复古三组，归组需拍板（并入光影组或不收），本遍仅登记。
+
+### 6.3 别名映射表（138 名：高置信 31 · 中 70 · 低 37）
+
+| 外部名 | 别名落点（条目 id） | 置信度 | 理由 |
+|---|---|---|---|
+
+| Akira Style | theatrical-high-detail | 中 | 影片级精细赛璐璐的代表 |
+| Akira Toriyama Style | comedy-exaggerated | 中 | 圆润搞笑系造型 |
+| Attack on Titan Style | grounded-seinen | 中 | 黑暗写实青年向 |
+| Chainsaw Man Style | modern-clean-flat | 中 | 现代TV清透作画 |
+| Jujutsu Kaisen Style | modern-clean-flat | 中 | 现代TV清透作画 |
+| Berserk Manga Style | grounded-seinen | 中 | 黑暗写实青年向墨线 |
+| Frieren Style | semi-painterly-air | 中 | 柔和半厚涂奇幻作画 |
+| Boichi Style | grounded-seinen | 低 | 高细节青年向墨线，泛落点 |
+| Granblue Fantasy Pin-Up Style | (新)vintage-pin-up-poster-illustration | 低 | IP名，落点为拟新增pin-up条目 |
+| Katsuya Terada Style | anime-ink-brush | 低 | 浓墨勾线+水彩，泛落点 |
+| Murata Hyperrealism | grounded-seinen | 中 | 高细节写实青年漫 |
+| Shindol Style | webtoon-soft-render | 低 | 韩式柔和半厚涂，泛落点 |
+| Solo Leveling Art | korean-webtoon-clean | 中 | 韩漫清透代表作 |
+| Yoshitaka Amano Style | semi-painterly-air | 中 | 梦幻半厚涂水彩感 |
+| Yoshitaka Amano Fine Art | semi-painterly-air | 中 | 同人名变体 |
+| Death Note Style | modern-clean-flat | 中 | 现代TV清透作画 |
+| JoJo's Bizarre Adventure Style | form-sculpted-anime | 中 | 雕塑感形体与夸张姿态 |
+| Sailor Moon Style | shojo-manga-illustration | 高 | 少女漫画代表 |
+| Junji Ito Style | (新)horror-manga-illustration | 中 | 恐怖漫画可独立成条 |
+| CLAMP Style | shojo-manga-illustration | 中 | 少女漫画代表团体 |
+| Naruto Style | cel-shaded-anime | 中 | TV赛璐璐代表 |
+| Yoshiyuki Sadamoto Style | retro-90s-anime | 中 | 90年代动画作画 |
+| Osamu Tezuka Style | cel-shaded-anime | 低 | 开创性漫画家，泛落点 |
+| Satoshi Urushihara Style | retro-90s-anime | 中 | 80-90年代科幻动画 |
+| Naoki Urasawa Style | grounded-seinen | 中 | 写实青年漫 |
+| Hiroyuki Okiura Style | theatrical-high-detail | 中 | 剧场版写实作画 |
+| Attack on Titan (WIT Studio) Style | grounded-seinen | 中 | 同IP分工作室变体 |
+| Attack on Titan (MAPPA) Style | grounded-seinen | 中 | 同IP分工作室变体 |
+| Gainax Style | retro-90s-anime | 低 | 工作室≈90年代动画风格 |
+| Invader Zim Style | thick-outline-cartoon | 低 | 棱角卡通泛落点 |
+| Rick and Morty Style | thick-outline-cartoon | 中 | 粗线扁平卡通 |
+| Simpsons Style | thick-outline-cartoon | 高 | 粗线美式卡通代表 |
+| South Park Style | layered-paper-cut | 高 | 纸片剪贴动画 |
+| Steven Universe Style | retro-cartoon-pastel | 中 | 扁平粉彩卡通 |
+| Adventure Time Style | retro-cartoon-pastel | 中 | 扁平粉彩卡通 |
+| Hanna-Barbera Style | rubberhose-vintage-cartoon | 中 | 复古电视卡通 |
+| Family Guy Style | thick-outline-cartoon | 中 | 粗线扁平卡通 |
+| Cyberpunk: Edgerunners Style | cel-shaded-anime | 中 | 霓虹赛璐璐动画 |
+| Bruce Timm Noir | hardboiled-ink-comic | 高 | 装饰艺术暗影硬派墨线 |
+| Toon Shader | toon-shaded-3d | 高 | 同义概念，词形差异 |
+| Tex Avery Style | rubberhose-vintage-cartoon | 中 | 复古影院卡通 |
+| Gravity Falls Style | thick-outline-cartoon | 中 | 粗线扁平卡通 |
+| Futurama Style | thick-outline-cartoon | 中 | 粗线扁平卡通 |
+| Peanuts Cartoon Style | ligne-claire-comic | 中 | Schulz式清线极简 |
+| Genndy Tartakovsky Style | thick-outline-cartoon | 中 | 几何棱角造型卡通 |
+| X-Men: The Animated Series Style | bold-comic-book | 低 | 90年代漫画风TV动画，泛落点 |
+| Dexter's Laboratory Style | thick-outline-cartoon | 中 | 粗线扁平卡通 |
+| Powerpuff Girls Style | thick-outline-cartoon | 中 | 粗线扁平卡通 |
+| Alex Ross Style | graphic-novel-realism | 高 | 照片写实绘画式漫画封面 |
+| American Comic Realism | graphic-novel-realism | 高 | 同义概念 |
+| Comic Européen Prestige | ligne-claire-comic | 中 | 欧式专辑漫画传统 |
+| American Pulp Illustration | vintage-comic-offset-print | 中 | 复古杂志印刷美术 |
+| Frank Miller Style | hardboiled-ink-comic | 高 | 黑白硬派墨线代表 |
+| Franco-Belgian Ultradetailed Comics | ligne-claire-comic | 低 | 法语专辑漫画传统，泛落点 |
+| Enki Bilal-Inspired Comic and Digital Painting | graphic-novel-realism | 低 | 绘画式图像小说，泛落点 |
+| Hellboy Style | bold-comic-book | 高 | Mignola式大黑平涂 |
+| Bande Dessinée (Hergé/Goscinny Tradition) | ligne-claire-comic | 高 | 该条目图库来源名 |
+| Milo Manara Style | ligne-claire-comic | 低 | 优雅墨线欧漫，泛落点 |
+| Moebius-Inspired Illustration | ligne-claire-comic | 中 | 法式清线传统源头 |
+| Vintage Comics | vintage-comic-offset-print | 高 | 同义泛称 |
+| Photorealistic Comic Ink-and-Paint Hybrid | graphic-novel-realism | 高 | 同义概念 |
+| Gris Grimly Style | dark-fantasy-digital | 中 | 哥特叙事插画 |
+| Tim Burton Style | dark-fantasy-digital | 低 | 哥特怪诞氛围，泛落点 |
+| Crayola Colored-Book Style | crayon-children-illustration | 高 | 蜡笔儿童绘本近义 |
+| Bookplate Illustration | art-nouveau-ornamental | 中 | 藏书票装饰传统 |
+| Poe-Inspired Illustration | victorian-gothic-painting | 低 | 哥特文学氛围，泛落点 |
+| Very Simplistic Doodle | uniform-line-doodle-print | 高 | 简笔涂鸦近义 |
+| Beatrix Potter Style | paper-grain-watercolor-painting | 中 | 柔和水彩绘本最接近落点 |
+| Beatrix Potter Style (2) | paper-grain-watercolor-painting | 中 | 同名重复 |
+| Pastel-Toned Cute Illustration (Western-Korean Hybrid) | chibi-kawaii-sticker | 低 | 粉彩可爱系，泛落点 |
+| Glen Keane Style | thick-outline-cartoon | 低 | 迪士尼手绘长片传统，泛落点 |
+| Western Cel-Shaded Illustration | hard-band-cel-rendering | 高 | 该条目图库来源名 |
+| Annie Leibovitz Portraiture | fashion-editorial-photography | 高 | 时尚编辑摄影代表 |
+| Hitchcockian Photo | low-key-studio-photography | 低 | 悬疑暗调棚拍近义，泛落点 |
+| Peter Lindbergh–inspired photography style | fashion-editorial-photography | 高 | 时尚编辑摄影代表 |
+| Hyper Synthwave | vaporwave-retrowave | 高 | 该条目图库来源名 |
+| Stranger Things-Inspired Art | vaporwave-retrowave | 低 | 80年代复古未来氛围，泛落点 |
+| Brett Weston Photography | architectural-photography | 中 | 锐利精确的黑白建筑摄影 |
+| John Wick-Inspired Neon Photography | cyberpunk-neon-noir | 中 | 霓虹夜景动作摄影氛围 |
+| Butcher Billy Style | pop-art-screenprint | 低 | 波普拼贴海报，泛落点 |
+| Minecraft Style | voxel-cube-rendering | 高 | 方块体素堆砌 |
+| LEGO Minifigure | interlocking-brick-toy-rendering | 中 | 积木玩具渲染 |
+| Wallace and Gromit Style | clay-texture-stop-motion-rendering | 高 | 黏土定格代表 |
+| Zelda Wind Waker Style | toon-shaded-3d | 高 | 卡通渲染3D |
+| Breath of the Wild Style | painterly-anime | 低 | 厚涂半写实开放世界，泛落点 |
+| Variable-Size Ben-Day Dots Illustration | halftone-pop-comic | 高 | 该条目图库来源名 |
+| Fortnite Style | stylized-3d-cartoon | 低 | 风格化塑料感3D游戏，泛落点 |
+| Coraline Stop-Motion Style | felt-stop-motion-scene | 高 | 该条目图库来源名 |
+| Kurzgesagt Style | flat-vector-illustration | 中 | 扁平矢量科普动画 |
+| Modern Super Mario (Nintendo) Style | stylized-3d-cartoon | 中 | 圆润风格化3D |
+| Star Wars: The Clone Wars Style | stylized-3d-cartoon | 中 | 风格化3D动画 |
+| 1960s Psychedelic Poster Art | psychedelic-poster-art | 高 | 迷幻海报近义 |
+| Alex Grey Style | psychedelic-poster-art | 中 | 迷幻视觉艺术 |
+| The Mitchells vs. The Machines animation Style | stylized-3d-cartoon | 中 | 混合媒材3D动画 |
+| Spider-Verse Style | halftone-pop-comic | 高 | Ben-Day网点印刷感 |
+| Jean-Gabriel Domergue Style | art-deco-decorative | 中 | 巴黎装饰海报画家 |
+| Overwatch Concept Art | stylized-3d-cartoon | 低 | 风格化3D键艺，泛落点 |
+| Playmobil | interlocking-brick-toy-rendering | 低 | 玩具人偶渲染泛落点 |
+| Camille Walala Style | memphis-pattern-illustration | 中 | 高饱和几何图案 |
+| C.F.A. Voysey illustration | art-nouveau-ornamental | 中 | 工艺美术花鸟图案 |
+| PS1 Screenshot | low-res-retro-3d-rendering | 高 | 低分辨率复古3D |
+| Animal Crossing Style | stylized-3d-cartoon | 低 | 柔和3D小世界，泛落点 |
+| Partial Wireframe 3D | glowing-wireframe-holographic-rendering | 高 | 概念已覆盖 |
+| Octopath Traveler HD-2D Style | hd2d-pixel-depth | 高 | HD-2D像素立体景深 |
+| Street Fighter IV Style | toon-shaded-3d | 中 | 卡通渲染3D格斗 |
+| Castlevania Concept Art | dark-fantasy-digital | 低 | 哥特游戏键艺泛落点 |
+| Sakimichan Style | semi-realistic-anime | 中 | 提示词圈高频半写实名 |
+| Scribble Fine Art | uniform-line-doodle-print | 低 | 松动涂 scribble 线条，泛落点 |
+| Gris Grimly-Inspired Hyperrealism | dark-fantasy-digital | 低 | 同画师变体 |
+| Artgerm Style | graphic-novel-realism | 中 | 封面写实数字绘画，提示词圈高频名 |
+| Bastien Lecouffe-Deharme Fantasy | dark-fantasy-digital | 低 | 黑暗奇幻绘画，泛落点 |
+| Bernie Wrightson Gothic | victorian-gothic-painting | 高 | 该条目图库来源名 |
+| Brassaï Night Photography | street-documentary-photography | 中 | 夜街纪实 |
+| Charlie Bowater Style | dark-fantasy-digital | 低 | 奇幻数字绘画，泛落点 |
+| Hades Style | digital-palette-knife-painting | 中 | 厚涂堆色游戏键艺 |
+| Robin Eley Style | digital-portrait-painting-realistic | 中 | 超写实肖像绘画 |
+| Splatterpunk Horror Illustration | dark-fantasy-digital | 低 | 恐怖插画泛落点 |
+| James Jean Style | graphic-novel-realism | 中 | 精细绘画式漫画 |
+| Kay Nielsen Style | art-nouveau-ornamental | 中 | 金色童话插画装饰传统 |
+| Loish Ultrarealism | semi-realistic-anime | 中 | 柔和半写实数字绘画高频名 |
+| J.C. Leyendecker Style | vintage-comic-offset-print | 低 | 20世纪杂志封面插画，现存条目中最接近落点（近似） |
+| Aleksi Briclot and Sparth-Inspired Art | cinematic-matte-painting | 中 | 科幻概念美术 |
+| Marvel Rivals Character Design (Painterly Comic Illustration) | graphic-novel-realism | 低 | 绘画式漫画键艺，泛落点 |
+| Ilya Kuvshinov Style | semi-realistic-anime | 中 | 半写实插画高频名 |
+| Tom Bagshaw-Inspired Digital Painting | dark-fantasy-digital | 中 | 哥特奇幻数字绘画 |
+| Agnes Cecile Style | paper-grain-watercolor-painting | 低 | 松动水彩肖像，泛落点 |
+| Alphonse Mucha Masterwork | art-nouveau-ornamental | 高 | 该条目图库来源名 |
+| Anato Finnstark Style | dark-fantasy-digital | 低 | 奇幻插画，泛落点 |
+| Ashley Wood Illustration | indie-comic-texture | 中 | 粗粝绘画式漫画 |
+| Bill Sienkiewicz Expressionism | indie-comic-texture | 中 | 表现主义绘画式漫画 |
+| Boris Vallejo Style | dark-fantasy-digital | 低 | 英雄奇幻油画；若pin-up条目立项可复核其落点 |
+| 2020s Pin-Up | (新)vintage-pin-up-poster-illustration | 中 | 复古pin-up海报拟新增条目 |
+| Hyperrealism | digital-portrait-painting-realistic | 中 | 通用词落最接近写实条目 |
+| Ultrarealism | digital-portrait-painting-realistic | 中 | 同上 |
+| Carne Griffiths Style | paper-grain-watercolor-painting | 低 | 墨水+水彩细密混合，泛落点 |
+| Salvador Dalí Style | surreal-collage-painting | 高 | 图库来源名；含重音符致词元未命中，补ascii别名 |
+| Norman Rockwell Style | vintage-comic-offset-print | 低 | 20世纪杂志插画，现存条目中最接近落点（近似） |
+| Modern Klimt-Inspired Flat Collage Art | art-nouveau-ornamental | 低 | 金饰扁平装饰，泛落点 |
+
+### 6.4 新条目候选（6 名 → 建议立项，见 6.1）
+
+| 外部名 | 拟新增条目 | 理由（六问要点见 6.1） |
+|---|---|---|
+
+| Corporate Memphis | (新条目)corporate-memphis-flat-illustration | 扁平企业矢量插画：粗形少细节、长着长肢的人物；画面可辨，两清单以上出现，不与孟菲斯图案（80年代波普拼贴）重复 |
+| Lowbrow Style | (新条目)lowbrow-pop-surrealism | 低俗艺术/波普超现实：怪诞幽默+街头pop元素，画面可辨，与迷幻海报拼合超现实均不重复 |
+| Vignette Tattoo Design (Flat Print Format) | (新条目B待核)tattoo-flash-illustration | 纹身闪光图画面明确可辨；需求量需第二清单核后定A/B |
+| Giallo Poster Art | (新条目)giallo-grindhouse-poster-illustration | 意大利剥削恐怖电影手绘海报：浓艳拼贴+血红标题字，画面可辨，与迷幻/昭和海报不重复 |
+| Grindhouse Poster Illustration | (新条目)giallo-grindhouse-poster-illustration | 同上合并条目（美式剥削电影海报同源） |
+| Cloisonnism | (新条目)cloisonnism-painting | 深色粗轮廓+平涂色块如景泰蓝掐丝，画面可辨；§2.4已列较值得，现有条目无覆盖 |
+
+### 6.5 修饰候选（3 名）
+
+| 外部名 | 拟新增修饰 | 理由 |
+|---|---|---|
+
+| Backlit Portraiture | (新修饰)backlit-portrait-lighting | 逆光人像光法，可辨认、独立于轮廓光 |
+| Butterfly Lighting | (新修饰)butterfly-lighting | 蝴蝶光人像布光法 |
+| Dutch Angle Photography | (新修饰)dutch-angle | 荷兰角构图法；现有三组（光影/材质/复古）无构图组，归组待定 |
+
+### 6.6 不收录（71 名）
+
+| 外部名 | 理由 |
+|---|---|
+
+| Atsushi Ohkubo Style | 个人画风依附具体作品，无单一落点 |
+| Euromanga Style | 欧漫/日漫混合标签，无可辨画面 |
+| MidJourney Niji-Inspired Digital Illustration | 模型名 |
+| Pony 2.5D Realism | checkpoint模型名 |
+| Pony/Illustrious Checkpoint Style | checkpoint模型名 |
+| Polished Ultrarealistic Anime Pin-Up | 程度词堆叠fluff |
+| Khyleri Style | 西方数字画师，无单一落点 |
+| Nickelodeon Animation Style | 频道品牌，跨数十年多风格 |
+| Comics Style | 泛词，概念已由美式漫画条目覆盖 |
+| Alternative Comics Style | 类别泛词 |
+| Amanda Conner Illustration | 职业画师，非高频风格提示词名 |
+| Bengal Illustration | 小众画师 |
+| Frank Cho Style | 职业画师名 |
+| Archie Comics Style | 出版商品牌 |
+| Mark Brooks / Manapul Style | 职业画师 |
+| Marvel Comics Style | 出版商品牌，无单一画面 |
+| Marvel Cover Art | 出版商品牌 |
+| Psychological Thriller Pulp Digital Painting | 题材+媒材堆叠fluff |
+| DC Comics Style | 出版商品牌 |
+| Zenescope Illustration | 出版商品牌 |
+| Ryan Benjamin Style | 职业画师 |
+| Travis Charest Style | 职业画师 |
+| Adi Granov Style | 职业画师 |
+| Joe Quesada Style | 职业画师 |
+| Hyperrealistic Colored-Pen Sketch | 程度词+媒材堆叠fluff |
+| Jarek Kubicki Style | 小众数字画师 |
+| Wojak/Meme-Sketch Style | meme角色，非画风 |
+| Boulet Graphic Illustration | 小众画师 |
+| Saul Steinbeck Art | 小众漫画家（名疑误Steinberg） |
+| Adobe Lightroom Masterpiece | 修图软件名+fluff |
+| Full Body Photo | 拍摄指令，非画风 |
+| GQ Photoshoot | 杂志品牌（§4 D类） |
+| Instagram Model Glamour Photography | 平台词+glam fluff，近selfie类 |
+| Photoshoot | 泛词 |
+| Playboy / Maxim-Style Photoshoot | 品牌名 |
+| Selfie Photo | §4 D类明示不收录 |
+| Streamer Glam Selfie Realism | selfie类堆叠 |
+| Supermodel Photoshoot | 拍摄泛词 |
+| LinkedIn Pro Portrait | 用途指令 |
+| Sitcom Still | §4 D类明示不收录 |
+| Vogue Magazine | §4 D类明示品牌 |
+| Ethereal Memorial Portrait Photography | fluff堆叠 |
+| Translucency-Focused Photography | fluff |
+| Cosplay Photography | §4 D类明示不收录 |
+| Outer Form Inner Imagery Interplay | AI提示词fluff |
+| Imperfections-Driven Photography | fluff |
+| Wes Anderson Photography | 导演名，特征在构图不在摄影媒介，无落点 |
+| Mexico Color Grading | 地域调色标签fluff |
+| Hyper-Stylized Illustration | 程度副词fluff |
+| Ornamental Patterns Hyperrealism Portrait | 堆叠fluff |
+| Cinematic Final Fantasy 3D Render | 特定IP+渲染泛词 |
+| Muppets Style | 布偶IP，非画风 |
+| Vignette-Framed Central Composition | 构图描述fluff |
+| Icon/Emoticon Vignette | fluff |
+| Unreal Engine | 引擎品牌名 |
+| Neon Halftone Retro-Thriller Illustration | 堆叠fluff |
+| The Sims Game Screenshot | 特定游戏截图 |
+| Dead or Alive Style | 格斗游戏IP，无独立画面 |
+| Absolute Painterly Style | 程度fluff |
+| ArtStation Masterpiece | 平台名+fluff |
+| Interplay of Shadow and Light | 明暗fluff，光影修饰已覆盖概念 |
+| Kekai Kotaki Style | 小众概念画师 |
+| Hyper-Stylized Digital Painting | 程度fluff |
+| RossDraws Style | 小众画师 |
+| Ismail Inceoglu Style | 小众画师 |
+| Melancholic Hyperrealism | 情绪+程度堆叠 |
+| MTG (Magic: The Gathering) Style | 卡牌品牌，内部画风万千 |
+| Adventure Illustration | 泛词无落点 |
+| Casey Baugh Style | 数字画师小众名 |
+| Ashcan School Style | 历史派系，§4 D类倾向不收录 |
+| Charles Tunnicliffe Style | 小众野生动物插画家 |
