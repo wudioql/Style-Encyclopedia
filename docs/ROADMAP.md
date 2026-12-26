@@ -14,11 +14,10 @@
 | 来源（条目） | 常识补全 163 · MegaStyle 筛选改写 110 · 项目补写 87 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
 | 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 88 / 88（100%） | `python3 tests/coverage_probe.py` |
-| 独立广度检查（clio 414 个风格名称，仅名称） | 181 / 414 按词元粗匹配（44%），其余需人工分类 | `python3 tests/independent_coverage.py` |
 | 搜索基准 | 170 / 170（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
 | 参考图 | 171 / 360 条有图：公有领域原作 94 · clio 渲染 73 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
 | 原作缓存体积 | `img/` 94 个 WebP（400px q72）共 1.1 MB，平均 12 KB/张 | `du -sh img` |
-| 搜索零结果率（332 条基准） | 当前 14%（英文 6% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 45%），门禁上限 15%；P0-1′ 之前为 36% |
+| 搜索零结果率（332 条基准） | 当前 8%（英文 5% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 17%，2026-12-26 终审复测），门禁上限 15%；P0-1′ 之前为 36% |
 | 首条相关率（57 条人工标注集，P0-A） | Top1 93%（53/57，门禁 ≥85%）· Top3 98%（56/57，门禁 ≥95%）；已知未命中：二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9）。泛词接受集按「条目中文名含查询词」口径扩收（厚涂/漫画，2026-12-26） |
 | 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `tests/independent_coverage.py` |
 | 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |

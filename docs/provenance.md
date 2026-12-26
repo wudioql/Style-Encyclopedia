@@ -81,7 +81,7 @@ Style Encyclopedia 的条目不是凭空列出的名称清单。它们来自一�
 
 为什么要复制进仓库：外链会失效（博物馆换 CDN、改路径），而这是一份要能用几年的离线单文件站点。为什么可以复制：这些作品本身已进入公有领域，馆方以 CC0 释放其数字化影像，复制与再分发不需要额外许可；代价是必须逐张记录来源，这由构建校验兜住。取舍见 `ROADMAP.md` 2026-12-26 决策行。
 
-**2. clio-style-preview 渲染图（`kind=render`，45 条）** —— 只外链。固定测试主体的渲染；样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
+**2. clio-style-preview 渲染图（`kind=render`，73 条）** —— 只外链。固定测试主体的渲染；样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
 
 **3. Wikimedia Commons 关键词首条（`kind=keyword`，4 条）** —— 只外链。`scripts/gallery_commons.py` 只取关键词搜索的第一条；逐张目视核对，与技法不符的整条去掉、不换用后面的结果（理由记入 `rejected_commons`）。许可仅限 CC0/公有领域/CC BY/CC BY-SA。
 
@@ -96,7 +96,7 @@ Style Encyclopedia 的条目不是凭空列出的名称清单。它们来自一�
 
 ## 7. 生产流程与脚本
 
-条目从候选池到入库存的完整链路（来源下载、切桶、显式路由、规格筛选、校验物化、合并与补充细则）见 [`production.md`](production.md)，配套脚本在 `scripts/` 下，可逐个复制运行。
+条目从候选池到入库存的完整链路（来源下载、切桶、显式路由、规格筛选、校验物化、合并与补充细则）见 [`production.md`](production.md)，配套脚本在 `research/` 下，可逐个复制运行（仍在用的图源脚本在 `scripts/`）。
 
 ## 8. 维护提示
 

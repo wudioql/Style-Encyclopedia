@@ -91,7 +91,7 @@ mcp/server.py                   MCP server（stdio，5 个工具，零依赖；e
 research/                       一次性生产链脚本存档（见 research/README.md）
 scripts/                        仍在用的图源脚本（fetch_style_images 等）
 data/bucket_map.json            桶名到家族的显式路由映射（生产用配置）
-index.html                      构建产物（单文件站点，GitHub Pages 可直接发布根目录）
+index.html                      构建产物（单文件站点，经 .github/workflows/pages.yml 以 Actions 发布到 GitHub Pages）
 data/taxonomy.json              分类骨架：大类 / 子类 / 家族 / 说明（计数由构建生成）
 data/styles.json                内容：条目、修饰、题材标签、变体档案
 tools/build.py                  校验、计数同步与页面生成（仅 Python 标准库）
@@ -115,7 +115,15 @@ LICENSE                         CC BY 4.0 许可证
 
 ## 发布到 GitHub Pages
 
-将仓库推送到 GitHub 后，在仓库 `Settings → Pages` 选择从默认分支根目录部署即可，站点入口为 `index.html`，无构建步骤。
+部署由 `.github/workflows/pages.yml`（Actions）完成：推送到 `main` 后重新生成 `index.html`，只把 `index.html + img/ + LICENSE` 打成站点 artifact 发布（不发布仓库根目录）。一次性前置条件：仓库 `Settings → Pages → Build and deployment → Source` 选择 **GitHub Actions**。
+
+本地等价模拟（在临时目录组装同样的发布内容，再起服务预览）：
+
+```bash
+python3 tools/build.py
+mkdir -p _site && cp index.html _site/ && cp -r img _site/ && cp LICENSE _site/ && touch _site/.nojekyll
+python3 -m http.server 8000 --directory _site
+```
 
 ## 参考图与许可
 

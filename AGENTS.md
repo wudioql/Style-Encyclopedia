@@ -6,7 +6,7 @@
 
 「画风百科」（Style Encyclopedia）是按分类钻取、快速定位画风并复制英文提示词去 AI 生成工具的检索站。素材基底来自 MegaStyle 候选，经筛选改写并辅以常识补全与项目补写（来源类别见 `docs/provenance.md`，`origin` 必须如实填写）。
 
-- 产出：`data/styles.json`（内容）+ `data/taxonomy.json`（分类）→ 单文件 `index.html`（数据内嵌；参考图仅外链，来源见 `data/gallery_map.json`）。
+- 产出：`data/styles.json`（内容）+ `data/taxonomy.json`（分类）→ 单文件 `index.html`（数据内嵌；参考图三类来源见 `data/gallery_map.json`，其中公有领域原作另有仓库缩略图兜底）。
 - 使用闭环：按大纲或搜索定位 → 看中文印象确认 → 复制英文风格名（或风格名 + 质感短语）→ 在用户自己的生成工具中使用。本站不生成图片，不替用户拼装题材内容。
 - 核心目标是**可定位、可确认、可复制、选择不过载**，而不是凑满数量或做复杂检索算法。
 - 虚拟创作（2D → 2.5D → 3D）是关注重点，精选深度可以更深；其余大类（摄影、传统、平面装饰）同样完整保留，不得因关注度差异删除或降格。
@@ -151,7 +151,7 @@ python3 research/materialize_specs.py
 - 提交前缀：`content:`（条目/分类数据）/ `fix:`（脚本或模板修复）/ `chore:`（文档与结构整理）。
 - 数据或模板变更必须与重新生成的 `index.html` 一起提交；只改数据不提交产物视为未完成。
 - 以下文件不入库：`__pycache__/`、`work_data/`（生产链下载的大文件与中间产物）、编辑器临时文件、本地预览日志（见 `.gitignore`）。
-- 发布：推送到 GitHub 后用根目录部署 GitHub Pages（见 `README.md`），无额外构建步骤。
+- 发布：推送到 GitHub 后由 `.github/workflows/pages.yml` 以 Actions artifact 部署 GitHub Pages（只发布 `index.html + img/ + LICENSE`，见 `README.md`）；一次性前置条件是 Settings → Pages → Source 选择 GitHub Actions。
 
 ## 10. AI 代理行为守则
 
@@ -165,7 +165,7 @@ python3 research/materialize_specs.py
 ## 11. 常见陷阱
 
 - 直接改 `index.html` → 下次构建被覆盖；手改 `taxonomy.json` 计数 → 构建重算覆盖（要改就改名称/归属/顺序）。
-- 新增条目只写进数据、没在分类文件登记家族 → 校验报错；先登记家族（≥4 条）再加条目。
+- 新增条目只写进数据、没在分类文件登记家族 → 校验报错；先登记家族（证据制：≥3 条可区分配方，恰好 3 条须登记豁免）再加条目。
 - 修饰/标签误升为条目（或反之）→ 分层混乱；升降池按 §7 流程确认并同步所在池。
 - 变体折叠忘记同步 `variant_archive` → 全文丢失；折叠必须同时留档案与宿主索引。
 - 校验失败时不要绕过校验改数据，先看错误信息修结构或字段。
