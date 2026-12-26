@@ -218,9 +218,136 @@ def validate_gallery(gallery, entry_ids, check_files=True):
     return errors
 
 
+DATASET = ROOT / "dataset"
+DATASET_STYLES = DATASET / "styles.json"
+DATASET_SCHEMA = DATASET / "schema.json"
+DATASET_PRESETS = DATASET / "presets.json"
+VERSION = "2026.12.26"
+
+LICENSE_BLOCK = {
+    "dataset": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "restricted_origin": "MegaStyle 筛选改写",
+    "restricted_note": "标记为该来源的记录共 125 项，源自 MegaStyle 数据集，官方许可仅限研究与教育用途，"
+                       "不得用于商业或生产用途；其余记录可商用（CC BY 4.0，需署名）。",
+    "attribution": "Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）",
+}
+
+STYLE_PROPS = {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "name_zh": {"type": "string", "minLength": 1},
+    "name_en": {"type": "string", "minLength": 1},
+    "impression_zh": {"type": "string", "minLength": 10},
+    "texture_phrase_en": {"type": "string", "minLength": 10},
+    "origin": {"enum": sorted(ORIGINS)},
+    "aliases": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "branch": {"enum": ["A", "B", "C", "D"]},
+    "family": {"type": "string", "minLength": 1},
+    "sub_id": {"type": "string"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "variants": {"type": "array", "items": {
+        "type": "object", "required": ["id", "name_zh"],
+        "properties": {"id": {"type": "string"}, "name_zh": {"type": "string"}, "name_en": {"type": "string"}},
+        "additionalProperties": False}},
+    "visual_zh": {"type": "object", "required": list(VISUAL_KEYS),
+                  "properties": {k: {"type": "string", "minLength": 1} for k in VISUAL_KEYS},
+                  "additionalProperties": False},
+}
+
+def build_schema():
+    """Hand-written JSON Schema for the published dataset (draft 2020-12)."""
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://github.com/lumenastrum/style-encyclopedia/dataset/schema.json",
+        "title": "Style Encyclopedia dataset",
+        "type": "object",
+        "required": ["name", "version", "license", "counts", "taxonomy", "styles", "modifiers", "content_tags"],
+        "additionalProperties": False,
+        "properties": {
+            "name": {"type": "string"},
+            "version": {"type": "string"},
+            "license": {"type": "object", "required": ["dataset", "restricted_origin", "attribution"],
+                        "properties": {"dataset": {"type": "string"}, "url": {"type": "string"},
+                                       "restricted_origin": {"type": "string"}, "restricted_note": {"type": "string"},
+                                       "attribution": {"type": "string"}}},
+            "by_branch": {"type": "object", "additionalProperties": {"type": "integer"}},
+            "counts": {"type": "object",
+                       "required": ["entries", "modifiers", "content_tags", "variant_aliases"],
+                       "properties": {k: {"type": "integer", "minimum": 0}
+                                      for k in ("entries", "modifiers", "content_tags", "variant_aliases", "variant_archive")}},
+            "taxonomy": {"type": "object", "required": ["branches"], "properties": {"branches": {"type": "array"}}},
+            "styles": {"type": "array", "items": {"$ref": "#/$defs/style"}},
+            "modifiers": {"type": "array", "items": {"$ref": "#/$defs/modifier"}},
+            "content_tags": {"type": "array", "items": {"$ref": "#/$defs/content_tag"}},
+        },
+        "$defs": {
+            "style": {"type": "object", "required": list(REQUIRED) + ["branch", "family", "aliases", "visual_zh"],
+                      "properties": STYLE_PROPS, "additionalProperties": True},
+            "modifier": {"type": "object", "required": ["id", "name_zh", "name_en", "impression_zh", "texture_phrase_en", "group"],
+                         "properties": {"id": {"type": "string"}, "name_zh": {"type": "string"},
+                                        "name_en": {"type": "string"}, "impression_zh": {"type": "string"},
+                                        "texture_phrase_en": {"type": "string"}, "group": {"type": "string"}},
+                         "additionalProperties": True},
+            "content_tag": {"type": "object", "required": ["id", "name_zh", "name_en", "group"],
+                            "properties": {"id": {"type": "string"}, "name_zh": {"type": "string"},
+                                           "name_en": {"type": "string"}, "group": {"type": "string"}},
+                            "additionalProperties": True},
+        },
+    }
+
+def build_presets(data):
+    """生成器可直接吃的预设：每条风格一段可复制短语 + 各平台的组装模板。
+
+    这里只给「短语 + 模板」，不给具体模型参数（步数、CFG、采样器在不同模型上差异太大，
+    编出来的数字会误导人）。模板里的 {} 由调用方替换。
+    """
+    styles = {}
+    for e in data.get("entries", []):
+        styles[e["id"]] = {
+            "name_zh": e["name_zh"], "name_en": e["name_en"], "family": e["family"], "branch": e["branch"],
+            "positive": f"{e['name_zh']}（{e['name_en']}）, {e['texture_phrase_en']}",
+            "phrase": e["texture_phrase_en"],
+            "aliases": e.get("aliases", []),
+            "tags": e.get("tags", []),
+        }
+    mods = {m["id"]: {"name_zh": m["name_zh"], "name_en": m["name_en"], "group": m.get("group"),
+                      "phrase": m["texture_phrase_en"]} for m in data.get("modifiers", [])}
+    return {
+        "version": VERSION,
+        "note": "只提供短语与模板，不含模型参数；不同模型对同一短语的反应差异很大，参数请自行标定。",
+        "templates": {
+            "generic": {"positive": "{subject}, {style}, {modifiers}", "negative": "low quality, blurry, watermark"},
+            "midjourney": {"positive": "{subject}, {style}, {modifiers} --style raw", "negative": "{subject}, {style}, {modifiers} --no low quality, watermark"},
+            "stable_diffusion": {"positive": "{subject}, {style}, {modifiers}", "negative": "{negative_extra}, lowres, bad anatomy, watermark"},
+            "comfyui": {"positive": "{subject}, {style}, {modifiers}", "negative": "lowres, watermark",
+                        "hint": "把 style 段接在正向提示词的末尾，权重 1.0；需要更强时用 (style:1.2)。"},
+        },
+        "styles": styles,
+        "modifiers": mods,
+    }
+
+def export_dataset(payload, data):
+    DATASET.mkdir(exist_ok=True)
+    ds = {
+        "name": "Style Encyclopedia · 画风百科",
+        "version": VERSION,
+        "license": LICENSE_BLOCK,
+        "counts": payload["meta"]["counts"],
+        "by_branch": payload["meta"]["by_branch"],
+        "taxonomy": payload["taxonomy"],
+        "styles": data.get("entries", []),
+        "modifiers": data.get("modifiers", []),
+        "content_tags": data.get("content_tags", []),
+    }
+    DATASET_STYLES.write_text(json.dumps(ds, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    DATASET_SCHEMA.write_text(json.dumps(build_schema(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    DATASET_PRESETS.write_text(json.dumps(build_presets(data), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return len(ds["styles"])
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--check", action="store_true", help="validate only; write nothing")
+    ap.add_argument("--export-only", action="store_true", help="rebuild dataset/ only (no index.html)")
     args = ap.parse_args(argv)
 
     data = load_json(STYLES)
@@ -280,8 +407,11 @@ def main(argv=None):
               f"images={gallery_counts} warnings={len(warnings)}")
         return 0
     TAXONOMY.write_text(json.dumps(fresh, ensure_ascii=False, indent=1), encoding="utf-8")
-    OUT.write_text(html, encoding="utf-8")
-    print(f"built index.html: {payload['meta']['counts']} by_branch={payload['meta']['by_branch']} warnings={len(warnings)}")
+    n_ds = export_dataset(payload, data)
+    if not args.export_only:
+        OUT.write_text(html, encoding="utf-8")
+        print(f"built index.html: {payload['meta']['counts']} by_branch={payload['meta']['by_branch']} warnings={len(warnings)}")
+    print(f"exported dataset/: styles={n_ds} schema + presets")
     return 0
 
 

@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Published dataset checks. Run from repo root: python3 tests/test_dataset.py
+
+Verifies dataset/styles.json matches data/styles.json (no drift), satisfies
+dataset/schema.json (skipped when jsonschema is not installed), carries the
+licence block, and that presets cover every style.
+"""
+import json, pathlib, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+fails = []
+
+
+def check(name, ok, detail=""):
+    print(("PASS " if ok else "FAIL ") + name + (f" :: {detail}" if detail and not ok else ""))
+    if not ok:
+        fails.append(name)
+
+
+def load(p):
+    return json.loads((ROOT / p).read_text(encoding="utf-8"))
+
+
+src, ds = load("data/styles.json"), load("dataset/styles.json")
+sch, pre = load("dataset/schema.json"), load("dataset/presets.json")
+
+check("dataset exported", bool(ds.get("styles")))
+check("styles match data/styles.json (no drift)", ds["styles"] == src["entries"],
+      f'{len(ds["styles"])} vs {len(src["entries"])}')
+check("modifiers + tags match", ds["modifiers"] == src["modifiers"] and ds["content_tags"] == src["content_tags"])
+check("counts match", ds["counts"]["entries"] == len(src["entries"]) and
+      ds["counts"]["modifiers"] == len(src["modifiers"]))
+check("licence block present", ds["license"]["dataset"] == "CC BY 4.0" and
+      ds["license"]["restricted_origin"] == "MegaStyle 筛选改写" and "125" in ds["license"]["restricted_note"])
+check("restricted records still flagged", sum(1 for s in ds["styles"] if s.get("origin") == "MegaStyle 筛选改写")
+      == sum(1 for s in src["entries"] if s.get("origin") == "MegaStyle 筛选改写"))
+check("presets cover every style", set(pre["styles"]) == {s["id"] for s in ds["styles"]},
+      f'{len(pre["styles"])} vs {len(ds["styles"])}')
+check("presets do not invent model parameters",
+      not any(k in json.dumps(pre["templates"]) for k in ("steps", "cfg", "sampler", "--v ", "--s ")))
+check("every preset has a copyable phrase", all(p["phrase"] and p["positive"] for p in pre["styles"].values()))
+
+try:
+    import jsonschema
+except ImportError:
+    print("SKIP schema validation (jsonschema not installed)")
+else:
+    errs = list(jsonschema.Draft202012Validator(sch).iter_errors(ds))
+    check("dataset validates against schema.json", not errs, "; ".join(e.message for e in errs[:3]))
+
+check("schema declares draft 2020-12", sch.get("$schema", "").endswith("2020-12/schema"))
+check("schema requires id/name/impression/texture on styles",
+      all(f in sch["$defs"]["style"]["required"] for f in
+          ("id", "name_zh", "name_en", "impression_zh", "texture_phrase_en")))
+
+print(f"\n{'FAILED' if fails else 'OK'}: {len(fails)} failing")
+sys.exit(1 if fails else 0)

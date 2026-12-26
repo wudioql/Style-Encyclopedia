@@ -20,13 +20,19 @@ jobs:
       - name: Rebuild and confirm index.html and taxonomy.json are committed in sync
         run: |
           python3 tools/build.py
-          git diff --exit-code -- index.html data/taxonomy.json
+          git diff --exit-code -- index.html data/taxonomy.json dataset/
       - name: Smoke tests (counts, docs, licence scope, inline JS)
         run: python3 tests/smoke.py
       - name: Data audit and coverage probe (report only)
         run: |
           python3 tests/audit_data.py
           python3 tests/coverage_probe.py
+      - name: Published dataset (schema, drift, licence, presets)
+        run: |
+          pip install jsonschema
+          python3 tests/test_dataset.py
+      - name: MCP server (stdio JSON-RPC, 5 tools)
+        run: python3 tests/test_mcp.py
 
   browser:
     runs-on: ubuntu-latest
