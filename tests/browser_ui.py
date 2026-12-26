@@ -126,6 +126,43 @@ with sync_playwright() as p:
     after = pg.locator("#dtree .dfam").count()
     check("sidebar per-level collapse hides families", after < before, f"{before}->{after}")
     pg.screenshot(path=os.path.join(SHOT, "v2_desktop_sidebar.png"))
+
+    # skills 审计批（2026-12-26）：焦点可见/减动效/键盘可达/URL 状态/搜索播报
+    css_all = pg.evaluate("[...document.querySelectorAll('style')].map(s=>s.textContent).join('')")
+    check("focus-visible CSS present", ":focus-visible" in css_all)
+    check("prefers-reduced-motion CSS present", "prefers-reduced-motion" in css_all)
+    check("skip link present", pg.locator("a.skiplink").count() == 1)
+    # 条目键盘切换：focus 保留 + aria-expanded 同步翻转（不重渲染路径）
+    pg.evaluate("document.querySelector('.erow .ename').focus()")
+    before = pg.evaluate("document.activeElement.getAttribute('aria-expanded')")
+    pg.keyboard.press("Enter"); pg.wait_for_timeout(150)
+    mid = pg.evaluate("[document.activeElement.getAttribute('aria-expanded'), document.activeElement.classList.contains('ename')]")
+    check("entry keyboard toggle flips aria-expanded, focus retained",
+          mid[0] != before and mid[1] is True, f"{before}->{mid[0]} focus_ename={mid[1]}")
+    pg.keyboard.press("Enter"); pg.wait_for_timeout(150)
+    # 大类标题键盘切换：重渲染后焦点回到新 h2
+    pg.evaluate("document.querySelector('.branchhead h2').focus()")
+    b_before = pg.evaluate("document.activeElement.getAttribute('aria-expanded')")
+    pg.keyboard.press("Enter"); pg.wait_for_timeout(250)
+    b_state = pg.evaluate("[document.activeElement.tagName, document.activeElement.getAttribute('aria-expanded')]")
+    check("branch head keyboard toggle flips aria-expanded, focus back on h2",
+          b_state[1] != b_before and b_state[0] == "H2", f"{b_before}->{b_state}")
+    pg.keyboard.press("Enter"); pg.wait_for_timeout(250)  # 还原展开状态
+    # 大纲箭头键盘切换：buildDrawer 重建后焦点回到同一箭头
+    pg.evaluate("document.querySelector(\"#dtree [data-side-toggle-branch='B']\").focus()")
+    pg.keyboard.press("Enter"); pg.wait_for_timeout(200)
+    check("drawer chevron keeps focus after rebuild",
+          pg.evaluate("document.activeElement.hasAttribute('data-side-toggle-branch')") is True)
+    pg.keyboard.press("Enter"); pg.wait_for_timeout(200)  # 还原
+    # 搜索词同步到 URL（可分享/刷新不丢）+ srCount 播报
+    pg.fill("#q", "shuicai"); pg.wait_for_timeout(500)
+    check("search query synced to ?q= URL", "q=shuicai" in pg.url, pg.url)
+    check("srCount announces result count",
+          pg.evaluate("document.getElementById('srCount').textContent").startswith("找到"), pg.evaluate("document.getElementById('srCount').textContent"))
+    pg.goto(URL + "?q=%E6%B0%B4%E5%BD%A9", wait_until="load"); pg.wait_for_timeout(400)
+    check("?q= deep link restores search", pg.input_value("#q") == "水彩", pg.input_value("#q"))
+    pg.fill("#q", ""); pg.wait_for_timeout(400)
+    check("clearing search removes ?q=", "q=" not in pg.url, pg.url)
     pg.close()
 
     # mobile 390px

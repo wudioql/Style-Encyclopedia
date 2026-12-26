@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f4ef">
 <meta name="description" content="画风百科：按分类钻取画风，看中文印象与视觉要素确认，一键复制英文提示词。单文件、离线可用，参考图可关闭。">
 <meta property="og:title" content="Style Encyclopedia · 画风百科">
 <meta property="og:description" content="按分类钻取画风、看中文印象确认、一键复制英文提示词的检索工具。离线可用。">
@@ -203,13 +204,42 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   .strip{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
 }
 @media(min-width:1024px){ .strip{display:none} } /* 桌面已有常驻大纲，chips 不再三层重复 */
+/* ===== skills 审计批（2026-12-26）：焦点可见 / 减动效 / 跳过链接 / 触摸与数字排版 ===== */
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#q:focus{border-color:var(--acc)}
+#q:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(15,118,110,.35)}
+#main:focus{outline:none}
+.ename{background:none;border:none;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.aliasline .aliasbtn{background:none;border:none;padding:0;font:inherit;color:var(--acc);cursor:pointer;text-decoration:underline dotted;text-underline-offset:2px}
+.varline .aliasbtn{background:none;border:none;padding:0;font:inherit;color:var(--acc);cursor:pointer;text-decoration:underline dotted;text-underline-offset:2px}
+.skiplink{position:fixed;top:-56px;left:12px;z-index:100;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;font-size:13px;text-decoration:none;transition:top .18s ease}
+.skiplink:focus{top:8px}
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.n,.cnt,.fc{font-variant-numeric:tabular-nums}
+.branchhead h2,.subhead h3{text-wrap:balance}
+[data-famkey],.branchhead,.subhead{scroll-margin-top:calc(var(--top) + var(--ctx) + 10px)}
+body{touch-action:manipulation;-webkit-tap-highlight-color:rgba(15,118,110,.14)}
+#sidebar{overscroll-behavior:contain}
+.chevsm{color:var(--sub)}
+:root{color-scheme:light}
+#topbar{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+.n,.subhead .cnt,.aliasline,.mini,.cbtn{font-size:12px}
+.varline{color:var(--sub);font-size:12px}
+.dchev{width:28px;height:28px}
+@media(pointer:coarse){.dchev{width:36px;height:36px}.cbtn{min-height:38px}.mini{min-height:34px}}
+@media(max-width:700px){#q{font-size:16px}.cbtn{min-height:40px}.mini{min-height:36px;padding:6px 12px}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;animation-iteration-count:1 !important}
+}
 </style></head><body>
 
+<a class="skiplink" href="#main">跳到主内容</a>
 <aside id="sidebar">
   <div class="shead"><b>大纲</b>
     <button class="mini" data-side="expand" title="展开大纲所有层级">展开</button>
     <button class="mini" data-side="collapse" title="收起大纲所有层级">收起</button>
-    <button class="mini" id="btnCloseSide" title="收起侧栏">✕</button>
+    <button class="mini" id="btnCloseSide" title="关闭大纲" aria-label="关闭大纲">✕</button>
   </div>
   <div id="dtree"></div>
   <div class="dhint">每一级左侧箭头可展开/收起该层；点名称直达正文并展开该家族。箭头带下划线状态与正文同步。桌面端侧栏常驻，移动端抽屉打开。</div>
@@ -218,10 +248,10 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 
 <div id="shell">
 <header id="topbar">
-  <button class="tbtn" id="btnOutline" title="显示/隐藏大纲"><span class="lt">☰ 大纲</span><span class="st">☰</span></button>
+  <button class="tbtn" id="btnOutline" title="显示或隐藏大纲" aria-label="显示或隐藏大纲" aria-expanded="true" aria-controls="sidebar"><span class="lt">☰ 大纲</span><span class="st">☰</span></button>
   <h1 class="ttl">Style Encyclopedia</h1>
-  <input id="q" type="search" placeholder="搜索后按大纲归组显示结果（按 / 快速搜索，支持多词，空格分隔）" aria-label="搜索画风">
-  <button class="tbtn" id="btnTop" title="回到大纲顶部"><span class="lt">↑ 顶部</span><span class="st">↑</span></button>
+  <input id="q" type="search" name="q" autocomplete="off" spellcheck="false" inputmode="search" placeholder="搜索画风，如：水墨、cel shading、shuicai…" aria-label="搜索画风">
+  <button class="tbtn" id="btnTop" title="回到大纲顶部" aria-label="回到顶部"><span class="lt">↑ 顶部</span><span class="st">↑</span></button>
 </header>
 
 <div id="contextbar">
@@ -229,14 +259,15 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   <span class="sp"></span>
   <button class="cbtn2" data-act="expandAll"><span class="lt">展开全部</span><span class="st">展开</span></button>
   <button class="cbtn2" data-act="collapseAll"><span class="lt">收起全部</span><span class="st">收起</span></button>
-  <label title="在条目详情里显示 clio-style-preview 图库的外链参考图（需联网，可关闭）"><input type="checkbox" id="shotToggle"><span class="lt">参考图</span><span class="st">🖼</span></label>
+  <label title="在条目详情里显示 clio-style-preview 图库的外链参考图（需联网，可关闭）"><input type="checkbox" id="shotToggle" aria-label="参考图"><span class="lt">参考图</span><span class="st">图</span></label>
 </div>
 
-<main id="main"></main>
+<main id="main" tabindex="-1"></main>
 </div>
 
 <div id="composer"><div class="lbl">组合提示词 · 基础风格 + 修饰（橙色=修饰）</div><div id="combo"></div>
 <button class="btn" id="copyCombo">复制组合</button><button class="btn" id="copyComboFull">复制含质感全文</button><button class="btn" id="clearCombo">清空</button></div>
+<div class="visually-hidden" role="status" aria-live="polite" id="srCount"></div>
 <div id="toast" role="status" aria-live="polite">已复制</div>
 
 <script>
@@ -456,28 +487,28 @@ function styleRow(e,inSearch){
   const tags=(e.tags||[]).map(t=>`<span class="etag">${esc(t)}</span>`).join("");
   const isOpen=openEntry===e.id;
   return `<div class="erow ${isOpen?"open":""}" data-entry="${esc(e.id)}">
-    <span class="chevsm">▸</span><span class="ename">${nm(e.name_zh)}</span>${tags}
-    <span class="een">${nm(e.name_en)}</span>
+    <span class="chevsm">▸</span><button type="button" class="ename" aria-expanded="${isOpen}">${nm(e.name_zh)}</button>${tags}
+    <span class="een" translate="no">${nm(e.name_en)}</span>
     <button class="cbtn" data-copy="${esc(e.name_en)}">复制</button></div>
   <div class="edetail ${isOpen?"open":""}" data-detail="${esc(e.id)}">
-    ${shotHtml(e)}<p class="imp">${esc(e.impression_zh)}</p>${vzHtml(e)}<p class="tex">${esc(e.texture_phrase_en)}</p>${e.origin?`<p class="aliasline">来源：${esc(e.origin)}${e.origin==="MegaStyle 筛选改写"?' <span class="lic">许可受限 · 仅研究与教育用途，商用前须剔除</span>':""}</p>`:""}
+    ${shotHtml(e)}<p class="imp">${esc(e.impression_zh)}</p>${vzHtml(e)}<p class="tex" translate="no">${esc(e.texture_phrase_en)}</p>${e.origin?`<p class="aliasline">来源：${esc(e.origin)}${e.origin==="MegaStyle 筛选改写"?' <span class="lic">许可受限 · 仅研究与教育用途，商用前须剔除</span>':""}</p>`:""}
     <button class="btn" data-copy="${esc(e.name_en)}">复制风格名</button>
     <button class="btn fav ${memo.fav.includes(e.id)?"picked":""}" data-fav="${esc(e.id)}">${memo.fav.includes(e.id)?"★ 已收藏":"☆ 收藏"}</button>
     <button class="btn" data-copy="${esc(e.name_en+", "+e.texture_phrase_en)}">复制完整提示</button>
     <button class="btn amber ${baseEntry&&baseEntry.id===e.id?"picked":""}" data-base="${esc(e.id)}">${baseEntry&&baseEntry.id===e.id?"✓ 已设为基础风格":"用它作基础 + 修饰"}</button>
-    ${(e.aliases&&e.aliases.length)?`<div class="aliasline">别名：${e.aliases.map(a=>`<span data-alias="${esc(a)}">${esc(a)}</span>`).join(" · ")}</div>`:""}
-    ${(e.variants&&e.variants.length)?`<div class="varline">已折叠变体（点任意一个可搜到本条）：${e.variants.map(v=>`<span data-alias="${esc(v.name_zh)}">${esc(v.name_zh)}</span>`).join(" · ")}</div>`:""}
+    ${(e.aliases&&e.aliases.length)?`<div class="aliasline">别名：${e.aliases.map(a=>`<button type="button" class="aliasbtn" data-alias="${esc(a)}">${esc(a)}</button>`).join(" · ")}</div>`:""}
+    ${(e.variants&&e.variants.length)?`<div class="varline">已折叠变体（点任意一个可搜到本条）：${e.variants.map(v=>`<button type="button" class="aliasbtn" data-alias="${esc(v.name_zh)}">${esc(v.name_zh)}</button>`).join(" · ")}</div>`:""}
   </div>`;
 }
 function modRow(m,inSearch){
   const nm = inSearch?hl:(s=>esc(s));
   const isOpen=openEntry==="mod:"+m.id, on=pickedMods.has(m.id);
   return `<div class="erow ${isOpen?"open":""}" data-entry="mod:${esc(m.id)}">
-    <span class="chevsm">▸</span><span class="ename">${nm(m.name_zh)}</span><span class="etag">${esc(m.group||"修饰")}</span>
-    <span class="een">${nm(m.name_en)}</span>
+    <span class="chevsm">▸</span><button type="button" class="ename" aria-expanded="${isOpen}">${nm(m.name_zh)}</button><span class="etag">${esc(m.group||"修饰")}</span>
+    <span class="een" translate="no">${nm(m.name_en)}</span>
     <button class="cbtn" data-modpick="${esc(m.id)}">${on?"✓ 已叠加":"＋叠加"}</button></div>
   <div class="edetail ${isOpen?"open":""}" data-detail="mod:${esc(m.id)}">
-    <p class="imp">${esc(m.impression_zh||"")}</p><p class="tex">${esc(m.texture_phrase_en||"")}</p>${m.origin?`<p class="aliasline">来源：${esc(m.origin)}${m.origin==="MegaStyle 筛选改写"?' <span class="lic">许可受限 · 仅研究与教育用途</span>':""}</p>`:""}
+    <p class="imp">${esc(m.impression_zh||"")}</p><p class="tex" translate="no">${esc(m.texture_phrase_en||"")}</p>${m.origin?`<p class="aliasline">来源：${esc(m.origin)}${m.origin==="MegaStyle 筛选改写"?' <span class="lic">许可受限 · 仅研究与教育用途</span>':""}</p>`:""}
     <button class="btn" data-copy="${esc(m.name_en)}">复制修饰词</button>
     <button class="btn amber ${on?"picked":""}" data-modpick="${esc(m.id)}">${on?"✓ 已叠加（再点取消）":"＋叠加到组合"}</button>
   </div>`;
@@ -486,8 +517,8 @@ function tagRow(t,inSearch){
   const nm = inSearch?hl:(s=>esc(s));
   const isOpen=openEntry==="tag:"+t.id;
   return `<div class="erow ${isOpen?"open":""}" data-entry="tag:${esc(t.id)}">
-    <span class="chevsm">▸</span><span class="ename">${nm(t.name_zh)}</span>
-    <span class="een">${nm(t.name_en)}</span><span class="etag">${esc(t.group||"题材")}</span>
+    <span class="chevsm">▸</span><button type="button" class="ename" aria-expanded="${isOpen}">${nm(t.name_zh)}</button>
+    <span class="een" translate="no">${nm(t.name_en)}</span><span class="etag">${esc(t.group||"题材")}</span>
     <button class="cbtn" data-copy="${esc(t.name_en)}">复制</button></div>
   <div class="edetail ${isOpen?"open":""}" data-detail="tag:${esc(t.id)}">
     <p class="imp">题材/用途标签：拼到任意风格提示词后面，如「${esc(t.name_en)} style」。${t.from_family?"来源家族："+esc(t.from_family):""}</p>${t.origin?`<p class="aliasline">来源：${esc(t.origin)}</p>`:""}
@@ -502,12 +533,12 @@ function famBlock(key, name, count, rowsHtml, open, previewNames, crumb){
     return `<section class="fam tile" data-famkey="${esc(key)}" data-crumb="${esc(crumb||key)}">
       <div class="tname" data-toggle-fam="${esc(key)}">${esc(name)}<span class="fc">${count} 条</span></div>
       <div class="prev" data-toggle-fam="${esc(key)}">${prev}${more}</div>
-      <button class="expandlink" data-toggle-fam="${esc(key)}">展开 ▾</button></section>`;
+      <button class="expandlink" data-toggle-fam="${esc(key)}" aria-expanded="false">展开 ▾</button></section>`;
   }
   return `<section class="fam open" data-famkey="${esc(key)}" data-crumb="${esc(crumb||key)}">
     <div class="famhead" data-toggle-fam="${esc(key)}"><span>${esc(name)}</span><span class="fc">${count} 条</span>
     <span class="acts"><button class="mini" data-open-outline title="打开左侧大纲定位">大纲</button>
-    <button class="mini" data-collapse-fam="${esc(key)}">收起 ⌃</button></span></div>
+    <button class="mini" data-collapse-fam="${esc(key)}" aria-expanded="true">收起 ⌃</button></span></div>
     ${rowsHtml}</section>`;
 }
 
@@ -548,6 +579,12 @@ function setHash(id){
   try{ if(id && !id.includes(":")) history.replaceState(null,"","#e="+encodeURIComponent(id));
        else if(location.hash.startsWith("#e=")) history.replaceState(null,"",location.pathname+location.search); }catch(e){}
 }
+function syncQToUrl(){ /* 搜索词进 ?q=（replaceState，不刷历史栈）：链接可分享、刷新不丢搜索；file:// 下失败就静默 */
+  try{ const u=new URL(location.href), v=(state.q||"").trim();
+    if(v) u.searchParams.set("q",v); else u.searchParams.delete("q");
+    history.replaceState(null,"",u.pathname+u.search+u.hash);
+  }catch(e){}
+}
 function applyHash(){
   const m = location.hash.match(/^#e=(.+)$/); if(!m) return;
   const e = entryById(decodeURIComponent(m[1])); if(!e) return;
@@ -563,7 +600,7 @@ function applyHash(){
    本地文件缺失时回落远程原图（remote），两者都失败就整块移除。全部带 loading="lazy" + 宽高属性：默认折叠的详情页不会请求任何图片，
    打开详情时才拉当前这一张。 */
 function shotImg(g, alt){
-  const dim=(g.w&&g.h)?` width="${g.w}" height="${g.h}"`:"";
+  const dim=(g.w&&g.h)?` width="${g.w}" height="${g.h}"`:(g.kind==="render"?` width="512" height="512"`:` width="800" height="533"`); /* render 缩略图实测统一 512x512；keyword(Commons) 约 3:2，仅缺尺寸时兜底防 CLS */
   if(g.kind==="original" && g.local){
     const remote=g.remote?` data-remote="${esc(g.remote)}"`:"";
     return `<img src="${esc(g.local)}"${remote} alt="${esc(alt)}"${dim} loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
@@ -614,13 +651,13 @@ function renderMain(){
     const bkey=b.id+(titleOverride?"*":"");
     const closed=state.closedBranch.has(bkey);
     let s=`<div class="branchhead ${closed?"closed":""}" data-branch="${esc(bkey)}">
-      <div class="brow"><span class="chev">▾</span><h2>${esc(titleOverride||b.label)}</h2><span class="cnt">${b.count} 条</span></div>
+      <div class="brow"><span class="chev">▾</span><h2 tabindex="0" aria-expanded="${!closed}">${esc(titleOverride||b.label)}</h2><span class="cnt">${b.count} 条</span></div>
       ${closed?"":`<p class="bnote">${esc(b.note||"")}</p>`}</div>`;
     if(closed) return s;
     for(const sg of branchGroups(b)){
       const skey=sg.id+(titleOverride?"*":"");
       const sclosed=state.closedSub.has(skey);
-      s+=`<div class="subhead ${sclosed?"closed":""}" data-sub="${esc(skey)}"><span class="chev">▾</span><h3>${esc(sg.label)}</h3><span class="cnt">${sg.count} 条 · ${sg.families.length} 家族</span><span class="bar"></span></div>`;
+      s+=`<div class="subhead ${sclosed?"closed":""}" data-sub="${esc(skey)}"><span class="chev">▾</span><h3 tabindex="0" aria-expanded="${!sclosed}">${esc(sg.label)}</h3><span class="cnt">${sg.count} 条 · ${sg.families.length} 家族</span><span class="bar"></span></div>`;
       if(sclosed) continue;
       s+=`<div class="famgrid">`;
       for(const f of sg.families){
@@ -640,7 +677,7 @@ function renderMain(){
   // horizontal layer
   const hclosed=state.closedBranch.has("H");
   html+=`<div class="branchhead ${hclosed?"closed":""}" data-branch="H">
-    <div class="brow"><span class="chev">▾</span><h2>横向层</h2><span class="cnt">修饰 ${DATA.modifiers.length} · 题材 ${DATA.content_tags.length}</span></div>
+    <div class="brow"><span class="chev">▾</span><h2 tabindex="0" aria-expanded="${!hclosed}">横向层</h2><span class="cnt">修饰 ${DATA.modifiers.length} · 题材 ${DATA.content_tags.length}</span></div>
     ${hclosed?"":`<p class="bnote">修饰修饰任意画风（光影/材质/复古劣化/构图）；题材标签拼在风格之后表用途，按题材域分组。两者都不占家族。</p>`}</div>`;
   if(!hclosed){
     html+=`<div class="famgrid">`;
@@ -665,9 +702,12 @@ function searchHtml(){
   const styles=ranked.filter(r=>DATA.entries.includes(r.doc));
   const mods=ranked.filter(r=>DATA.modifiers.includes(r.doc));
   const tags=ranked.filter(r=>DATA.content_tags.includes(r.doc));
+  const _sc=document.getElementById("srCount");
+  if(_sc){ const _n=styles.length+mods.length+tags.length;
+    _sc.textContent=_n?`找到 ${_n} 条结果：${styles.length} 条风格、${mods.length} 项修饰、${tags.length} 个题材`:`没有找到结果：没有与「${state.q}」匹配的条目`; }
   let html=`<div class="reshead"><b>找到 ${styles.length} 条风格 · ${mods.length} 项修饰 · ${tags.length} 个题材</b><button data-act="clearQ">✕ 清除搜索回大纲</button></div>`;
   if(!styles.length&&!mods.length&&!tags.length)
-    return html+`<div class="empty">没有匹配「${esc(state.q)}」的内容。换个短关键词试试，如「水彩」「像素」「cel」「shuicai」。</div>`;
+    return html+`<div class="empty">没有匹配「${esc(state.q)}」的内容。换个短关键词试试，如「水彩」「像素」「cel」「shuicai」；或点上方「✕ 清除搜索回大纲」。</div>`;
   if(mode==="partial")
     html+=`<p class="hintline">没有全部命中的条目，以下是部分词命中的结果（按相关度排序，越靠前越接近）。</p>`;
   const scoreOf=new Map(ranked.map(r=>[r.doc,r.score]));
@@ -703,47 +743,55 @@ function searchHtml(){
 /* ---------- sidebar tree with per-level expand/collapse ---------- */
 function buildDrawer(){
   const side=$("sidebar"), st=side.scrollTop;
+  const af=document.activeElement; let afSel=null; /* innerHTML 重建会丢焦点：记住侧栏内控件再还回去 */
+  if(af&&side.contains(af)){
+    for(const a2 of ["data-side-toggle-fam","data-jump-fam","data-side-toggle-sub","data-jump-sub","data-side-toggle-branch","data-jump-branch"]){
+      if(af.hasAttribute(a2)){ afSel=`[${a2}="${CSS.escape(af.getAttribute(a2))}"]`; break; }
+    }
+  }
   let html="";
   for(const b of DATA.taxonomy.branches){
     const bc=sideClosedBranch.has(b.id);
-    html+=`<div class="drow dbranchrow"><button class="dchev ${bc?"closed":""}" data-side-toggle-branch="${b.id}">▾</button>
+    html+=`<div class="drow dbranchrow"><button class="dchev ${bc?"closed":""}" data-side-toggle-branch="${b.id}" aria-expanded="${!bc}" aria-label="${bc?"展开":"收起"}大类 ${esc(b.label)}">▾</button>
       <button class="dlabel" data-jump-branch="${b.id}">${esc(b.label)}</button><span class="n">${b.count}</span></div>`;
     if(bc) continue;
     for(const sg of branchGroups(b)){
       const sc=sideClosedSub.has(sg.id);
-      html+=`<div class="drow dsubrow"><button class="dchev ${sc?"closed":""}" data-side-toggle-sub="${esc(sg.id)}">▾</button>
+      html+=`<div class="drow dsubrow"><button class="dchev ${sc?"closed":""}" data-side-toggle-sub="${esc(sg.id)}" aria-expanded="${!sc}" aria-label="${sc?"展开":"收起"}子类 ${esc(sg.label)}">▾</button>
         <button class="dlabel" data-jump-sub="${esc(sg.id)}" data-jump-branch="${b.id}">${esc(sg.label)}</button><span class="n">${sg.count}</span></div>`;
       if(sc) continue;
       for(const f of sg.families){
         const key=famKey(b.id,f.name), open=state.expanded.has(key);
-        html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}" title="${open?"在正文收起该家族":"在正文展开该家族"}">▾</button>
+        html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}" aria-expanded="${open}" aria-label="${open?"收起":"展开"}家族 ${esc(f.name)}" title="${open?"在正文收起该家族":"在正文展开该家族"}">▾</button>
           <button class="dlabel" data-jump-fam="${esc(key)}">${esc(f.name)}</button><span class="n">${f.count}</span></div>`;
       }
     }
   }
   const hc=sideClosedBranch.has("H");
-  html+=`<div class="drow dbranchrow"><button class="dchev ${hc?"closed":""}" data-side-toggle-branch="H">▾</button>
+  html+=`<div class="drow dbranchrow"><button class="dchev ${hc?"closed":""}" data-side-toggle-branch="H" aria-expanded="${!hc}" aria-label="${hc?"展开横向层":"收起横向层"}">▾</button>
     <button class="dlabel" data-jump-branch="H">横向层</button><span class="n">${DATA.modifiers.length+DATA.content_tags.length}</span></div>`;
   if(!hc){
     for(const gid of ["光影色调","材质","复古劣化","构图"]){
       const list=DATA.modifiers.filter(m=>(m.group||"光影色调")===gid); if(!list.length) continue;
       const key="MOD|"+gid, open=state.expanded.has(key);
-      html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}">▾</button><button class="dlabel" data-jump-fam="${esc(key)}">修饰 · ${gid}</button><span class="n">${list.length}</span></div>`;
+      html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}" aria-expanded="${open}" aria-label="${open?"收起":"展开"}修饰分组 ${gid}">▾</button><button class="dlabel" data-jump-fam="${esc(key)}">修饰 · ${gid}</button><span class="n">${list.length}</span></div>`;
     }
     const tg={}; DATA.content_tags.forEach(t=>{tg[t.group||"其他"]=(tg[t.group||"其他"]||0)+1;});
     for(const [g,n] of Object.entries(tg)){
       const key="TAG|"+g, open=state.expanded.has(key);
-      html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}">▾</button><button class="dlabel" data-jump-fam="${esc(key)}">题材 · ${esc(g)}</button><span class="n">${n}</span></div>`;
+      html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}" aria-expanded="${open}" aria-label="${open?"收起":"展开"}题材分组 ${esc(g)}">▾</button><button class="dlabel" data-jump-fam="${esc(key)}">题材 · ${esc(g)}</button><span class="n">${n}</span></div>`;
     }
   }
   $("dtree").innerHTML=html;
   side.scrollTop=st;
+  if(afSel){ const t2=document.querySelector(afSel); if(t2) t2.focus({preventScroll:true}); }
   updateCrumb();
 }
 function openOutline(o){
   const isDesktop=window.innerWidth>=1024;
   if(isDesktop){ document.body.classList.toggle("side-hidden",!o); }
   else { $("sidebar").classList.toggle("on",o); $("scrim").classList.toggle("on",o); }
+  $("btnOutline").setAttribute("aria-expanded",String(!!o));
 }
 function toggleOutline(){
   const isDesktop=window.innerWidth>=1024;
@@ -811,20 +859,26 @@ $("copyComboFull").onclick=()=>{const t=comboText(true); if(t)copyText(t,"完整
 $("clearCombo").onclick=()=>{pickedMods.clear();baseEntry=null;document.querySelectorAll("[data-base]").forEach(b=>{b.classList.remove("picked");b.textContent="用它作基础 + 修饰";});document.querySelectorAll("[data-modpick]").forEach(b=>{b.classList.remove("picked");b.textContent="＋叠加";});renderComposer();};
 /* ---------- toggles with scroll preservation ---------- */
 function toggleFam(key){
+  const focusWasInside=()=>{ const el=findFam(key); return !!(el&&document.activeElement&&el.contains(document.activeElement)); };
+  const refocusFam=()=>{ const a=findFam(key); if(!a) return; const t2=a.querySelector("[data-collapse-fam]")||a.querySelector(".expandlink"); if(t2) t2.focus({preventScroll:true}); };
   if(state.q.trim()){ /* 搜索态：只收放该结果块 */
+    const hf=focusWasInside();
     searchClosed.has(key)?searchClosed.delete(key):searchClosed.add(key);
-    renderMain(); return;
+    renderMain(); if(hf) refocusFam(); return;
   }
-  const el=findFam(key), dy=el?el.getBoundingClientRect().top:null;
+  const el=findFam(key), dy=el?el.getBoundingClientRect().top:null, hf=focusWasInside();
   state.expanded.has(key)?state.expanded.delete(key):state.expanded.add(key);
   renderMain(); buildDrawer();
   if(dy!=null){ const a=findFam(key); if(a) window.scrollBy(0,a.getBoundingClientRect().top-dy); }
+  if(hf) refocusFam(); /* renderMain 重建 DOM 后把焦点还给同一控件，键盘用户不掉回 body */
 }
 function toggleWithAnchor(selVal, attr, set){
   const el=document.querySelector(`[${attr}="${CSS.escape(selVal)}"]`), dy=el?el.getBoundingClientRect().top:null;
+  const hf=!!(el&&document.activeElement&&el.contains(document.activeElement));
   set.has(selVal)?set.delete(selVal):set.add(selVal);
   renderMain();
   if(dy!=null){ const a=document.querySelector(`[${attr}="${CSS.escape(selVal)}"]`); if(a) window.scrollBy(0,a.getBoundingClientRect().top-dy); }
+  if(hf){ const a=document.querySelector(`[${attr}="${CSS.escape(selVal)}"]`); const h=a&&a.querySelector("h2[tabindex],h3[tabindex]"); if(h) h.focus({preventScroll:true}); }
 }
 function expandAll(){
   state.closedBranch.clear(); state.closedSub.clear();
@@ -848,9 +902,10 @@ function toggleDetail(row){
   if(openEntry&&openEntry!==id){
     const p=document.querySelector(`[data-detail="${CSS.escape(openEntry)}"]`);
     const pr=document.querySelector(`[data-entry="${CSS.escape(openEntry)}"]`);
-    if(p)p.classList.remove("open"); if(pr)pr.classList.remove("open");
+    if(p)p.classList.remove("open"); if(pr){pr.classList.remove("open"); const pb=pr.querySelector(".ename"); if(pb)pb.setAttribute("aria-expanded","false");}
   }
   detail.classList.toggle("open",opening); row.classList.toggle("open",opening);
+  const rb=row.querySelector(".ename"); if(rb)rb.setAttribute("aria-expanded",String(opening)); /* 同步 aria-expanded（重渲染路径靠模板初值） */
   openEntry=opening?id:null; setHash(openEntry);
 }
 function toggleBase(id){
@@ -887,22 +942,28 @@ document.addEventListener("click",e=>{
   if(el=closest("[data-open-outline]")){ openOutline(true); return; }
   if(el=closest("[data-modpick]")){ toggleMod(el.getAttribute("data-modpick")); return; }
   if(el=closest("[data-base]")){ toggleBase(el.getAttribute("data-base")); return; }
-  if(el=closest("[data-alias]")){ const a=el.getAttribute("data-alias"); $("q").value=a; state.q=a; lastQ=""; openOutline(window.innerWidth>=1024); renderMain(); window.scrollTo({top:0,behavior:"smooth"}); return; }
+  if(el=closest("[data-alias]")){ const a=el.getAttribute("data-alias"); $("q").value=a; state.q=a; lastQ=""; syncQToUrl(); openOutline(window.innerWidth>=1024); renderMain(); window.scrollTo({top:0,behavior:"smooth"}); return; }
   if(el=closest("[data-jump-fam]")){ jumpToFam(el.getAttribute("data-jump-fam")); if(window.innerWidth<1024) openOutline(false); return; }
   if(el=closest("[data-jump-sub]")){ jumpToSub(el.getAttribute("data-jump-branch"),el.getAttribute("data-jump-sub")); if(window.innerWidth<1024) openOutline(false); return; }
   if(el=closest("[data-jump-branch]")){ jumpToBranch(el.getAttribute("data-jump-branch")); if(window.innerWidth<1024) openOutline(false); return; }
   if(el=closest("[data-act=expandAll]")){ expandAll(); return; }
   if(el=closest("[data-act=collapseAll]")){ collapseAll(); return; }
-  if(el=closest("[data-act=clearQ]")){ $("q").value=""; state.q=""; searchClosed.clear(); renderMain(); return; }
+  if(el=closest("[data-act=clearQ]")){ $("q").value=""; state.q=""; searchClosed.clear(); renderMain(); syncQToUrl(); return; }
   if(el=closest(".branchhead[data-branch]")){ toggleWithAnchor(el.getAttribute("data-branch"),"data-branch",state.closedBranch); return; }
   if(el=closest(".subhead[data-sub]")){ toggleWithAnchor(el.getAttribute("data-sub"),"data-sub",state.closedSub); return; }
   if(el=closest("[data-toggle-fam]")){ toggleFam(el.getAttribute("data-toggle-fam")); return; }
   if(el=closest("[data-entry]")){ toggleDetail(el); return; }
 });
+document.addEventListener("keydown",e=>{
+  if(e.key!=="Enter"&&e.key!==" ")return;
+  const h=e.target.closest&&e.target.closest(".branchhead h2,.subhead h3");
+  if(h){ e.preventDefault(); h.click(); }
+});
 /* ---------- fixed wires ---------- */
 $("btnOutline").onclick=toggleOutline;
 $("btnCloseSide").onclick=()=>openOutline(false);
 $("scrim").onclick=()=>openOutline(false);
+openOutline(window.innerWidth>=1024);
 $("crumb").onclick=()=>openOutline(true);
 $("btnTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 let qTimer=null;
@@ -911,16 +972,17 @@ $("q").addEventListener("input",e=>{ clearTimeout(qTimer); qTimer=setTimeout(()=
   if(state.q.trim()&&state.q.trim()!==prev) window.scrollTo({top:0,behavior:"instant"}); /* 新查询从结果顶部开始 */
   if(!state.q.trim()) searchClosed.clear();
   lastQ=state.q.trim();
-  renderMain();
+  renderMain(); syncQToUrl();
 },120); });
 document.addEventListener("keydown",e=>{
   const typing=/INPUT|TEXTAREA/.test(document.activeElement.tagName);
   if(e.key==="/"&&!typing){ e.preventDefault(); $("q").focus(); }
   if(e.key==="Escape"){
     if(window.innerWidth<1024&&$("sidebar").classList.contains("on")) openOutline(false);
-    else if(state.q){ $("q").value=""; state.q=""; searchClosed.clear(); renderMain(); }
+    else if(state.q){ $("q").value=""; state.q=""; searchClosed.clear(); renderMain(); syncQToUrl(); }
   }
 });
+try{ const _q=new URLSearchParams(location.search).get("q"); if(_q){ state.q=_q; $("q").value=_q; lastQ=_q.trim(); } }catch(e){} /* 打开带 ?q= 的链接直达搜索结果 */
 loadMemo();
 $("shotToggle").checked = memo.shots;
 $("shotToggle").onchange = e => { memo.shots=e.target.checked; saveMemo(); renderMain(); toast(memo.shots?"已开启参考图（需联网加载）":"已关闭参考图"); };
