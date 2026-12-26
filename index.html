@@ -162,6 +162,7 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   .tbtn{min-height:40px;display:inline-flex;align-items:center}
   .cbtn2{min-height:34px;padding:5px 10px}
   #contextbar label{min-height:34px;display:inline-flex;align-items:center;gap:4px}
+  #contextbar .cbtn2,#contextbar label{flex:none}
   #dtree .n{min-height:38px}
   #contextbar .cbtn2 .lt{display:none}
   #contextbar .cbtn2 .st{display:inline}
@@ -178,7 +179,8 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 }
 /* 移动端首屏（2026-12-26）：导航压成一行、隐藏说明段，把第一条条目提到 450px 以上 */
 @media(max-width:700px){
-  .strip{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .strip{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .strip::-webkit-scrollbar{display:none}
   .strip .chip{white-space:nowrap;flex:0 0 auto}
   .strip + .hintline{display:none}
   .branchhead{margin:14px 0 2px}
@@ -187,7 +189,15 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   .fam.tile .prev div:nth-child(n+2){display:none}
   main{padding-top:10px}
 }
-@media(max-width:460px){ .famgrid{grid-template-columns:1fr} #contextbar [data-act=collapseAll]{display:none} }
+@media(max-width:460px){
+  .famgrid{grid-template-columns:1fr}
+  /* 小屏只保留面包屑 + 参考图开关：展开/收起全部在家族块与大纲抽屉里都有入口 */
+  #contextbar [data-act="expandAll"],#contextbar [data-act="collapseAll"]{display:none}
+  #contextbar label .lt{display:inline}
+  #contextbar label .st{display:none}
+  .strip{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+}
+@media(min-width:1024px){ .strip{display:none} } /* 桌面已有常驻大纲，chips 不再三层重复 */
 </style></head><body>
 
 <aside id="sidebar">

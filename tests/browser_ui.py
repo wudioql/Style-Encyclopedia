@@ -40,12 +40,10 @@ with sync_playwright() as p:
     check("A1 sticky famhead sits under contextbar", top_head is not None and abs(top_head - ctx_bottom) <= 2,
           f"head top={top_head} ctx bottom={ctx_bottom}")
 
-    # A2 chips visible: strip must not be covered by fixed bars when at top
-    pg.evaluate("window.scrollTo(0,0)")
-    pg.wait_for_timeout(200)
-    strip_ok = pg.evaluate("""() => { const s=document.querySelector('.strip'); const r=s.getBoundingClientRect();
-        const bars=document.getElementById('contextbar').getBoundingClientRect().bottom; return r.top >= bars - 1; }""")
-    check("A2 chip strip not hidden under fixed bars at top", strip_ok)
+    # A2 (2026-12-26 redesign): branch chips hidden on desktop (persistent outline covers branch jumps);
+    # on mobile the strip is a horizontal scroll container (asserted in the mobile section below).
+    strip_disp = pg.evaluate("() => { const s=document.querySelector('.strip'); return s ? getComputedStyle(s).display : null; }")
+    check("A2 branch chips hidden on desktop by design", strip_disp == "none", strip_disp)
 
     # A3 single-hit search block shows rows (not empty)
     def search(q):
@@ -138,6 +136,14 @@ with sync_playwright() as p:
     m.wait_for_timeout(300)
     overflow = m.evaluate("""() => { const c=document.getElementById('contextbar'); return c.scrollWidth - c.clientWidth; }""")
     check("A9 mobile contextbar no horizontal clipping", overflow <= 1, f"overflow={overflow}")
+    ctl = m.evaluate("""() => {
+      const r = s => { const el=document.querySelector(s); if(!el) return null; const b=el.getBoundingClientRect(); return {right:b.right, w:b.width}; };
+      const strip=document.querySelector('.strip');
+      return {toggle:r('#shotToggle'), top:r('#btnTop'), stripOx: strip?getComputedStyle(strip).overflowX:null, vw: innerWidth};
+    }""")
+    check("mobile shot toggle + top button fully on-screen",
+          bool(ctl["toggle"]) and ctl["toggle"]["right"] <= ctl["vw"] + 1 and bool(ctl["top"]) and ctl["top"]["right"] <= ctl["vw"] + 1, ctl)
+    check("mobile branch chips scroll horizontally (not clipped)", ctl["stripOx"] == "auto", ctl.get("stripOx"))
     docw = m.evaluate("document.documentElement.scrollWidth")
     check("mobile no page horizontal scroll", docw <= 391, docw)
     first_top = m.evaluate("""() => { const el=document.querySelector('[data-entry]'); return el ? el.getBoundingClientRect().top : -1; }""")
