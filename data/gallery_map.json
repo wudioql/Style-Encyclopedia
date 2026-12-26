@@ -6,11 +6,18 @@
   "code_license": "MIT（仓库 LICENSE）；风格描述文字来自 Reddit u/Dear-Spend-2865，作者声明不在 MIT 下主张",
   "image_license": "未声明。样图为作者以固定测试主体渲染，许可状态未知；本项目不下载、不复制，仅外链引用并逐条注明来源",
   "subject": "a playful young woman with long pink hair in a ponytail and gold eyes, wearing a loose, baggy white shirt slipping off a shoulder, sparkle manicure, smug knowing grin, standing in a low-lit cute bedroom, mid shot, looking at viewer",
-  "seed": 1997
+  "seed": 1997,
+  "commons": {
+   "name": "Wikimedia Commons（关键词首条）",
+   "page": "https://commons.wikimedia.org/",
+   "policy": "每条只取关键词搜索的第一条结果；许可须为 CC0 / 公有领域 / CC BY / CC BY-SA；仅外链，不下载、不复制；标注为「关键词首条」，不代表同风格。",
+   "image_license": "逐张见 license 字段，作者与来源页逐条注明"
+  }
  },
  "match_levels": {
   "同风格": "与条目描述的画风相同",
-  "近似参考": "同一方向但不是同一风格，仅供参考"
+  "近似参考": "同一方向但不是同一风格，仅供参考",
+  "关键词首条": "Commons 关键词搜索第一条结果，未核对是否为同一风格，仅供参考"
  },
  "map": {
   "cel-shaded-anime": {
@@ -372,6 +379,126 @@
    "style": "Salvador Dalí Style",
    "match": "近似参考",
    "url": "https://lumenastrum.github.io/clio-style-preview/gallery/krea2/thumbs/Salvador%20Dal%C3%AD%20Style.jpg"
+  },
+  "gongbi-meticulous": {
+   "style": "File:Ming herbal (painting); Shrike Wellcome L0039452.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ming_herbal_%28painting%29%3B_Shrike_Wellcome_L0039452.jpg/960px-Ming_herbal_%28painting%29%3B_Shrike_Wellcome_L0039452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ming_herbal_(painting);_Shrike_Wellcome_L0039452.jpg",
+   "credit": "作者见来源页",
+   "license": "CC BY 4.0",
+   "query": "gongbi painting"
+  },
+  "persian-miniature": {
+   "style": "File:Miraj by Sultan Muhammad.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Miraj_by_Sultan_Muhammad.jpg/960px-Miraj_by_Sultan_Muhammad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Miraj_by_Sultan_Muhammad.jpg",
+   "credit": "Possibly Sultan Muhammad",
+   "license": "Public domain",
+   "query": "persian miniature painting"
+  },
+  "dunhuang-mural-painting": {
+   "style": "File:Eighth century Dunhuang cave mural depicting Xuanzang returning from India.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eighth_century_Dunhuang_cave_mural_depicting_Xuanzang_returning_from_India.jpg/960px-Eighth_century_Dunhuang_cave_mural_depicting_Xuanzang_returning_from_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Eighth_century_Dunhuang_cave_mural_depicting_Xuanzang_returning_from_India.jpg",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "query": "dunhuang mural"
+  },
+  "thangka-buddhist-painting": {
+   "style": "File:Painting Thangka Lhasa Tibet Luca Galuzzi 2006.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Painting_Thangka_Lhasa_Tibet_Luca_Galuzzi_2006.jpg/960px-Painting_Thangka_Lhasa_Tibet_Luca_Galuzzi_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Painting_Thangka_Lhasa_Tibet_Luca_Galuzzi_2006.jpg",
+   "credit": "Luca Galuzzi (Lucag)",
+   "license": "CC BY-SA 2.5",
+   "query": "thangka painting"
+  },
+  "albumen-print": {
+   "style": "File:Louis Désiré Blanquart-Evrard 1869 photograph BNF Gallica.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Louis_D%C3%A9sir%C3%A9_Blanquart-Evrard_1869_photograph_BNF_Gallica.jpg/960px-Louis_D%C3%A9sir%C3%A9_Blanquart-Evrard_1869_photograph_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_D%C3%A9sir%C3%A9_Blanquart-Evrard_1869_photograph_BNF_Gallica.jpg",
+   "credit": "Louis Désiré Blanquart-Evrard",
+   "license": "Public domain",
+   "query": "albumen print photograph"
+  },
+  "daguerreotype-plate-art": {
+   "style": "File:Boulevard du Temple by Daguerre.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Boulevard_du_Temple_by_Daguerre.jpg/960px-Boulevard_du_Temple_by_Daguerre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+   "credit": "Louis Daguerre",
+   "license": "Public domain",
+   "query": "daguerreotype photograph"
+  },
+  "tilt-shift-miniature-photography": {
+   "style": "File:Tilt shift at sea (3494224131).jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Tilt_shift_at_sea_%283494224131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Tilt_shift_at_sea_(3494224131).jpg",
+   "credit": "Christopher Michel",
+   "license": "CC BY 2.0",
+   "query": "tilt-shift photography"
+  },
+  "aerial-drone-photography": {
+   "style": "File:1 aerial yangshuo panorama 2017.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/1_aerial_yangshuo_panorama_2017.jpg/960px-1_aerial_yangshuo_panorama_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1_aerial_yangshuo_panorama_2017.jpg",
+   "credit": "Chensiyuan",
+   "license": "CC BY-SA 4.0",
+   "query": "aerial photography"
+  },
+  "street-documentary-photography": {
+   "style": "File:02025 0882 Street photography in Bielsko-Biała.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/02025_0882_Street_photography_in_Bielsko-Bia%C5%82a.jpg/960px-02025_0882_Street_photography_in_Bielsko-Bia%C5%82a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:02025_0882_Street_photography_in_Bielsko-Bia%C5%82a.jpg",
+   "credit": "Marsilar",
+   "license": "CC BY-SA 4.0",
+   "query": "street photography"
+  },
+  "lomography-light-leaks": {
+   "style": "File:Blossom with Light Leak - Flickr - Nick Page Photos.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Blossom_with_Light_Leak_-_Flickr_-_Nick_Page_Photos.jpg/960px-Blossom_with_Light_Leak_-_Flickr_-_Nick_Page_Photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blossom_with_Light_Leak_-_Flickr_-_Nick_Page_Photos.jpg",
+   "credit": "Nick Page from Hertford, UK",
+   "license": "CC BY 2.0",
+   "query": "light leak film photograph"
+  },
+  "folk-paper-cut-painting": {
+   "style": "File:DogYearPaperCutting.jpg",
+   "match": "关键词首条",
+   "source": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DogYearPaperCutting.jpg/960px-DogYearPaperCutting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:DogYearPaperCutting.jpg",
+   "credit": "Made by Fanghong",
+   "license": "CC BY-SA 3.0",
+   "query": "chinese paper cutting"
   }
+ },
+ "rejected_commons": {
+  "anime-background-painting": "首条为动漫角色，非背景画",
+  "color-field-painting": "首条为色条图表，非色域绘画",
+  "lacquer-painting": "首条不能确认为漆画",
+  "long-exposure-trails": "首条为农机，与长曝光无关",
+  "pointillist-divisionism": "首条为梵高自画像，非点彩",
+  "pre-raphaelite-painting": "首条为学院派油画，非前拉斐尔派",
+  "retro-pc98-game-art": "首条为 PC-FX 主机，非游戏画面",
+  "rococo-decorative": "首条为拉尔森画作，非洛可可"
  }
 }

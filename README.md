@@ -6,7 +6,7 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 
 ## 快速开始
 
-- 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图是可选外链（来自 clio-style-preview 图库，默认开启，可在页面关闭；断网时自动隐藏），见下文「参考图与许可」。
+- 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图是可选外链（来自 clio-style-preview 图库，或 Wikimedia Commons 的关键词首条并逐张核对，均注明作者与许可，默认开启，可在页面关闭；断网时自动隐藏），见下文「参考图与许可」。
 - 或本地起服务：`python3 -m http.server 8000`，然后访问 `http://localhost:8000/`。
 
 ## 怎么用

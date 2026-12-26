@@ -64,6 +64,13 @@ Style Encyclopedia 的条目不是凭空列出的名称清单。它们来自一�
 - 本站不收录具体作品、角色或在世艺术家风格的仿作条目；相关名称只可能以检索别名出现。
 - 覆盖范围是人工精选而非全量穷举：目标是“常见风格可找到、近义不刷屏”，不追求与数据集规模对齐。
 
+### 外链参考图（图源）
+
+详情页的参考图只做外链，不下载、不复制进仓库，每张都注明图源与许可状态。目前两个来源，均由 `data/gallery_map.json` 声明：
+
+- **clio-style-preview 图库**（72 条，`同风格` 28 条、`近似参考` 44 条）：固定测试主体的渲染。样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
+- **Wikimedia Commons，关键词首条**（11 条，`关键词首条`）：`scripts/gallery_commons.py` 只取关键词搜索的第一条结果；取到后逐张目视核对，与技法不符的整条去掉，不换用后面的结果（剔除理由记入 `rejected_commons`）。只接受 CC0、公有领域、CC BY、CC BY-SA，逐张标注作者与许可，页面标注「未核对是否为同一风格」。
+
 ## 6. 引用
 
 - Gao, J. et al. *MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping.* arXiv:2604.08364. https://arxiv.org/abs/2604.08364

@@ -34,7 +34,11 @@ MOD_GROUPS = {"光影色调", "材质", "复古劣化"}
 VISUAL_KEYS = ("构图", "色彩", "光线", "质感")
 GALLERY_PATH = ROOT / "data" / "gallery_map.json"
 GALLERY_BASE = "https://lumenastrum.github.io/clio-style-preview/gallery/"
-MATCH_LEVELS = {"同风格", "近似参考"}
+MATCH_LEVELS = {"同风格", "近似参考", "关键词首条"}
+# second source (scripts/gallery_commons.py): first Commons hit only, links only, licence-checked
+COMMONS_THUMB_HOSTS = ("https://thumb.wikimedia.org/", "https://upload.wikimedia.org/")
+COMMONS_PAGE_HOST = "https://commons.wikimedia.org/"
+COMMONS_LICENSE = re.compile(r"^(CC0|Public domain|PD-|CC BY(-SA)?( \d\.\d)?$)")
 # colour words that should not appear in a style name_en (B5: downgraded to warning)
 COLOR_WORDS = re.compile(r"\b(red|blue|green|yellow|pink|purple|golden|gold|silver|black|white|neon|teal|orange)\b", re.I)
 
@@ -159,7 +163,16 @@ def validate_gallery(gallery, entry_ids):
             errors.append(f"gallery_map: unknown entry {eid}")
         if v.get("match") not in MATCH_LEVELS:
             errors.append(f"gallery_map/{eid}: match {v.get('match')!r} not in {sorted(MATCH_LEVELS)}")
-        if not str(v.get("url", "")).startswith(GALLERY_BASE):
+        if v.get("source") == "commons":
+            if not str(v.get("url", "")).startswith(COMMONS_THUMB_HOSTS):
+                errors.append(f"gallery_map/{eid}: commons url outside {COMMONS_THUMB_HOSTS}")
+            if not str(v.get("page", "")).startswith(COMMONS_PAGE_HOST):
+                errors.append(f"gallery_map/{eid}: commons page missing or outside {COMMONS_PAGE_HOST}")
+            if not COMMONS_LICENSE.match(str(v.get("license", ""))) or "NC" in v.get("license", "") or "ND" in v.get("license", ""):
+                errors.append(f"gallery_map/{eid}: commons licence not allowed: {v.get('license')!r}")
+            if v.get("match") != "关键词首条":
+                errors.append(f"gallery_map/{eid}: commons entries must be 关键词首条")
+        elif not str(v.get("url", "")).startswith(GALLERY_BASE):
             errors.append(f"gallery_map/{eid}: url outside declared source {GALLERY_BASE}")
         if not v.get("style"):
             errors.append(f"gallery_map/{eid}: missing style name")

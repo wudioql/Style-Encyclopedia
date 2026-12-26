@@ -122,7 +122,7 @@ python3 scripts/materialize_specs.py
 
 - 构建脚本仅用 Python 标准库，路径一律相对仓库根（`Path(__file__).resolve().parent.parent`）。
 - 页面模板只负责版式与交互，禁止把条目数据硬编码进模板；数据经 `__DATA_JSON__` 占位符注入，且必须转义 `</` 防止脚本注入（构建脚本已处理，改模板时不要破坏该占位符）。
-- `index.html` 不引 CDN、外部字体或外部脚本。外链图片只允许 `data/gallery_map.json` 声明的来源（clio-style-preview 图库），必须可在页面关闭、断网时自动隐藏，且不得下载或复制进仓库。新增其他图源须用户确认。
+- `index.html` 不引 CDN、外部字体或外部脚本。外链图片只允许 `data/gallery_map.json` 声明的两个来源：clio-style-preview 图库，以及 Wikimedia Commons（仅「关键词首条」，许可须为 CC0/公有领域/CC BY/CC BY-SA，逐张核对）。必须可在页面关闭、断网时自动隐藏，且不得下载或复制进仓库。新增其他图源须用户确认。
 - 改版式只动 `build/template.html`；改内容只动 `data/`；改完重跑构建，禁止直接编辑 `index.html` 作为交付手段。
 
 ## 9. Git 工作流与提交规范

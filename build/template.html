@@ -369,6 +369,12 @@ function applyHash(){
 function shotHtml(e){
   const g = DATA.gallery && DATA.gallery[e.id];
   if(!g || !memo.shots) return "";
+  if(g.source==="commons"){
+    return `<figure class="shot"><img src="${esc(g.url)}" alt="${esc(e.name_zh)}参考图（Wikimedia Commons 关键词首条）" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">
+    <figcaption><b>关键词首条</b> · Wikimedia Commons 搜索「${esc(g.query||"")}」的第一条结果，未核对是否为同一风格<br>
+    作者：${esc(g.credit||"见来源页")} · 许可：${esc(g.license||"见来源页")}<br>
+    <a href="${esc(g.page||"#")}" target="_blank" rel="noopener noreferrer">图源页（Wikimedia Commons）</a>；仅外链引用，不下载、不复制</figcaption></figure>`;
+  }
   const src = DATA.gallery_source || {};
   return `<figure class="shot"><img src="${esc(g.url)}" alt="${esc(e.name_zh)}参考图（图库风格：${esc(g.style)}）" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">
     <figcaption><b>${g.match==="同风格"?"同风格参考":"近似参考"}</b> · 图库风格「${esc(g.style)}」<br>
