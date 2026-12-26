@@ -54,9 +54,9 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
   "texture_phrase_en": "clean flat color fills, two-tone cel shading with crisp steps, uniform thin ink outlines, smooth matte cel surface",
   "aliases": ["赛璐璐", "平涂", "动画上色", "cel shading", "二次元平涂"],
   "origin": "常识补全",
-  "branch": "A", "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+  "branch": "A",
   "family": "赛璐璐与平涂",
-  "sub_id": "A1", "sub_label": "A1 · 2D 虚拟绘画",
+  "sub_id": "A1",
   "tags": [],
   "variants": [{"id": "bold-outline-anime", "name_zh": "粗描线日系", "name_en": "bold outline anime style"}]
 }
@@ -72,7 +72,7 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 ## 构建与维护
 
 ```bash
-python3 tools/build.py           # 校验 + 同步分类计数 + 生成 index.html
+python3 tools/build.py           # 校验 + 生成 index.html
 python3 tools/build.py --check   # 只校验，不写文件
 ```
 
@@ -86,23 +86,21 @@ python3 tools/build.py --check   # 只校验，不写文件
 ```
 docs/provenance.md              数据来源与制作方法说明
 docs/production.md              条目生产流程：下载、切桶、筛选、合并与补充（含脚本）
-dataset/                        公开数据集（构建产物，experimental 已冻结）：styles / schema / presets / styles-commercial
-mcp/server.py                   MCP server（stdio，5 个工具，零依赖；experimental 已冻结，检索规则不再随网页端同步）
 research/                       仅留 materialize_specs.py（规格物化入闸，见 research/README.md）
 scripts/                        仍在用的图源脚本（fetch_style_images 等）
 data/bucket_map.json            桶名到家族的显式路由映射（生产用配置）
 index.html                      构建产物（单文件站点，经 .github/workflows/pages.yml 以 Actions 发布到 GitHub Pages）
-data/taxonomy.json              分类骨架：大类 / 子类 / 家族 / 说明（计数由构建生成）
+data/taxonomy.json              分类骨架：大类 / 子类 / 家族 / 说明（只存结构；计数只在构建 payload 中）
 data/styles.json                内容：条目、修饰、题材标签、变体档案
-tools/build.py                  校验、计数同步与页面生成（仅 Python 标准库）
+tools/build.py                  校验、派生标签/计数与页面生成（仅 Python 标准库）
 tools/template.html             页面模板（数据经占位符注入）
 tools/serve_gzip.py             本地预览服务器（按需 gzip，用来复现线上传输体积）
 tests/bench_zero_result.py      检索度量：332 条零结果率与检索耗时（tests/ref/zero_result_queries.json）
-docs/reports/                   过程记录：原始方案、复审与实施报告（md 与自包含 html 并存）+ 配图联系表
+docs/reports/                   过程记录：原始方案、复审与实施报告（md 为正式文本，html 双份版为历史存档）+ 配图
 scripts/fetch_style_images.py   参考图抓取：按 data/image_queries.json 取公有领域原作并压成 400px WebP
 data/image_queries.json         参考图查询规格：关键词 + 必须命中的证据 / 手挑馆藏号 / 留空理由
 data/gallery_map.json           每条条目的参考图声明（原作 / clio 渲染 / Commons 关键词首条）
-img/<id>.webp                   公有领域原作的仓库兜底缩略图（94 张，共 1.1 MB，平均 12 KB）
+img/<id>.webp                   公有领域原作的仓库缩略图（优先加载，94 张共 1.1 MB，平均 12 KB）
 img/manifest.json               逐张来源记录：接口、来源页、馆藏号、作者、年代、材质、许可
 .agents/skills/neat-freak/      文档与记忆同步 skill（会话收尾时使用）
 AGENTS.md                       维护规则与硬边界

@@ -21,7 +21,7 @@
 | 首条相关率（57 条人工标注集，P0-A） | Top1 93%（53/57，门禁 ≥85%）· Top3 98%（56/57，门禁 ≥95%）；已知未命中：二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9）。泛词接受集按「条目中文名含查询词」口径扩收（厚涂/漫画，2026-12-26） |
 | 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `tests/independent_coverage.py` |
 | 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |
-| 测试总量 | smoke 24 · dataset 19 · mcp 12 · UI 32 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条） | `tests/` |
+| 测试总量 | smoke 14 · UI 34 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条）；dataset/MCP 测试随实现移除（终审 D3） | `tests/` |
 | 浏览器检查 | UI 32 / 32；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
 
@@ -29,6 +29,7 @@
 
 | 编号 | 内容 | 结果 |
 |---|---|---|
+| 第一性原理终审执行（2026-12-26） | 所有者批准终审 D1–D6 全部采纳并逐项落地：Pages 改走 Actions artifact 工作流（推送与 Settings 一步待所有者完成）；smoke 删文档计数断言、CI 合并 browser+lighthouse；taxonomy 计数出源文件、条目标签构建派生（删过期 meta/modifier_groups）；dataset/MCP 冻结实现移除；research/ 缩编至仅留物化脚本（并修其失效引用）；移动端 390px 截断修复并断言化；原作图改本地优先；许可证拆分 MIT/CC BY + og 元信息 | 见《第一性原理终审与部署方案》附执行记录 |
 | 所有者裁定（2026-12-26） | 不做图片生成：自有样图试点否决、试点图已移除；参考图只用真实来源（AGENTS「本站不生成图片」）。A 支补图只走 clio 映射与 PD 原作查询 | 见《决策执行报告》§4 |
 | 218 分类落地（2026-12-26） | 所有者确认 coverage_candidates §6 后执行：新条目 7（corporate memphis、lowbrow、horror manga、pin-up、giallo/grindhouse、cloisonnism、tattoo flash；B 类两条经第一性原理复核升立项）+ 修饰 3（butterfly lighting、backlit portrait lighting 入光影色调组；dutch angle 单开「构图」组，build 枚举 + 模板三处同步）+ 别名 138 落数据；搜索基准 138→169、首条集 48→57；独立覆盖 47%→85% | `tests/independent_coverage.py`；见 coverage_candidates §6 状态行 |
 | 决策执行（2026-12-26） | 用户批准续审六个决策点并全部按建议执行：P0-A 首条门禁（零结果上限 25%→15% + Top1/Top3 门禁，反向验证权重拍平后 Top1 90%→79% 破线）；P0-B 构建双向引用校验（补 `light-painting-trails` 档案）+ 色彩规则单实现；P0-D 移动端首条 699→266px 并断言化；P1-B 碎片降层（6 条入修饰、8 条折变体）+ 修饰去二次元化（35 条，构建门禁）；P1-C 别名治理（≥3 目标归零）；P1-D 新增 5 条（美柔汀/灰色单色画/夜视/X光/卫星影像）+ 故事板标签；P1-E 家族配额改证据制（2 家族豁免登记）；P1-A clio 扩映射 +28（23 目视新选 + 5 历史配对回填）（自有样图试点后经所有者否决、图已移除，见上行）；P2-A MCP/dataset 冻结 experimental；P2-C 文档计数收敛与本表对账 | 见《决策执行报告-2026-12-26》；`build --check` warnings=0、138/138 用例、bench 首条门禁全绿 |
@@ -95,7 +96,7 @@
 |---|---|---|---|
 | P2-1(c) | 结构化视觉要素 `visual_zh` | **已完成** | — |
 | P2-1(b) | 可选外链参考图（clio 图库 72 条；Wikimedia Commons 关键词首条 11 条） | **已完成** | 见第 1 节与第 3 节；用户已接受外链；Commons 规则见 2026-12-25 决策 |
-| P2-1(a) | 每条配 1 张自有样图（约 +3–5MB，WebP base64 内嵌） | 未开始 | 样图来源未定：AI 生成（有「用哪个模型定义画风」的偏置）还是人工拍摄；是否接受体积 |
+| P2-1(a) | 每条配 1 张自有样图（约 +3–5MB，WebP base64 内嵌） | **已否决** | 所有者已裁定不做自有样图：AI 生成有偏置、人工拍摄成本高；参考图只用真实来源三类（见第 1 节首行与《决策执行报告》§4） |
 | P2-2 | 轻持久化：收藏、最近复制、深链 `#e=<id>`、参考图开关 | **已完成** | 见第 1 节 |
 | P2-3 | 无障碍与分享，Lighthouse 进 CI | **已完成（CI 待实跑）** | `.github/workflows/ci.yml` 的 `lighthouse` 任务，门槛 ≥0.9；本地三项 1.0 |
 
@@ -105,13 +106,14 @@
 |---|---|---|---|
 | P3-1 | 生产链归档：`scripts/` 的一次性导入脚本移入 `research/` | **已完成** | 已归档至 `research/`（见 §1 P3′）；保留作研究层重跑能力 |
 | P3-2 | 移除 neat-freak 技能目录（`.agents/skills/neat-freak/`） | **延后**（用户：不急） | **删除性操作**，需要用户明确同意后再做 |
-| P3-3 | 数据资产化：以受控词表发布（HF dataset / Zenodo） | **冻结（2026-12-26 决策）** | dataset/MCP 转 experimental：不单独发文、不维护版本号、不再与网页检索同步；正式发布另行拍板 |
-| P3-4 | 两个事实源（`styles.json`、`taxonomy.json`）加 JSON Schema，并进 CI | **已完成** | `dataset/schema.json` 随构建生成并校验（冻结后 CI non-blocking） |
+| P3-3 | 数据资产化：以受控词表发布（HF dataset / Zenodo） | **已移除（终审 D3 选项 A）**，正式发布另行拍板 | `data/*.json` 本身即数据集（origin 标记许可）；原 dataset 导出与 MCP 已删，需要时从 git 历史恢复 |
+| P3-4 | 两个事实源（`styles.json`、`taxonomy.json`）的结构校验进 CI | **已完成（2026-12-26 改版）** | JSON Schema 方案随 dataset 移除；现由 `tools/build.py --check` 硬校验字段、唯一性、引用完整性与家族证据制 |
 
 ## 5. 决策日志
 
 | 日期 | 决策 | 依据 |
 |---|---|---|
+| 2026-12-26 | 第一性原理终审 D1–D6 全部采纳并执行：部署改走 Actions artifact；删 dataset/MCP 冻结实现；taxonomy 计数与条目标签退出源文件（payload 派生）；原作图本地优先；移动端截断修复；报告停止双份 html；以真实用户任务测试（上线后）替代自出题基准作为下一把尺子 | 终审报告 §3 实测：线上 404 未部署、原作远程中位 288 KB vs 本地 10 KB、29 提交中文档 churn 量化；逐批提交见 git log（b2dea60 起） |
 | 2026-12-26 | 发布前整理提交历史：26 → 19 个提交，统一作者身份与 `<type>(<scope>):` 前缀，纯文档计数同步的碎提交并入相邻提交；内容零改动（`HEAD^{tree}` 整理前后同为 `275a9ba`） | 仓库即将公开，历史是给外人看的界面；三条不同的作者身份与每两小时一次「计数同步」提交只会稀释真正的变更。对照表见 `docs/reports/README.md` |
 | 2026-12-26 | 项目边界收敛到仓库一个文件夹：四份实施报告与作者原始方案进 `docs/reports/`（原方案一字不改、只换位置），仓库外的一次性脚本/原型/截图删除；被引用的度量改为仓库内可复现（`tests/bench_zero_result.py`） | 「项目本身就是那个文件夹」——报告是证据不是产物，留在仓库外迟早与代码脱节；同时按 neat-freak 规则消灭所有指向不存在路径的文档引用 |
 | 2026-12-25 | 近义对合并 6 组、保留 3 组，理由写入审读记录 | 逐条读全文后判定；Jaccard 为假阳性的两组保留 |
@@ -146,7 +148,7 @@
 
 ```bash
 python3 tools/build.py --check        # 结构与引用校验（失败即阻断）
-python3 tools/build.py                # 生成 index.html 并同步分类计数
+python3 tools/build.py                # 生成 index.html
 python3 tests/smoke.py                # 文档计数、许可范围、产物同步、内联 JS 语法
 python3 tests/audit_data.py           # 数据审计（报告）
 python3 tests/coverage_probe.py       # 覆盖率探针（报告）
@@ -162,7 +164,7 @@ CHROME_PATH=/path/to/chrome python3 tests/lighthouse_gate.py   # 需要 npx 与 
 
 ## 7. 维护规则提醒
 
-- 分类结构只在 `data/taxonomy.json` 定义；计数由构建生成，不手改。
+- 分类结构只在 `data/taxonomy.json` 定义；源文件不存计数，条目不存 branch_label/sub_label（均构建派生）。
 - 合并、删除、大类调整须用户确认。
 - 新增条目必须写明 `origin`，且与实际来源一致；IP/品牌/艺术家名只进别名。
 - 外链图片只允许 `data/gallery_map.json` 声明的来源（clio 图库、Wikimedia Commons）；再新增图源须用户确认。

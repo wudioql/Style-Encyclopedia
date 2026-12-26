@@ -277,3 +277,23 @@ curl -sI https://wudioql.github.io/Style-Encyclopedia/ | head -n 1        # 期�
 - 外链健康：171 条图源 HEAD 检查 171/171 返回 200（脚本为本轮临时脚本，结论可按 §9 的浏览器门禁在浏览器侧复现：开任意详情页看图是否加载）。
 - 截图（本轮新拍，1440×900 / 390×844，阻断 CDN 的回落图为路由拦截后拍摄）：`img/fp-desktop-home.webp`、`img/fp-search-shuimo.webp`、`img/fp-detail-cel-render.webp`、`img/fp-mobile-home.webp`、`img/fp-mobile-search.webp`、`img/fp-subpath-offline-fallback.webp`。
 - 未修改内容：`index.html`、`dataset/`、`data/` 本轮构建后与基线逐字节一致（SHA-256 比对通过）。
+
+## 附二：执行记录（2026-12-26，D1–D6 全量落地）
+
+所有者批准 §7 全部决策后逐批执行（基线提交 `b2dea60` 含上一轮的部署工作流与本报告本身）：
+
+| 批次 | 提交 | 内容 | 验证 |
+|---|---|---|---|
+| research 缩编（P2-2） | `2c1a6ff` | 删 7 个一次性候选池脚本，仅留 `materialize_specs.py`；顺带修它两处失效引用（`build/`→`tools/` 路径、三元组解包，此前实际已损坏）；`production.md` 改写为路线①为主 | `materialize_specs.py --dry-run` 通过；smoke 全绿 |
+| 单一真相源 + 删 dataset/MCP（P1-1/P1-2/P2-1A） | `6553a44` | taxonomy 删 100 个 `count` 与过期 `modifier_groups`；styles 删过期 `meta`（314≠360）与 720 个自带标签字段，构建派生注入 payload；删 `dataset/` 导出、`mcp/`、两套测试；`build.py` 479→350 行 | `build --check` warnings=0；payload 标签/计数核验；重建 SHA-256 不变；smoke/audit/探针全绿 |
+| CI 与 smoke 瘦身（P0-2/P1-3） | `29f7737` | smoke 24→14 项（删 10 项文档计数断言）；CI 三 job 合并为二，删 report-only 步骤与单装 Node | smoke OK；YAML 校验通过 |
+| 移动端修复（P0-3） | `8ad4bdb` | ≤460px 隐藏展开/收起全部（别处有同功能入口）、参考图开关保留文字；chips 横向滚动+渐隐；桌面隐藏 chips（常驻大纲已覆盖） | `browser_ui` 34/34（新增控件完整在屏断言，原 A2 断言同步新设计）；截图 `img/fp2-mobile-fixed.webp`、`img/fp2-desktop-home.webp` |
+| 原作图本地优先（P1-4/D4） | `ca65c80` | `kind=original` 先加载仓库 WebP（中位 10 KB），本地缺失回落远程原图；外链图策略不变 | `browser_p2` §8：本地 src 直连、零博物馆请求、阻断本地后回落远程，全 PASS；子路径实测图 `img/fp2-subpath-localfirst.webp` |
+| 许可证拆分 + og（P2-3/D6） | `0b9a833` | `LICENSE` 改 MIT（代码），原 CC BY 全文移入 `LICENSE-DATA`（数据）；页面补 `og:url`/`og:image`/`twitter:card`；Pages artifact 带两份许可证 | smoke 许可断言全绿；本地 staging 子路径 200 |
+| 文档收尾（本节） | 本节所在提交 | README/AGENTS/ROADMAP 同步至新模型（删 dataset/MCP 章节、字段定义、状态行）；`fp2-*` 截图存档 | 全量门禁复跑全绿（见下） |
+
+**最终全量复跑（本节提交前实测）**：`build --check` warnings=0；smoke 14/14；audit 悬空/残留计数全 0；`browser_ui` 34/34、`browser_search` ALL PASS、`browser_p2` ALL PASS（含 §8）、搜索基准 170/170、零结果率 8%、Top1 93%/Top3 98%、检索中位 9.6 ms；Lighthouse 无障碍/最佳实践/SEO 均 1.0；重建产物 SHA-256 与已提交一致。
+
+**未执行、需所有者完成的一步**：D1 的推送与仓库 Settings → Pages → Source 选 GitHub Actions（沙箱无 GitHub 凭据）。在你的机器上 `git push origin main` 后于网页端完成该设置，Actions 的 pages 工作流即会发布。
+
+**明确未动**：`.agents/skills/neat-freak/` 按既有「延后」裁定保留在仓库（P3）；`index.html` 仍入库（D2 采纳「dataset 先去、index 暂留」）；检索引擎参数与语料内容未改（Top-miss 四条维持已知状态）。

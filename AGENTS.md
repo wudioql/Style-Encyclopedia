@@ -21,9 +21,9 @@
 
 ```
 index.html                  构建产物（生成，勿手改，改完重跑构建）
-data/taxonomy.json          分类结构事实源：大类/子类/家族名称与顺序；计数由构建生成
+data/taxonomy.json          分类结构事实源：大类/子类/家族名称与顺序；不存计数（只在构建 payload 中）
 data/styles.json            内容事实源：entries / modifiers / content_tags / variant_archive
-tools/build.py              校验 + 分类计数同步 + 页面生成
+tools/build.py              校验 + 标签/计数派生 + 页面生成
 tools/template.html         页面模板与样式（仅版式与交互，不硬编码条目数据）
 tools/serve_gzip.py         本地预览服务器（按需 gzip，用来复现线上传输体积）
 tests/smoke.py              冒烟测试：构建校验、产物同步、文档计数、许可范围、内联 JS 语法
@@ -77,7 +77,7 @@ python3 research/materialize_specs.py
 | `content_tags` | 题材/用途标签（当前 74） | 横向层，拼在风格之后表题材 |
 | `variant_archive` | 已折叠变体与被合并条目的全文档案（当前 86，`disposition` 取值 `variant` / `merged` / `tag_alias`） | 不渲染进页面；条目上只保留变体名称索引供搜索 |
 
-条目字段：`id`（kebab-case，发布后永不变更）、`name_zh`、`name_en`、`impression_zh`、`texture_phrase_en`、`origin`（`MegaStyle 筛选改写` / `常识补全` / `项目补写`，定义见 `docs/provenance.md`）、`aliases`、`branch` / `branch_label` / `family` / `sub_id` / `sub_label`、`tags`、`variants`（元素为 `{id, name_zh, name_en}`）。
+条目字段：`id`（kebab-case，发布后永不变更）、`name_zh`、`name_en`、`impression_zh`、`texture_phrase_en`、`origin`（`MegaStyle 筛选改写` / `常识补全` / `项目补写`，定义见 `docs/provenance.md`）、`aliases`、`branch` / `family` / `sub_id`（`branch_label`/`sub_label` 不存，由构建从 taxonomy 派生）、`tags`、`variants`（元素为 `{id, name_zh, name_en}`）。
 
 修饰与标签字段相同，另有 `group`（修饰分组）或 `from_family`（旧家族来源，须为现行家族名或留空；题材标签的 `group` 为 6 个题材域之一，用于侧栏分组）。
 
@@ -92,7 +92,7 @@ python3 research/materialize_specs.py
 每次交付前必须运行并通过：
 
 1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、家族存在于分类文件、家族证据制（≥3 条可区分配方，恰好 3 条须在 `FAMILY_EXEMPTIONS` 登记）、子类计数与大类总数对平。
-2. `python3 tools/build.py` —— 重新生成 `index.html` 并同步 `data/taxonomy.json` 计数；检查输出条数与预期一致。
+2. `python3 tools/build.py` —— 重新生成 `index.html` （taxonomy 计数与条目标签只在 payload 中派生，不回写源文件）；检查输出条数与预期一致。
 3. `python3 tests/smoke.py` —— 冒烟测试（文档计数与数据一致、MegaStyle 来源 125 项与许可范围声明在位、产物与数据同步）。
 4. `SE_URL=http://127.0.0.1:8010/index.html python3 tests/bench_zero_result.py` —— 零结果率（≤15%）+ 首条相关率门禁（Top1 ≥85% / Top3 ≥95%），需先起本地服务（`python3 -m http.server 8010`）。
 5. `tests/browser_ui.py` / `tests/browser_search.py` / `tests/browser_search_cases.py` / `tests/browser_p2.py`（同上 `SE_URL`）—— 浏览器套件，搜索基准通过率 ≥90%。
@@ -108,11 +108,11 @@ python3 research/materialize_specs.py
 
 ## 7. 分类与内容硬边界
 
-- **分类结构以 `data/taxonomy.json` 为唯一事实源**：大类、子类、家族的名称与顺序只在这里定义；条目上的 `branch` / `family` / `sub_id` 必须与之逐字一致（构建会校验）。分类文件里的计数由构建生成，禁止手改数字。
+- **分类结构以 `data/taxonomy.json` 为唯一事实源**：大类、子类、家族的名称与顺序只在这里定义；条目上的 `branch` / `family` / `sub_id` 必须与之逐字一致（构建会校验）。分类文件不存计数（只在构建 payload 中计算）；条目不存 `branch_label`/`sub_label`，存了会校验报错。
 - **四级结构**：大类 → 子类 → 家族 → 条目。虚拟主轴为 A1 二维、A2 二点五维、A3 三维、A4 数字原生（像素/故障/复古）；其余大类按媒介出身分工（摄影=相机、传统=物理媒材、D 平面装饰=图形传达与版式约束）。
 - **家族成立规则（证据制，2026-12-26 修订）**：家族须有至少 3 条彼此可区分的配方；恰好 3 条须在 `tools/build.py` 的 `FAMILY_EXEMPTIONS` 登记证据理由，少于 3 条不成家族。处理顺序不变：补足真正的独立配方 → 并入相邻家族做条目（打标签区分）→ 折叠为变体（进宿主条目 `variants`，全文进 `variant_archive`）。禁止为凑条数保留碎片条目。
 - **合并与删除**：条目合并/删除必须有用户明确确认。合并保留原 `id` 与名称索引（搜索仍可命中）；删除须把全文移入 `variant_archive` 并注明 `disposition`，不得静默丢弃文本。禁止仅因“感觉重复”直接删条目。
-- **分类归属（用户确认 2026-12-25）**：数字原生（像素/故障/复古）归 A 支 A4 子类；D 为独立的平面装饰与图形大类，页面不提供并入开关。再调整归属属于结构变更，须用户确认，并同步条目的 `branch`/`branch_label`/`sub_id`/`sub_label`、`taxonomy.json` 结构、README 分类表。
+- **分类归属（用户确认 2026-12-25）**：数字原生（像素/故障/复古）归 A 支 A4 子类；D 为独立的平面装饰与图形大类，页面不提供并入开关。再调整归属属于结构变更，须用户确认，并同步条目的 `branch`/`sub_id`/`family`、`taxonomy.json` 结构、README 分类表。
 - **横向层不占家族**：修饰与题材标签不设家族、不可晋升大类；确属完整画风的修饰/标签须经确认后升格为条目并移池。
 - **写作标准**：
   - `name_en` 是可直接粘贴的英文风格短语，只写技法、质感、光影关系；不含具体对象、场景主体、品牌、作品与人名，不含具体色名（“高饱和/低对比”这类关系词可以）；
@@ -133,14 +133,11 @@ python3 research/materialize_specs.py
 - 图片必须 `loading="lazy"` + 显式宽高 + `decoding="async"`，并且能在页面关闭、断网时隐藏或回落本地副本；打开首页不得请求任何图片。
 - 改版式只动 `tools/template.html`；改内容只动 `data/`；改完重跑构建，禁止直接编辑 `index.html` 作为交付手段。
 
-## 8.5 数据集与 MCP（experimental，2026-12-26 冻结）
+## 8.5 数据集（即 data/*.json 本身）
 
-- **状态**：dataset/MCP 已冻结为 experimental（决策#1）：不再单独发布、不维护版本号、不再投入检索同步。`tools/build.py` 仍顺带导出 `dataset/`（成本近零，保持产物一致），CI 中 dataset/MCP 测试为 non-blocking（report-only）。
-- `dataset/` 是**构建产物**（与 `index.html` 同级），由 `tools/build.py` 从 `data/` 生成：`styles.json`（全量）、`schema.json`、`presets.json`、`styles-commercial.json`（剔除 MegaStyle 来源记录）。禁止手改，改 `data/` 后重跑构建。
-- 记录级许可字段 `commercial_ok` 由 `origin` 派生（`MegaStyle 筛选改写` → false），不要手填。
-- `mcp/server.py` 只用标准库，读 `dataset/styles.json`。冻结后网页端检索规则（`tools/template.html` 的 `FIELDS`）的更新**不再同步**到 MCP 端，两端结果可能不一致；正式发布时再行对齐或抽共享规格。
-- 测试：`tests/test_dataset.py`（schema/漂移/许可/预设）、`tests/test_mcp.py`（握手与 5 个工具），CI 中 non-blocking。
-
+- **状态**：独立 dataset 导出与 MCP server 已于 2026-12-26 终审移除（决策 D3 选项 A）：冻结中间态的维护成本（第二套检索引擎实现、两套测试、793 KB 入库产物）高于收益。需要恢复时从 git 历史取回当时的 `dataset/` 导出逻辑、`mcp/server.py` 与对应测试。
+- `data/styles.json` 本身即机器可读数据集（四池：entries / modifiers / content_tags / variant_archive）；可商用子集 = `origin` 不为 `MegaStyle 筛选改写` 的记录，`origin` 字段即许可标记，不另设 `commercial_ok`（见 README「许可」）。
+- 分类计数与条目标签只在页面 payload 中派生，不回写 `data/`（见 §7）。
 ## 9. Git 工作流与提交规范
 
 - 提交前缀：`content:`（条目/分类数据）/ `fix:`（脚本或模板修复）/ `chore:`（文档与结构整理）。
@@ -159,7 +156,7 @@ python3 research/materialize_specs.py
 
 ## 11. 常见陷阱
 
-- 直接改 `index.html` → 下次构建被覆盖；手改 `taxonomy.json` 计数 → 构建重算覆盖（要改就改名称/归属/顺序）。
+- 直接改 `index.html` → 下次构建被覆盖；往 `taxonomy.json` 手写 `count` 或往条目手写 `branch_label`/`sub_label` → 校验报错（计数与标签只在构建 payload 中派生）。
 - 新增条目只写进数据、没在分类文件登记家族 → 校验报错；先登记家族（证据制：≥3 条可区分配方，恰好 3 条须登记豁免）再加条目。
 - 修饰/标签误升为条目（或反之）→ 分层混乱；升降池按 §7 流程确认并同步所在池。
 - 变体折叠忘记同步 `variant_archive` → 全文丢失；折叠必须同时留档案与宿主索引。
