@@ -31,7 +31,8 @@ tools/template.html         页面模板与样式（仅版式与交互，不硬�
 docs/ROADMAP.md              路线图、状态、决策日志与验证命令（长期计划的唯一位置）
 docs/provenance.md          数据来源说明：构成、方法、边界与引用
 docs/production.md          条目生产全流程：下载/切桶/路由/筛选/物化与合并补充细则
-scripts/                    生产链脚本（download/extract/analyze/screen/materialize，可选研究层）
+research/                   一次性生产链脚本存档（download/extract/analyze/screen/materialize）
+scripts/                    仍在用的图源脚本（fetch_style_images / build_clio_gallery_map / gallery_commons）
 data/bucket_map.json        桶名显式路由映射（生产用配置，入仓库）
 .agents/skills/neat-freak/  会话收尾时的文档/记忆同步 skill（流程见其 SKILL.md）
 README.md                   面向人的使用与分类说明
@@ -55,13 +56,13 @@ python3 tools/build.py --check
 python3 -m http.server 8000
 
 # 条目生产链（可选研究层，工作在 work_data/，见 docs/production.md）
-python3 scripts/download_sources.py
-python3 scripts/extract_buckets.py
-python3 scripts/analyze_buckets.py
-python3 scripts/screen_candidates.py
+python3 research/download_sources.py
+python3 research/extract_buckets.py
+python3 research/analyze_buckets.py
+python3 research/screen_candidates.py
 # 填写 work_data/candidate_specs.json 后：
-python3 scripts/materialize_specs.py --dry-run
-python3 scripts/materialize_specs.py
+python3 research/materialize_specs.py --dry-run
+python3 research/materialize_specs.py
 ```
 
 ## 5. 数据模型
@@ -170,7 +171,8 @@ python3 scripts/materialize_specs.py
 | `docs/provenance.md` | 数据来源构成、筛选改写方法、分类形成逻辑与局限 |
 | `docs/production.md` | 条目生产全流程（下载/切桶/路由/筛选/合并补充）与脚本契约 |
 | `data/bucket_map.json` | 桶名到家族的显式路由映射与抛弃留痕 |
-| `scripts/` | 生产链脚本（仅标准库；日常构建不依赖） |
+| `scripts/` | 仍在用的图源脚本（仅标准库；日常构建不依赖） |
+| `research/` | 一次性生产链脚本存档，见 `research/README.md` |
 | `LICENSE` | CC BY 4.0（原创内容）。`origin = MegaStyle 筛选改写` 的 125 项仅限研究与教育用途，见 README「许可」与 `docs/provenance.md` |
 | `data/taxonomy.json` | 分类结构事实源（大类/子类/家族/说明，计数生成） |
 | `data/styles.json` | 内容事实源（条目/修饰/标签/变体档案） |

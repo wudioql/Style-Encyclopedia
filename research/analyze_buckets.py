@@ -13,7 +13,7 @@ Outputs (default under work_data/):
 - dropped.json   [{bucket, count, reason}]
 
 Usage:
-    python3 scripts/analyze_buckets.py [--buckets work_data/buckets.json]
+    python3 research/analyze_buckets.py [--buckets work_data/buckets.json]
         [--map data/bucket_map.json] [--taxonomy data/taxonomy.json]
 """
 import argparse

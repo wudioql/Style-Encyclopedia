@@ -21,7 +21,7 @@ Inputs (either or both):
   without it.
 
 Usage:
-    python3 scripts/extract_buckets.py [--csv work_data/raw/metadata.csv]
+    python3 research/extract_buckets.py [--csv work_data/raw/metadata.csv]
                                        [--pkl work_data/raw/style_indices.pkl]
                                        [--out work_data/buckets.json] [--min-count 10]
 """

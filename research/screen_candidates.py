@@ -16,7 +16,7 @@ Buckets reach the templates only through data/bucket_map.json routing
 template for hand-written entries (origin 项目补写） in an existing family.
 
 Usage:
-    python3 scripts/screen_candidates.py [--buckets work_data/buckets.json]
+    python3 research/screen_candidates.py [--buckets work_data/buckets.json]
         [--map data/bucket_map.json] [--data data/styles.json]
         [--out work_data/candidate_specs.json]
         [--supplement-family "家族名"] [--top N]

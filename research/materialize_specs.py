@@ -16,7 +16,7 @@ Actions:
             `variants`, full text goes to `variant_archive`
 
 Usage:
-    python3 scripts/materialize_specs.py [specs.json] [--dry-run]
+    python3 research/materialize_specs.py [specs.json] [--dry-run]
 """
 import argparse
 import copy

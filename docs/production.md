@@ -11,34 +11,34 @@ Style Encyclopedia 的 352 条条目按本文流程生产：MegaStyle 候选池 
 ## 总流程
 
 ```
-scripts/download_sources.py   MegaStyle 数据集公开文件（metadata.csv / style_indices.pkl）
+research/download_sources.py   MegaStyle 数据集公开文件（metadata.csv / style_indices.pkl）
   → work_data/raw/ + source_manifest.json（字节数 + SHA-256）
-scripts/extract_buckets.py    按归一化风格头切桶，统计 facet 分布
+research/extract_buckets.py    按归一化风格头切桶，统计 facet 分布
   → work_data/buckets.json
-scripts/analyze_buckets.py    经 data/bucket_map.json 显式路由（不猜分类）
+research/analyze_buckets.py    经 data/bucket_map.json 显式路由（不猜分类）
   → work_data/digest.md / unrouted.json / dropped.json
-scripts/screen_candidates.py  路由桶 → 候选规格模板（文本留空待填）
+research/screen_candidates.py  路由桶 → 候选规格模板（文本留空待填）
   → work_data/candidate_specs.json
 人工/LLM 按准入三问填写规格（见第 4 节）
-scripts/materialize_specs.py  全量校验 → 物化进 data/styles.json → 重新构建站点
+research/materialize_specs.py  全量校验 → 物化进 data/styles.json → 重新构建站点
   → data/styles.json + index.html（失败则什么都不写）
 ```
 
 一键命令（在仓库根目录）：
 
 ```bash
-python3 scripts/download_sources.py
-python3 scripts/extract_buckets.py
-python3 scripts/analyze_buckets.py
-python3 scripts/screen_candidates.py
+python3 research/download_sources.py
+python3 research/extract_buckets.py
+python3 research/analyze_buckets.py
+python3 research/screen_candidates.py
 # 填写 work_data/candidate_specs.json 的文本字段
-python3 scripts/materialize_specs.py --dry-run   # 先预检
-python3 scripts/materialize_specs.py             # 通过后写入并重建
+python3 research/materialize_specs.py --dry-run   # 先预检
+python3 research/materialize_specs.py             # 通过后写入并重建
 ```
 
 ## 第 1 步：下载来源文件
 
-`scripts/download_sources.py` 通过 Hugging Face 数据集公开 API（`tencent/MegaStyle-1.4M`，引用见 `docs/provenance.md`）获取文件列表，只下载切桶所需的两个表文件：
+`research/download_sources.py` 通过 Hugging Face 数据集公开 API（`tencent/MegaStyle-1.4M`，引用见 `docs/provenance.md`）获取文件列表，只下载切桶所需的两个表文件：
 
 | 文件 | 内容 | 量级 |
 |---|---|---|
@@ -51,7 +51,7 @@ python3 scripts/materialize_specs.py             # 通过后写入并重建
 
 ## 第 2 步：切桶（提取）
 
-`scripts/extract_buckets.py` 把来源文件按**归一化风格头**聚合为“桶”：
+`research/extract_buckets.py` 把来源文件按**归一化风格头**聚合为“桶”：
 
 - 归一化：小写、连字符/下划线/斜杠转空格、去标点、合并空白（`3d-cartoon rendering` 与 `3d cartoon rendering` 是同一个桶）；
 - CSV 路径：优先按表头名定位 facet 列（`medium / brushwork / surface|texture / pattern / edge|outline / color / light`），无表头时回退到历史列位；
@@ -78,7 +78,7 @@ python3 scripts/materialize_specs.py             # 通过后写入并重建
 
 ## 第 3 步：路由与分析（显式映射，不猜分类）
 
-`scripts/analyze_buckets.py` 依据 `data/bucket_map.json` 路由，格式为：
+`research/analyze_buckets.py` 依据 `data/bucket_map.json` 路由，格式为：
 
 ```json
 {
@@ -100,7 +100,7 @@ python3 scripts/materialize_specs.py             # 通过后写入并重建
 
 ## 第 4 步：筛选成规格（挑选与补充的决策点）
 
-`scripts/screen_candidates.py` 把已路由桶转成候选规格模板（`work_data/candidate_specs.json`）：预填桶名、次数、facet 摘要、建议大类/家族/子类、`origin=MegaStyle 筛选改写`，并自动计算两个提示——与现有条目的词元重叠（近重复风险）、桶名或 facet 中的主体/场景词。文本字段留空，由人或受控的 LLM 逐桶填写。
+`research/screen_candidates.py` 把已路由桶转成候选规格模板（`work_data/candidate_specs.json`）：预填桶名、次数、facet 摘要、建议大类/家族/子类、`origin=MegaStyle 筛选改写`，并自动计算两个提示——与现有条目的词元重叠（近重复风险）、桶名或 facet 中的主体/场景词。文本字段留空，由人或受控的 LLM 逐桶填写。
 
 填写前先过**准入三问**，不满足就不写条目：
 
@@ -129,7 +129,7 @@ python3 scripts/materialize_specs.py             # 通过后写入并重建
 
 ## 第 5 步：校验与物化（合并进数据集）
 
-`scripts/materialize_specs.py` 失败闭合执行：
+`research/materialize_specs.py` 失败闭合执行：
 
 1. **逐条校验规格**：id 格式与全局唯一、必填文本、`name_en` 硬规则（无 "in the style of"、无句号结尾、无具体色名）、与现有条目的中文名/英文名查重、归属存在于分类文件、修饰分组合法、变体宿主存在。主体/场景词与词数异常只给警告，由人判断。
 2. **在副本上应用批次**，再跑一遍站点级校验（家族 ≥4 条、计数对平、池间 id 唯一等，规则见 `AGENTS.md` §6）。
@@ -153,10 +153,10 @@ python3 scripts/materialize_specs.py             # 通过后写入并重建
 
 | 脚本 | 职责 | 主要输入 → 输出 |
 |---|---|---|
-| `scripts/download_sources.py` | 下载两个来源大文件并留哈希清单 | 数据集公开 API → `work_data/raw/`、`source_manifest.json` |
-| `scripts/extract_buckets.py` | 按风格头切桶、统计 facet | `metadata.csv` / `style_indices.pkl` → `buckets.json` |
-| `scripts/analyze_buckets.py` | 显式映射路由 + 渲染 digest | `buckets.json` + `data/bucket_map.json` → `digest.md` 等 |
-| `scripts/screen_candidates.py` | 桶 → 候选规格模板（含补充规格） | 路由结果 → `candidate_specs.json` |
-| `scripts/materialize_specs.py` | 校验并物化规格进数据集 | `candidate_specs.json` → `data/styles.json` + 站点重建 |
+| `research/download_sources.py` | 下载两个来源大文件并留哈希清单 | 数据集公开 API → `work_data/raw/`、`source_manifest.json` |
+| `research/extract_buckets.py` | 按风格头切桶、统计 facet | `metadata.csv` / `style_indices.pkl` → `buckets.json` |
+| `research/analyze_buckets.py` | 显式映射路由 + 渲染 digest | `buckets.json` + `data/bucket_map.json` → `digest.md` 等 |
+| `research/screen_candidates.py` | 桶 → 候选规格模板（含补充规格） | 路由结果 → `candidate_specs.json` |
+| `research/materialize_specs.py` | 校验并物化规格进数据集 | `candidate_specs.json` → `data/styles.json` + 站点重建 |
 
 `data/bucket_map.json` 是入仓库的配置（路由与抛弃留痕）；`work_data/` 下全部是可再生中间产物，不入库。

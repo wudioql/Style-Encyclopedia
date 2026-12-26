@@ -16,7 +16,7 @@ Behaviour:
 - Writes work_data/source_manifest.json recording path/bytes/url/sha256.
 
 Usage:
-    python3 scripts/download_sources.py [--work work_data] [--force]
+    python3 research/download_sources.py [--work work_data] [--force]
 """
 import argparse
 import hashlib
@@ -83,7 +83,7 @@ def main(argv=None):
     manifest = {
         "dataset": "tencent/MegaStyle-1.4M",
         "dataset_url": "https://huggingface.co/datasets/tencent/MegaStyle-1.4M",
-        "script": "scripts/download_sources.py",
+        "script": "research/download_sources.py",
         "files": files,
     }
     manifest_path = work / "source_manifest.json"

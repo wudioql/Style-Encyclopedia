@@ -86,7 +86,8 @@ python3 tools/build.py --check   # 只校验，不写文件
 ```
 docs/provenance.md              数据来源与制作方法说明
 docs/production.md              条目生产流程：下载、切桶、筛选、合并与补充（含脚本）
-scripts/                        生产链脚本（可选研究层，见 docs/production.md）
+research/                       一次性生产链脚本存档（见 research/README.md）
+scripts/                        仍在用的图源脚本（fetch_style_images 等）
 data/bucket_map.json            桶名到家族的显式路由映射（生产用配置）
 index.html                      构建产物（单文件站点，GitHub Pages 可直接发布根目录）
 data/taxonomy.json              分类骨架：大类 / 子类 / 家族 / 说明（计数由构建生成）
