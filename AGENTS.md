@@ -26,7 +26,7 @@ data/styles.json            内容事实源：entries / modifiers / content_tags
 tools/build.py              校验 + 标签/计数派生 + 页面生成
 tools/template.html         页面模板与样式（仅版式与交互，不硬编码条目数据）
 tools/serve_gzip.py         本地预览服务器（按需 gzip，用来复现线上传输体积）
-tests/smoke.py              冒烟测试：构建校验、产物同步、文档计数、许可范围、内联 JS 语法
+tests/smoke.py              冒烟测试：构建校验、产物同步、许可范围、参考图本地副本、内联 JS 语法
 tests/audit_data.py         数据审计（报告）；tests/coverage_probe.py 覆盖率探针（报告）；tests/independent_coverage.py 广度检查
 tests/browser_{ui,search,p2}.py  浏览器检查：界面、搜索与详情、参考图/收藏/深链/断网降级（需先起本地服务）
 tests/browser_search_cases.py    搜索基准（tests/search_cases.json，门槛 90%）
@@ -35,7 +35,7 @@ tests/lighthouse_gate.py    Lighthouse 门槛（需 CHROME_PATH）
 docs/ROADMAP.md             路线图、状态、决策日志与验证命令（长期计划的唯一位置）
 docs/provenance.md          数据来源说明：构成、方法、边界与引用
 docs/production.md          条目生产全流程：下载/切桶/路由/筛选/物化/合并补充
-docs/reports/               过程记录：原始方案、复审与实施报告（md 与自包含 html 并存）+ 配图联系表
+docs/reports/               过程记录：原始方案、复审与实施报告（早期报告 md/html 并存，后续为 md）+ 配图联系表
 research/                   仅留 materialize_specs.py（规格物化入闸）；原候选池生产链脚本已移除，见 docs/production.md 路线②
 scripts/                    仍在用的图源脚本（fetch_style_images 等，仅标准库）
 data/bucket_map.json        桶名显式路由映射（生产用配置，入仓库）
@@ -43,12 +43,12 @@ data/bucket_map.json        桶名显式路由映射（生产用配置，入仓�
 README.md / AGENTS.md       面向人的说明 / 面向代理的维护规则；LICENSE（代码 MIT）+ LICENSE-DATA（数据 CC BY 4.0）+ .gitignore
 ```
 
-数据流：改 `data/*.json` → `tools/build.py` → 校验通过后生成 `index.html` 并回写分类计数。
+数据流：改 `data/*.json` → `tools/build.py` → 校验通过后生成 `index.html`（计数与条目标签只在 payload 中派生，不回写源文件）。
 
 ## 4. 常用命令（在仓库根目录执行）
 
 ```bash
-# 完整构建（校验 + 同步计数 + 生成页面）
+# 完整构建（校验 + 派生计数/标签 + 生成页面）
 python3 tools/build.py
 
 # 只校验不写文件
@@ -93,7 +93,7 @@ python3 research/materialize_specs.py
 
 1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、家族存在于分类文件、家族证据制（≥3 条可区分配方，恰好 3 条须在 `FAMILY_EXEMPTIONS` 登记）、子类计数与大类总数对平。
 2. `python3 tools/build.py` —— 重新生成 `index.html` （taxonomy 计数与条目标签只在 payload 中派生，不回写源文件）；检查输出条数与预期一致。
-3. `python3 tests/smoke.py` —— 冒烟测试（文档计数与数据一致、MegaStyle 来源 125 项与许可范围声明在位、产物与数据同步）。
+3. `python3 tests/smoke.py` —— 冒烟测试（MegaStyle 来源 125 项与许可范围声明在位、产物与数据同步、参考图本地副本）。
 4. `SE_URL=http://127.0.0.1:8010/index.html python3 tests/bench_zero_result.py` —— 零结果率（≤15%）+ 首条相关率门禁（Top1 ≥85% / Top3 ≥95%），需先起本地服务（`python3 -m http.server 8010`）。
 5. `tests/browser_ui.py` / `tests/browser_search.py` / `tests/browser_search_cases.py` / `tests/browser_p2.py`（同上 `SE_URL`）—— 浏览器套件，搜索基准通过率 ≥90%。
 6. （可选）产物 JS 语法检查：把 `index.html` 里的 `<script>` 落盘为临时 `.js` 再 `node --check`；不要用进程替换。
@@ -130,7 +130,7 @@ python3 research/materialize_specs.py
   - `kind=original`：公有领域原作，**只允许** Cleveland Open Access 与 Art Institute of Chicago，许可仅 CC0/公有领域。必须同时给远程 URL 与仓库缩略图（`img/<id>.webp`，宽 400、WebP、≤60 KB）+ 来源页/馆藏号/作者/年代/材质/许可，`--check` 缺项即失败。这是唯一允许入库的图片。
   - `kind=render`：clio-style-preview 图库渲染图，仅外链，标注「图片许可未声明」。
   - `kind=keyword`：Wikimedia Commons 关键词首条，仅外链，许可须为 CC0/公有领域/CC BY/CC BY-SA，逐张核对。
-- 图片必须 `loading="lazy"` + 显式宽高 + `decoding="async"`，并且能在页面关闭、断网时隐藏或回落本地副本；打开首页不得请求任何图片。
+- 图片必须 `loading="lazy"` + 显式宽高 + `decoding="async"`，并且能在页面关闭、断网时隐藏或回落本地副本；打开首页不得请求任何图片。`gallery_map` 无 `w/h` 时模板按类型兜底尺寸（render 512×512、keyword 800×533，均为抽样实测），新增图源须先实测真实尺寸。关键交互状态改动（`aria-expanded` 同步、DOM 重建后焦点保持、搜索词 `?q=` 同步）必须过 `tests/browser_ui.py` 的对应断言，不能只靠目视。
 - 改版式只动 `tools/template.html`；改内容只动 `data/`；改完重跑构建，禁止直接编辑 `index.html` 作为交付手段。
 
 ## 8.5 数据集（即 data/*.json 本身）

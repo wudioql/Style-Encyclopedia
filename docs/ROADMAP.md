@@ -21,7 +21,7 @@
 | 首条相关率（57 条人工标注集，P0-A） | Top1 93%（53/57，门禁 ≥85%）· Top3 98%（56/57，门禁 ≥95%）；已知未命中：二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9）。泛词接受集按「条目中文名含查询词」口径扩收（厚涂/漫画，2026-12-26） |
 | 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `tests/independent_coverage.py` |
 | 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |
-| 测试总量 | smoke 14 · UI 34 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条）；dataset/MCP 测试随实现移除（终审 D3） | `tests/` |
+| 测试总量 | smoke 14 · UI 44 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条）；dataset/MCP 测试随实现移除（终审 D3） | `tests/` |
 | 浏览器检查 | UI 32 / 32；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
 
@@ -60,8 +60,8 @@
 | ③ 分类 | 数字原生（像素/故障/复古）移入 A 支为 A4；D 改为「平面装饰与图形」独立大类；D 并入开关删除；bucket_map 4 条路由修正 | 页面检查 31/31 |
 | 构建硬化 | 来源、变体处置、题材/修饰分组、from_family、visual_zh、图库映射的枚举与引用校验 | `build.py --check`：OK，6 条非阻断警告 |
 | P2-1(b) 外链参考图 | 详情页可选显示 clio-style-preview 图库的参考图（72 条），带图源与「图片许可未声明」说明；页面开关默认开启，断网或加载失败自动隐藏 | `browser_p2.py` 通过（含断网降级、移动端无横向溢出） |
-| P2-2 轻持久化 | localStorage `se.memo.v1`：收藏（≤200）、最近复制（≤8）、参考图开关；URL 深链 `#e=<id>` | `browser_p2.py` 通过 |
-| P2-3 无障碍与分享 | h1、meta description、og 标签、toast aria-live；本地 Lighthouse 三项 1.0（修复 `.etag` 对比度） | `lighthouse_gate.py` 通过（本地） |
+| P2-2 轻持久化 | localStorage `se.memo.v1`：收藏（≤200）、最近复制（≤8）、参考图开关；URL 深链 `#e=<id>`、搜索词 `?q=` | `browser_p2.py` 通过 |
+| P2-3 无障碍与分享 | h1、meta description、og 标签、toast aria-live；2026-12-26 四 skill 审计补齐可见焦点、减动效、键盘展开与焦点保持、搜索播报、`?q=` 分享链接；本地 Lighthouse 三项 1.0（修复 `.etag` 对比度） | `lighthouse_gate.py` 通过（本地）；`browser_ui.py` 44 项含无障碍断言 |
 
 ## 2. 未完成与待复核
 
@@ -113,6 +113,7 @@
 
 | 日期 | 决策 | 依据 |
 |---|---|---|
+| 2026-12-26 | 四设计 skill（Vercel / Anthropic frontend-design / taste-skill / ui-ux-pro-max）对照审计并落地无障碍与 UX 批：可见焦点、减动效、跳过链接、条目/标题键盘可达、`aria-expanded` 同步与焦点保持、搜索 srCount 播报、`?q=` URL 同步、缺尺寸图片兜底、触控目标与小字底线；随后 neat-freak 收尾对齐文档 | 审计报告 `docs/reports/Style-Encyclopedia-skills审计与优化-2026-12-26.md`；验证：browser_ui 44/44、搜索基准 170/170、Lighthouse 三项 1.0 |
 | 2026-12-26 | 第一性原理终审 D1–D6 全部采纳并执行：部署改走 Actions artifact；删 dataset/MCP 冻结实现；taxonomy 计数与条目标签退出源文件（payload 派生）；原作图本地优先；移动端截断修复；报告停止双份 html；以真实用户任务测试（上线后）替代自出题基准作为下一把尺子 | 终审报告 §3 实测：线上 404 未部署、原作远程中位 288 KB vs 本地 10 KB、29 提交中文档 churn 量化；逐批提交见 git log（b2dea60 起） |
 | 2026-12-26 | 发布前整理提交历史：26 → 19 个提交，统一作者身份与 `<type>(<scope>):` 前缀，纯文档计数同步的碎提交并入相邻提交；内容零改动（`HEAD^{tree}` 整理前后同为 `275a9ba`） | 仓库即将公开，历史是给外人看的界面；三条不同的作者身份与每两小时一次「计数同步」提交只会稀释真正的变更。对照表见 `docs/reports/README.md` |
 | 2026-12-26 | 项目边界收敛到仓库一个文件夹：四份实施报告与作者原始方案进 `docs/reports/`（原方案一字不改、只换位置），仓库外的一次性脚本/原型/截图删除；被引用的度量改为仓库内可复现（`tests/bench_zero_result.py`） | 「项目本身就是那个文件夹」——报告是证据不是产物，留在仓库外迟早与代码脱节；同时按 neat-freak 规则消灭所有指向不存在路径的文档引用 |
@@ -149,7 +150,7 @@
 ```bash
 python3 tools/build.py --check        # 结构与引用校验（失败即阻断）
 python3 tools/build.py                # 生成 index.html
-python3 tests/smoke.py                # 文档计数、许可范围、产物同步、内联 JS 语法
+python3 tests/smoke.py                # 许可范围、产物同步、参考图本地副本、内联 JS 语法
 python3 tests/audit_data.py           # 数据审计（报告）
 python3 tests/coverage_probe.py       # 覆盖率探针（报告）
 # 浏览器与 Lighthouse 检查（需先：python3 -m http.server 8010 --bind 127.0.0.1，在仓库根目录执行）
