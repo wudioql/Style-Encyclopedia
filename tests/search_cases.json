@@ -680,6 +680,22 @@
   [
    "轻小说",
    "tag:light-novel-illustration"
+  ],
+  [
+   "仰拍",
+   "mod:low-angle-view"
+  ],
+  [
+   "俯拍",
+   "mod:high-angle-view"
+  ],
+  [
+   "对称构图",
+   "mod:symmetrical-composition"
+  ],
+  [
+   "三分法",
+   "mod:rule-of-thirds-composition"
   ]
  ]
 }

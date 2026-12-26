@@ -39,7 +39,7 @@ SCENE_HINTS = {
     "portrait", "girl", "boy", "woman", "man", "cat", "dog", "bird",
     "flower", "forest", "ocean", "mountain", "cityscape", "landscape",
 }
-GROUPS = {"光影色调", "材质", "复古劣化"}
+GROUPS = {"光影色调", "材质", "复古劣化", "构图"}  # 与 tools/build.py 的修饰分组枚举、template 分组名单保持同源
 ORIGINS = {"MegaStyle 筛选改写", "常识补全", "项目补写"}
 POOLS = {"entry": "entries", "modifier": "modifiers", "tag": "content_tags"}
 

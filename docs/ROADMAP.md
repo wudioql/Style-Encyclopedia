@@ -9,7 +9,7 @@
 |---|---|---|
 | 条目 / 家族 | 360 / 43 | `python3 tools/build.py --check` |
 | 大类分布 | A 151 · B 59 · C 118 · D 32 | 同上 |
-| 修饰 / 题材标签 | 76 / 74 | 同上 |
+| 修饰 / 题材标签 | 80 / 74 | 同上 |
 | 变体别名 / 变体档案 | 85 / 86 | `python3 tests/smoke.py` |
 | 来源（条目） | 常识补全 163 · MegaStyle 筛选改写 110 · 项目补写 87 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
@@ -113,6 +113,7 @@
 
 | 日期 | 决策 | 依据 |
 |---|---|---|
+| 2026-12-26 | 「构图」组补齐四项修饰：仰拍视角、俯拍视角、对称构图、三分法构图（所有者批准的扩充名单；中心构图/负空间/广角/特写因与对称重叠或已有条目而不收）；修饰总数 76→80；顺带修物化脚本分组白名单缺「构图」（与 build/模板枚举同源） | 规格 `work_data/composition-modifiers-specs.json`（不入仓）；检索基准新增 4 例 `tests/search_cases.json` |
 | 2026-12-26 | 四设计 skill（Vercel / Anthropic frontend-design / taste-skill / ui-ux-pro-max）对照审计并落地无障碍与 UX 批：可见焦点、减动效、跳过链接、条目/标题键盘可达、`aria-expanded` 同步与焦点保持、搜索 srCount 播报、`?q=` URL 同步、缺尺寸图片兜底、触控目标与小字底线；随后 neat-freak 收尾对齐文档 | 审计报告 `docs/reports/Style-Encyclopedia-skills审计与优化-2026-12-26.md`；验证：browser_ui 44/44、搜索基准 170/170、Lighthouse 三项 1.0 |
 | 2026-12-26 | 第一性原理终审 D1–D6 全部采纳并执行：部署改走 Actions artifact；删 dataset/MCP 冻结实现；taxonomy 计数与条目标签退出源文件（payload 派生）；原作图本地优先；移动端截断修复；报告停止双份 html；以真实用户任务测试（上线后）替代自出题基准作为下一把尺子 | 终审报告 §3 实测：线上 404 未部署、原作远程中位 288 KB vs 本地 10 KB、29 提交中文档 churn 量化；逐批提交见 git log（b2dea60 起） |
 | 2026-12-26 | 发布前整理提交历史：26 → 19 个提交，统一作者身份与 `<type>(<scope>):` 前缀，纯文档计数同步的碎提交并入相邻提交；内容零改动（`HEAD^{tree}` 整理前后同为 `275a9ba`） | 仓库即将公开，历史是给外人看的界面；三条不同的作者身份与每两小时一次「计数同步」提交只会稀释真正的变更。对照表见 `docs/reports/README.md` |

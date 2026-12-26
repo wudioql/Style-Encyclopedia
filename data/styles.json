@@ -11663,6 +11663,83 @@
    ],
    "group": "构图",
    "from_family": ""
+  },
+  {
+   "id": "low-angle-view",
+   "name_zh": "仰拍视角",
+   "name_en": "low angle view",
+   "impression_zh": "机位压到主体脚边往上看，主体被托得高大，顶天立地，压迫感和英雄气一起扑面而来。",
+   "texture_phrase_en": "low angle view looking up from below, worm's-eye perspective, towering subject with dramatic foreshortening, imposing heroic viewpoint",
+   "origin": "项目补写",
+   "aliases": [
+    "仰拍",
+    "仰视",
+    "低角度视角",
+    "低机位",
+    "yangpai",
+    "low angle",
+    "low-angle"
+   ],
+   "group": "构图",
+   "from_family": ""
+  },
+  {
+   "id": "high-angle-view",
+   "name_zh": "俯拍视角",
+   "name_en": "high angle view",
+   "impression_zh": "机位抬到主体上方往下看，主体被压小、地面一览无余，有种俯瞰全局的掌控感。",
+   "texture_phrase_en": "high angle view looking down from above, bird's-eye overhead perspective, diminished subject against expansive ground plane, commanding top-down framing",
+   "origin": "项目补写",
+   "aliases": [
+    "俯拍",
+    "俯瞰",
+    "鸟瞰",
+    "俯视",
+    "高角度视角",
+    "fupai",
+    "high angle",
+    "bird's-eye view",
+    "top-down view"
+   ],
+   "group": "构图",
+   "from_family": ""
+  },
+  {
+   "id": "symmetrical-composition",
+   "name_zh": "对称构图",
+   "name_en": "symmetrical composition",
+   "impression_zh": "画面左右像照镜子一样一分为二，主体居中、两边镜像呼应，秩序与仪式感拉满。",
+   "texture_phrase_en": "perfect symmetrical composition, mirror symmetry along a central axis, balanced bilateral layout, centered formal alignment, ceremonial framing",
+   "origin": "项目补写",
+   "aliases": [
+    "对称",
+    "镜像对称",
+    "对称式构图",
+    "对称布局",
+    "duichen",
+    "symmetry",
+    "symmetric composition"
+   ],
+   "group": "构图",
+   "from_family": ""
+  },
+  {
+   "id": "rule-of-thirds-composition",
+   "name_zh": "三分法构图",
+   "name_en": "rule of thirds composition",
+   "impression_zh": "画面被横竖各切两刀分成九格，主体不居正中而是落在交叉点上，留白和呼吸感都出来了。",
+   "texture_phrase_en": "rule of thirds composition, subject placed on intersecting grid points, off-center placement with breathing room, dynamic balanced layout",
+   "origin": "项目补写",
+   "aliases": [
+    "三分法",
+    "九宫格构图",
+    "三分构图",
+    "sanfenfa",
+    "rule of thirds",
+    "rule-of-thirds"
+   ],
+   "group": "构图",
+   "from_family": ""
   }
  ],
  "content_tags": [

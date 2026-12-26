@@ -17,7 +17,7 @@
 
 ### 2.1 摄影技法与镜头（最大缺口，三方都出现）
 候选：fisheye / 鱼眼、chromatic aberration / 色差、lens distortion / 镜头畸变、low-angle / high-angle 仰拍与俯拍、wide-angle / 广角、intentional camera movement / 主动相机移动、shutter drag / 快门拖影、backlighting / 逆光、halation / 光晕、cross process / 交叉冲洗、bleach bypass / 漂白旁路、kodachrome、Dutch angle / 荷兰角、butterfly lighting / 蝴蝶光、night photography、selfie、cosplay 摄影、vogue 杂志风、sitcom still。
-状态：A 类 fisheye、cross process、bleach bypass、halation 已入库（光晕与交叉冲洗为 B 类家族）；逆光、仰俯角、荷兰角仍建议作为修饰，未入库。
+状态：A 类 fisheye、cross process、bleach bypass、halation 已入库（光晕与交叉冲洗为 B 类家族）；逆光、蝴蝶光、荷兰角、仰拍、俯拍、对称构图、三分法构图已作为修饰入库（后五者在「构图」组，见 ROADMAP 决策日志）。
 
 ### 2.2 复古媒介与数字故障（3549 高频）
 候选：risograph / 孔版印刷（Riso）、xerox / 复印机噪点、lo-fi / 低保真、pixel sorting / 像素排序、CRT scanlines / 显像管扫描线、analog glitch / 模拟故障、distressed / 做旧破损、dreamcore、bioluminescent / 生物发光、mid-century / 中世纪现代、retro-futuristic / 复古未来。
