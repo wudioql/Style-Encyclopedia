@@ -9,17 +9,17 @@
   "attribution": "Style Encyclopedia · 画风百科（CC BY 4.0；MegaStyle 来源记录受限）"
  },
  "counts": {
-  "entries": 353,
-  "modifiers": 73,
+  "entries": 360,
+  "modifiers": 76,
   "content_tags": 74,
   "variant_aliases": 85,
   "variant_archive": 86
  },
  "by_branch": {
-  "A": 150,
+  "A": 151,
   "B": 59,
-  "C": 116,
-  "D": 28
+  "C": 118,
+  "D": 32
  },
  "taxonomy": {
   "branches": [
@@ -58,7 +58,7 @@
      },
      {
       "name": "黑白漫画与网点",
-      "count": 6
+      "count": 7
      },
      {
       "name": "韩漫与条漫",
@@ -121,12 +121,12 @@
       "count": 9
      }
     ],
-    "count": 150,
+    "count": 151,
     "subgroups": [
      {
       "id": "A1",
       "label": "A1 · 2D 虚拟绘画",
-      "count": 74,
+      "count": 75,
       "families": [
        {
         "name": "数字绘画与概念设定",
@@ -158,7 +158,7 @@
        },
        {
         "name": "黑白漫画与网点",
-        "count": 6
+        "count": 7
        },
        {
         "name": "韩漫与条漫",
@@ -329,7 +329,7 @@
      },
      {
       "name": "现代艺术运动",
-      "count": 23
+      "count": 25
      },
      {
       "name": "古典油画与学院",
@@ -364,7 +364,7 @@
       "count": 8
      }
     ],
-    "count": 116,
+    "count": 118,
     "subgroups": [
      {
       "id": "C1",
@@ -388,11 +388,11 @@
      {
       "id": "C2",
       "label": "C2 · 西方古典与近现代",
-      "count": 37,
+      "count": 39,
       "families": [
        {
         "name": "现代艺术运动",
-        "count": 23
+        "count": 25
        },
        {
         "name": "古典油画与学院",
@@ -455,15 +455,15 @@
      },
      {
       "name": "海报·矢量·绘本图形",
-      "count": 13
+      "count": 17
      }
     ],
-    "count": 28,
+    "count": 32,
     "subgroups": [
      {
       "id": "D1",
       "label": "D1 · 平面装饰与图形传达",
-      "count": 28,
+      "count": 32,
       "families": [
        {
         "name": "装饰艺术与平面构成",
@@ -471,7 +471,7 @@
        },
        {
         "name": "海报·矢量·绘本图形",
-        "count": 13
+        "count": 17
        }
       ]
      }
@@ -498,7 +498,10 @@
     "动画上色",
     "cel shading",
     "二次元平涂",
-    "sailulupingtudonghua"
+    "sailulupingtudonghua",
+    "naruto",
+    "osamu tezuka",
+    "cyberpunk: edgerunners"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -573,7 +576,8 @@
     "日系厚涂",
     "绘画感二次元",
     "painterly anime",
-    "rixihoutuhuihuagan"
+    "rixihoutuhuihuagan",
+    "breath of the wild"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -644,7 +648,10 @@
     "复古赛璐璐",
     "千禧动画",
     "90s anime",
-    "jiushiniandaifugusailulu"
+    "jiushiniandaifugusailulu",
+    "yoshiyuki sadamoto",
+    "satoshi urushihara",
+    "gainax"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -676,7 +683,8 @@
     "贴纸风",
     "可爱涂鸦",
     "kawaii",
-    "Qbantiezhituya"
+    "Qbantiezhituya",
+    "pastel-toned cute illustration"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -828,7 +836,10 @@
     "smooth reflective fabric",
     "silky",
     "fabric",
-    "silvmaofazhiwuxuanran"
+    "silvmaofazhiwuxuanran",
+    "sakimichan",
+    "loish ultrarealism",
+    "ilya kuvshinov"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -882,7 +893,10 @@
     "卡通渲染",
     "toon shading",
     "cel-shaded 3D",
-    "sanxuaner"
+    "sanxuaner",
+    "toon shader",
+    "zelda wind waker",
+    "street fighter iv"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -1044,7 +1058,17 @@
     "dark fantasy",
     "魔幻插画",
     "暗调CG",
-    "anheiqihuanshuzichahua"
+    "anheiqihuanshuzichahua",
+    "gris grimly",
+    "tim burton",
+    "castlevania concept art",
+    "gris grimly hyperrealism",
+    "bastien lecouffe-deharme fantasy",
+    "charlie bowater",
+    "splatterpunk horror illustration",
+    "tom bagshaw",
+    "anato finnstark",
+    "boris vallejo"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -1109,7 +1133,13 @@
     "stylized 3D",
     "软胶质感",
     "katong3Dxuanran",
-    "pixar"
+    "pixar",
+    "fortnite",
+    "modern super mario",
+    "star wars: the clone wars",
+    "the mitchells vs the machines",
+    "overwatch concept art",
+    "animal crossing"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -1273,7 +1303,12 @@
     "穆夏风",
     "藤蔓曲线",
     "装饰线条",
-    "xinyishuzhuangshixiantiao"
+    "xinyishuzhuangshixiantiao",
+    "bookplate illustration",
+    "c.f.a. voysey illustration",
+    "kay nielsen",
+    "alphonse mucha masterwork",
+    "modern klimt-inspired flat collage art"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -1310,7 +1345,8 @@
     "stepped",
     "阶梯几何",
     "装饰艺术阶梯",
-    "zhuangshiyishujihe"
+    "zhuangshiyishujihe",
+    "jean-gabriel domergue"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -1350,7 +1386,8 @@
     "矢量扁平",
     "渐变网格",
     "网格渐变",
-    "gradient mesh"
+    "gradient mesh",
+    "kurzgesagt"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -1380,7 +1417,9 @@
     "comic book",
     "图像小说",
     "粗黑线",
-    "meishimanhuacuxian"
+    "meishimanhuacuxian",
+    "x-men: the animated series",
+    "hellboy"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -1462,7 +1501,9 @@
     "合成器浪潮",
     "synthwave",
     "千禧复古",
-    "zhengqibohuaijiu"
+    "zhengqibohuaijiu",
+    "hyper synthwave",
+    "stranger things-inspired art"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -1493,7 +1534,8 @@
     "霓虹",
     "夜城",
     "机械改造",
-    "saibopengkenihongye"
+    "saibopengkenihongye",
+    "john wick-inspired neon photography"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -2154,7 +2196,8 @@
     "halftone",
     "网点波普",
     "波普",
-    "bopusiwangyin"
+    "bopusiwangyin",
+    "butcher billy"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -2190,7 +2233,8 @@
     "分层纸艺",
     "paper cut",
     "立体剪纸",
-    "fencengjianzhizhidiao"
+    "fencengjianzhizhidiao",
+    "south park"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -2308,7 +2352,10 @@
     "现代日系",
     "干净平涂",
     "clean flat anime",
-    "xiandaiqingtoupingtu"
+    "xiandaiqingtoupingtu",
+    "chainsaw man",
+    "jujutsu kaisen",
+    "death note"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -2366,7 +2413,10 @@
     "空气感上色",
     "semi painterly",
     "轻厚涂",
-    "banhoutukongqigan"
+    "banhoutukongqigan",
+    "frieren",
+    "yoshitaka amano",
+    "yoshitaka amano fine art"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -2575,7 +2625,14 @@
     "写实日系",
     "seinen",
     "成人比例",
-    "qingnianxixieshirixi"
+    "qingnianxixieshirixi",
+    "attack on titan",
+    "berserk manga",
+    "boichi",
+    "murata hyperrealism",
+    "naoki urasawa",
+    "attack on titan wit studio",
+    "attack on titan mappa"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -2604,7 +2661,8 @@
     "崩脸",
     "gag anime",
     "颜艺",
-    "gaoxiaokuazhangbiaoqingfeng"
+    "gaoxiaokuazhangbiaoqingfeng",
+    "akira toriyama"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -2633,7 +2691,9 @@
     "高完成度",
     "theatrical anime",
     "精细作画",
-    "juchangbanjingxizuohua"
+    "juchangbanjingxizuohua",
+    "akira",
+    "hiroyuki okiura"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -2979,7 +3039,8 @@
     "体块塑形",
     "雕琢上色",
     "form sculpting",
-    "xingtidiaozhuohoutu"
+    "xingtidiaozhuohoutu",
+    "jojo's bizarre adventure"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3015,7 +3076,8 @@
     "立体韩漫",
     "厚光影条漫",
     "sculpted manhwa",
-    "hanmandiaosuganshangse"
+    "hanmandiaosuganshangse",
+    "solo leveling art"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3605,7 +3667,8 @@
     "墨线勾勒",
     "笔锋勾线",
     "brush ink line",
-    "maobigouxianrixi"
+    "maobigouxianrixi",
+    "katsuya terada"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3651,6 +3714,36 @@
    "commercial_ok": true
   },
   {
+   "id": "horror-manga-illustration",
+   "name_zh": "恐怖漫画",
+   "name_en": "horror manga illustration",
+   "impression_zh": "密密麻麻的排线把恐惧一根根勒出来，眼睛嘴巴被夸张到失控，网点阴影像淤青一样漫上皮肤，读的时候后背发凉。",
+   "texture_phrase_en": "horror manga ink illustration, dense crosshatching, distorted faces, creeping screentone shadows, unsettling monochrome linework, claustrophobic panel tension",
+   "origin": "项目补写",
+   "aliases": [
+    "junji ito",
+    "伊藤润二",
+    "恐怖漫画墨线",
+    "kongbumanhua"
+   ],
+   "branch": "A",
+   "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
+   "sub_id": "A1",
+   "sub_label": "A1 · 2D 虚拟绘画",
+   "family": "黑白漫画与网点",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "压迫特写与格内留白",
+    "色彩": "纯墨与网点灰阶",
+    "光线": "高反差硬光阴影",
+    "质感": "钢笔排线与网点颗粒"
+   },
+   "commercial_ok": true
+  },
+  {
    "id": "webtoon-soft-render",
    "name_zh": "条漫柔渲",
    "name_en": "soft rendered webtoon style",
@@ -3661,7 +3754,8 @@
     "柔光条漫",
     "韩漫柔上色",
     "soft webtoon",
-    "tiaomanrouxuan"
+    "tiaomanrouxuan",
+    "shindol"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3747,7 +3841,9 @@
     "独立图像小说",
     "小众漫画",
     "indie comic",
-    "dulimanhuazhigan"
+    "dulimanhuazhigan",
+    "ashley wood illustration",
+    "bill sienkiewicz expressionism"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3778,7 +3874,14 @@
     "tuxiangxiaoshuoxieshi",
     "墨比斯",
     "莫比斯漫画",
-    "mobius"
+    "mobius",
+    "alex ross",
+    "american comic realism",
+    "enki bilal",
+    "photorealistic comic ink-and-paint hybrid",
+    "artgerm",
+    "james jean",
+    "marvel rivals character design"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3834,7 +3937,9 @@
     "波普漫画",
     "本戴网点",
     "pop halftone",
-    "wangdianbopumanhua"
+    "wangdianbopumanhua",
+    "variable-size ben-day dots illustration",
+    "spider-verse"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3862,7 +3967,9 @@
     "硬汉漫画",
     "黑色侦探漫画",
     "hardboiled ink",
-    "yinghanpaimoxian"
+    "yinghanpaimoxian",
+    "bruce timm noir",
+    "frank miller"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3893,7 +4000,14 @@
     "qingxianmanhua",
     "bande dessinée",
     "欧漫",
-    "franco-belgian comic"
+    "franco-belgian comic",
+    "peanuts cartoon",
+    "comic européen prestige",
+    "franco-belgian ultradetailed comics",
+    "bande dessinée (hergé/goscinny tradition)",
+    "milo manara",
+    "moebius-inspired illustration",
+    "moebius"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3921,7 +4035,17 @@
     "美式粗描边",
     "卡通粗线",
     "thick outline cartoon",
-    "cuxianmeishikatong"
+    "cuxianmeishikatong",
+    "invader zim",
+    "rick and morty",
+    "simpsons",
+    "family guy",
+    "gravity falls",
+    "futurama",
+    "genndy tartakovsky",
+    "dexter's laboratory",
+    "powerpuff girls",
+    "glen keane"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -3975,7 +4099,9 @@
     "橡皮管动画",
     "三十年代卡通",
     "rubber hose",
-    "xiangpiguanfugukatong"
+    "xiangpiguanfugukatong",
+    "hanna-barbera",
+    "tex avery"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -4112,7 +4238,11 @@
    "aliases": [
     "胶印漫画",
     "offset comic",
-    "fugumanhuajiaoyin"
+    "fugumanhuajiaoyin",
+    "american pulp illustration",
+    "vintage comics",
+    "j.c. leyendecker",
+    "norman rockwell"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -4166,7 +4296,9 @@
    "aliases": [
     "粉彩复古卡通",
     "pastel retro toon",
-    "fugukatongfencai"
+    "fugukatongfencai",
+    "steven universe",
+    "adventure time"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -4593,7 +4725,8 @@
     "blocky voxels 3d rendering",
     "voxel art",
     "voxel",
-    "lifangtisuduiqi"
+    "lifangtisuduiqi",
+    "minecraft"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -4717,7 +4850,8 @@
     "holographic blueprint",
     "glowing",
     "wireframe",
-    "faguangxiankuangquanxi"
+    "faguangxiankuangquanxi",
+    "partial wireframe 3d"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -4778,7 +4912,8 @@
     "stop motion animation",
     "motion",
     "niantuzhiwendingge",
-    "黏土定格"
+    "黏土定格",
+    "wallace and gromit"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -5027,7 +5162,8 @@
     "PlayStation 1",
     "Nintendo 64",
     "复古低模",
-    "fugudimo"
+    "fugudimo",
+    "ps1 screenshot"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -5058,7 +5194,9 @@
     "积木",
     "lego",
     "brick toy",
-    "jimudawanju"
+    "jimudawanju",
+    "lego minifigure",
+    "playmobil"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -5918,7 +6056,10 @@
     "paper grain watercolor",
     "watercolor washes watercolor painting",
     "watercolor painting",
-    "zhiwenkeliliubai"
+    "zhiwenkeliliubai",
+    "beatrix potter",
+    "agnes cecile",
+    "carne griffiths"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -6332,7 +6473,8 @@
     "black thin outline",
     "smooth shading 3d rendering",
     "cel shaded animation",
-    "yingjiesedaixuanran"
+    "yingjiesedaixuanran",
+    "western cel-shaded illustration"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -6420,7 +6562,8 @@
     "rough impasto paint",
     "impasto oil painting",
     "palette",
-    "shuziguadaoduidie"
+    "shuziguadaoduidie",
+    "hades"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -7233,7 +7376,9 @@
     "line drawing",
     "uniform",
     "doodle",
-    "junyuntuyaxiangao"
+    "junyuntuyaxiangao",
+    "very simplistic doodle",
+    "scribble fine art"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -8073,7 +8218,8 @@
     "memphis",
     "pattern",
     "mengfeisibopupintie",
-    "孟菲斯设计"
+    "孟菲斯设计",
+    "camille walala"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -8105,7 +8251,8 @@
     "crayon",
     "children",
     "labitongquhuiben",
-    "儿童绘本"
+    "儿童绘本",
+    "crayola colored-book"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -8373,7 +8520,9 @@
     "dark victorian gothic",
     "victorian",
     "gothic",
-    "anheiweiduoliyagete"
+    "anheiweiduoliyagete",
+    "poe-inspired illustration",
+    "bernie wrightson gothic"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -8404,7 +8553,8 @@
     "surreal",
     "超现实主义",
     "surrealism",
-    "pinheyimengchaoxianshi"
+    "pinheyimengchaoxianshi",
+    "salvador dali"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -8528,7 +8678,9 @@
     "杂志时尚摄影",
     "fashion editorial",
     "时尚杂志",
-    "shishangbianjisheying"
+    "shishangbianjisheying",
+    "annie leibovitz portraiture",
+    "peter lindbergh"
    ],
    "branch": "B",
    "branch_label": "摄影影像",
@@ -9150,7 +9302,8 @@
     "遮景绘画",
     "matte painting",
     "绘景",
-    "dianyingyaguangchangjinghuihua"
+    "dianyingyaguangchangjinghuihua",
+    "aleksi briclot and sparth"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -9180,7 +9333,8 @@
     "街拍",
     "街头摄影",
     "street photography",
-    "jietoujishisheying"
+    "jietoujishisheying",
+    "brassai night photography"
    ],
    "branch": "B",
    "branch_label": "摄影影像",
@@ -9210,7 +9364,8 @@
     "建筑摄影",
     "空间摄影",
     "architecture photography",
-    "jianzhukongjiansheying"
+    "jianzhukongjiansheying",
+    "brett weston photography"
    ],
    "branch": "B",
    "branch_label": "摄影影像",
@@ -9363,7 +9518,8 @@
     "低调摄影",
     "low key",
     "暗调棚拍",
-    "didiaoxijupengpai"
+    "didiaoxijupengpai",
+    "hitchcockian photo"
    ],
    "branch": "B",
    "branch_label": "摄影影像",
@@ -9820,7 +9976,10 @@
     "写实数字人像",
     "数字人像厚涂",
     "realistic digital portrait",
-    "shuzihouturenxiangxieshi"
+    "shuzihouturenxiangxieshi",
+    "robin eley",
+    "hyperrealism",
+    "ultrarealism"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -10003,7 +10162,8 @@
     "毛毡定格",
     "羊毛毡动画",
     "felt stop motion",
-    "maozhandinggedonghuachangjing"
+    "maozhandinggedonghuachangjing",
+    "coraline stop-motion"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -11165,7 +11325,9 @@
     "psychedelic",
     "psychedelia",
     "60s poster",
-    "mihuanhaibao"
+    "mihuanhaibao",
+    "1960s psychedelic poster art",
+    "alex grey"
    ],
    "branch": "D",
    "branch_label": "D 平面装饰与图形",
@@ -11213,6 +11375,68 @@
    "commercial_ok": true
   },
   {
+   "id": "lowbrow-pop-surrealism",
+   "name_zh": "波普超现实主义",
+   "name_en": "lowbrow pop surrealism painting",
+   "impression_zh": "怪诞小人、复古卡通脸和甜腻糖果色拼在一起，像地下漫画和广告画的私生子，越看越不对劲，又移不开眼。",
+   "texture_phrase_en": "pop surrealism painting, grotesque cute characters, vintage cartoon mashup, glossy candy color, underground comix attitude, detailed surreal composition",
+   "origin": "项目补写",
+   "aliases": [
+    "lowbrow",
+    "lowbrow style",
+    "pop surrealism",
+    "波普超现实",
+    "低俗艺术",
+    "bopuchaoshixian"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "family": "现代艺术运动",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "怪诞主体满幅",
+    "色彩": "糖果高饱和撞色",
+    "光线": "戏剧化聚光",
+    "质感": "油画厚涂与印刷感混合"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "cloisonnism-painting",
+   "name_zh": "克洛瓦松主义",
+   "name_en": "cloisonnism flat painting",
+   "impression_zh": "每种颜色都被深色粗线圈起来，像景泰蓝掐丝一样互不串味，画面安静而坚硬，装饰意味压过写实。",
+   "texture_phrase_en": "cloisonnism painting, dark heavy outlines enclosing flat color areas, enamel-like unmodulated fills, decorative partition composition, flat synthetist planes",
+   "origin": "项目补写",
+   "aliases": [
+    "cloisonnism",
+    "克洛瓦松",
+    "掐丝平涂",
+    "keluawasonzhuyi"
+   ],
+   "branch": "C",
+   "branch_label": "传统绘画与手作",
+   "sub_id": "C2",
+   "sub_label": "C2 · 西方古典与近现代",
+   "family": "现代艺术运动",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "轮廓分区平铺",
+    "色彩": "大块平涂色域",
+    "光线": "无体积平光",
+    "质感": "搪瓷般平滑色面"
+   },
+   "commercial_ok": true
+  },
+  {
    "id": "shojo-manga-illustration",
    "name_zh": "少女漫画精描",
    "name_en": "shojo manga illustration",
@@ -11225,7 +11449,9 @@
     "shojo",
     "shoujo",
     "sparkly shojo",
-    "shaonvmanhua"
+    "shaonvmanhua",
+    "sailor moon",
+    "clamp"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -11467,7 +11693,8 @@
     "2D像素立体场景",
     "hd2d",
     "pixel diorama",
-    "xiangsulitijingshen"
+    "xiangsulitijingshen",
+    "octopath traveler hd-2d"
    ],
    "branch": "A",
    "branch_label": "虚拟创作 · 2D → 2.5D → 3D",
@@ -11511,6 +11738,132 @@
     "色彩": "荧光粉绿电紫",
     "光线": "自发光边缘晕",
     "质感": "丝印荧光墨"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "corporate-memphis-flat-illustration",
+   "name_zh": "扁平企业插画",
+   "name_en": "corporate memphis flat vector illustration",
+   "impression_zh": "人物被压成几块大色面，长着橡皮管一样的长手长脚，画面像科技公司的官网头图，亲切圆滑，永远在微笑。",
+   "texture_phrase_en": "flat vector corporate illustration, bold simplified geometric figures, long bendy limbs, minimal detail, smooth solid shapes, friendly tech marketing art",
+   "origin": "项目补写",
+   "aliases": [
+    "corporate memphis",
+    "企业插画",
+    "扁平人物插画",
+    "memphis企业风",
+    "bianpingqiye"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "family": "海报·矢量·绘本图形",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "大色块人物居中",
+    "色彩": "有限明亮平涂",
+    "光线": "无光影平光",
+    "质感": "纯矢量平滑表面"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "vintage-pin-up-poster-illustration",
+   "name_zh": "复古女郎海报",
+   "name_en": "vintage pin-up poster illustration",
+   "impression_zh": "五十年代的日历女郎踩着高跟鞋回眸，皮肤吹弹可破，画面甜美明艳，带着旧广告纸的温度。",
+   "texture_phrase_en": "vintage pin-up poster illustration, mid-century calendar art, cheerful glamorous woman pose, smooth airbrushed skin, retro advertising print texture, playful expression",
+   "origin": "项目补写",
+   "aliases": [
+    "pin-up",
+    "pinup",
+    "女郎画",
+    "复古女郎",
+    "2020s pin-up",
+    "granblue fantasy pin-up",
+    "fulunvlanghaibao"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "family": "海报·矢量·绘本图形",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "女郎单人居中回眸",
+    "色彩": "明艳复古印刷色",
+    "光线": "棚拍式柔光",
+    "质感": "网点印刷纸面"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "giallo-grindhouse-poster-illustration",
+   "name_zh": "Giallo剥削电影海报",
+   "name_en": "giallo grindhouse poster illustration",
+   "impression_zh": "浓艳到刺眼的拼贴配大号标题字，刀、尖叫和霓虹灯挤满整张纸，六七十年代的剥削电影海报又土又上头。",
+   "texture_phrase_en": "painted exploitation movie poster, lurid collage composition, bold hand-lettered title typography, sensational horror thriller imagery, aged pulp print texture",
+   "origin": "项目补写",
+   "aliases": [
+    "giallo poster art",
+    "grindhouse poster illustration",
+    "剥削电影海报",
+    "giallo",
+    "giallohaibao"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "family": "海报·矢量·绘本图形",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "满版拼贴标题压顶",
+    "色彩": "浓艳撞色",
+    "光线": "海报式戏剧光",
+    "质感": "手绘颜料与旧纸印刷"
+   },
+   "commercial_ok": true
+  },
+  {
+   "id": "tattoo-flash-illustration",
+   "name_zh": "纹身闪光图",
+   "name_en": "tattoo flash illustration",
+   "impression_zh": "粗轮廓把骷髅、玫瑰和老鹰一笔锁死，颜色填得平平整整像贴纸，一整版图案排排站，等着被选走上身。",
+   "texture_phrase_en": "tattoo flash sheet illustration, bold contour linework, flat limited color fills, traditional americana tattoo motifs, clean print design",
+   "origin": "项目补写",
+   "aliases": [
+    "tattoo flash",
+    "纹身图案",
+    "纹身设计",
+    "vignette tattoo design",
+    "wenshenshanguangtu"
+   ],
+   "branch": "D",
+   "branch_label": "D 平面装饰与图形",
+   "sub_id": "D1",
+   "sub_label": "D1 · 平面装饰与图形传达",
+   "family": "海报·矢量·绘本图形",
+   "tags": [
+    "补写"
+   ],
+   "variants": [],
+   "visual_zh": {
+    "构图": "单图案居中成版排列",
+    "色彩": "有限色平涂",
+    "光线": "无光平光",
+    "质感": "平滑印刷色面"
    },
    "commercial_ok": true
   },
@@ -12900,6 +13253,56 @@
    ],
    "group": "材质",
    "from_family": "日系厚涂与绘画感",
+   "commercial_ok": true
+  },
+  {
+   "id": "butterfly-lighting",
+   "name_zh": "蝴蝶光布光",
+   "name_en": "butterfly lighting",
+   "impression_zh": "光从正上方偏前落下来，眼窝下留一小片倒三角阴影，鼻梁和下巴像被雕出来一样立体。",
+   "texture_phrase_en": "butterfly lighting portrait setup, frontal overhead key light, small triangle shadow under each eye, sculpted facial modeling, glamour portrait illumination",
+   "origin": "项目补写",
+   "aliases": [
+    "蝴蝶光",
+    "butterfly lighting",
+    "hudieguang"
+   ],
+   "group": "光影色调",
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
+  },
+  {
+   "id": "backlit-portrait-lighting",
+   "name_zh": "逆光人像",
+   "name_en": "backlit portrait lighting",
+   "impression_zh": "主体被身后的光推成剪影，只剩发丝和肩线烧出一圈亮边，脸藏在暗里，故事感一下就满了。",
+   "texture_phrase_en": "backlit portrait lighting, subject in shadow against bright background, glowing hair rim edge, atmospheric silhouetted figure, hazy backlight flare",
+   "origin": "项目补写",
+   "aliases": [
+    "逆光人像",
+    "逆光肖像",
+    "backlit portraiture",
+    "nigguangrenxiang"
+   ],
+   "group": "光影色调",
+   "from_family": "人像与棚拍光",
+   "commercial_ok": true
+  },
+  {
+   "id": "dutch-angle",
+   "name_zh": "荷兰角",
+   "name_en": "dutch angle",
+   "impression_zh": "画面整个斜着切下去，地平线歪了，人物像要从画里滑出来，紧张和失衡感扑面而来。",
+   "texture_phrase_en": "dutch angle tilted framing, diagonal horizon line, dynamic canted composition, off-kilter perspective tension, skewed cinematic framing",
+   "origin": "项目补写",
+   "aliases": [
+    "荷兰角",
+    "倾斜构图",
+    "dutch angle photography",
+    "helanjiao"
+   ],
+   "group": "构图",
+   "from_family": "",
    "commercial_ok": true
   }
  ],

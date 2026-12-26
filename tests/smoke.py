@@ -51,7 +51,7 @@ prov_arch_row = [l for l in prov.splitlines() if l.startswith("| 变体档案 |"
 check("provenance archive total", bool(prov_arch_row) and prov_arch_row[0].rstrip("|").split("|")[-1].strip() == str(n_arch), prov_arch_row)
 agents = read("AGENTS.md")
 check("AGENTS entry count", f"（当前 {n_entries}）" in agents)
-check("AGENTS modifier count", f"可叠加修饰（光影、材质、复古劣化，当前 {n_mod}）" in agents)
+check("AGENTS modifier count", f"可叠加修饰（光影、材质、复古劣化、构图，当前 {n_mod}）" in agents)
 check("AGENTS content-tag count", f"题材/用途标签（当前 {n_tag}）" in agents)
 check("production entry count", f"{n_entries} 条条目" in read("docs/production.md"))
 check("README commercial subset size", f"只有 {n_entries - n_mega_styles} 条风格 + {len(M) - n_mega_mod} 项修饰" in readme)

@@ -135,7 +135,9 @@
    "q": "厚涂",
    "accept": [
     "painterly-anime",
-    "impasto-oil-technique"
+    "impasto-oil-technique",
+    "semi-painterly-air",
+    "form-sculpted-anime"
    ]
   },
   {
@@ -161,7 +163,10 @@
   {
    "q": "漫画",
    "accept": [
-    "bold-comic-book"
+    "bold-comic-book",
+    "ink-wash-manga",
+    "horror-manga-illustration",
+    "monochrome-manga-screentone"
    ]
   },
   {
@@ -300,6 +305,60 @@
    "q": "丁达尔光",
    "accept": [
     "mod:volumetric-light-shafts"
+   ]
+  },
+  {
+   "q": "corporate memphis",
+   "accept": [
+    "corporate-memphis-flat-illustration"
+   ]
+  },
+  {
+   "q": "恐怖漫画",
+   "accept": [
+    "horror-manga-illustration"
+   ]
+  },
+  {
+   "q": "纹身闪光图",
+   "accept": [
+    "tattoo-flash-illustration"
+   ]
+  },
+  {
+   "q": "克洛瓦松",
+   "accept": [
+    "cloisonnism-painting"
+   ]
+  },
+  {
+   "q": "giallo",
+   "accept": [
+    "giallo-grindhouse-poster-illustration"
+   ]
+  },
+  {
+   "q": "pin-up",
+   "accept": [
+    "vintage-pin-up-poster-illustration"
+   ]
+  },
+  {
+   "q": "lowbrow",
+   "accept": [
+    "lowbrow-pop-surrealism"
+   ]
+  },
+  {
+   "q": "荷兰角",
+   "accept": [
+    "mod:dutch-angle"
+   ]
+  },
+  {
+   "q": "蝴蝶光",
+   "accept": [
+    "mod:butterfly-lighting"
    ]
   }
  ]

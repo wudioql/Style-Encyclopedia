@@ -35,7 +35,7 @@
     },
     {
      "name": "黑白漫画与网点",
-     "count": 6
+     "count": 7
     },
     {
      "name": "韩漫与条漫",
@@ -98,12 +98,12 @@
      "count": 9
     }
    ],
-   "count": 150,
+   "count": 151,
    "subgroups": [
     {
      "id": "A1",
      "label": "A1 · 2D 虚拟绘画",
-     "count": 74,
+     "count": 75,
      "families": [
       {
        "name": "数字绘画与概念设定",
@@ -135,7 +135,7 @@
       },
       {
        "name": "黑白漫画与网点",
-       "count": 6
+       "count": 7
       },
       {
        "name": "韩漫与条漫",
@@ -306,7 +306,7 @@
     },
     {
      "name": "现代艺术运动",
-     "count": 23
+     "count": 25
     },
     {
      "name": "古典油画与学院",
@@ -341,7 +341,7 @@
      "count": 8
     }
    ],
-   "count": 116,
+   "count": 118,
    "subgroups": [
     {
      "id": "C1",
@@ -365,11 +365,11 @@
     {
      "id": "C2",
      "label": "C2 · 西方古典与近现代",
-     "count": 37,
+     "count": 39,
      "families": [
       {
        "name": "现代艺术运动",
-       "count": 23
+       "count": 25
       },
       {
        "name": "古典油画与学院",
@@ -432,15 +432,15 @@
     },
     {
      "name": "海报·矢量·绘本图形",
-     "count": 13
+     "count": 17
     }
    ],
-   "count": 28,
+   "count": 32,
    "subgroups": [
     {
      "id": "D1",
      "label": "D1 · 平面装饰与图形传达",
-     "count": 28,
+     "count": 32,
      "families": [
       {
        "name": "装饰艺术与平面构成",
@@ -448,7 +448,7 @@
       },
       {
        "name": "海报·矢量·绘本图形",
-       "count": 13
+       "count": 17
       }
      ]
     }

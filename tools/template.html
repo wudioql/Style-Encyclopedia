@@ -621,10 +621,10 @@ function renderMain(){
   const hclosed=state.closedBranch.has("H");
   html+=`<div class="branchhead ${hclosed?"closed":""}" data-branch="H">
     <div class="brow"><span class="chev">▾</span><h2>横向层</h2><span class="cnt">修饰 ${DATA.modifiers.length} · 题材 ${DATA.content_tags.length}</span></div>
-    ${hclosed?"":`<p class="bnote">修饰修饰任意画风（光影/材质/复古劣化）；题材标签拼在风格之后表用途，按题材域分组。两者都不占家族。</p>`}</div>`;
+    ${hclosed?"":`<p class="bnote">修饰修饰任意画风（光影/材质/复古劣化/构图）；题材标签拼在风格之后表用途，按题材域分组。两者都不占家族。</p>`}</div>`;
   if(!hclosed){
     html+=`<div class="famgrid">`;
-    for(const gid of ["光影色调","材质","复古劣化"]){
+    for(const gid of ["光影色调","材质","复古劣化","构图"]){
       const list=DATA.modifiers.filter(m=>(m.group||"光影色调")===gid);
       if(!list.length) continue;
       const key="MOD|"+gid, open=state.expanded.has(key);
@@ -705,7 +705,7 @@ function buildDrawer(){
   html+=`<div class="drow dbranchrow"><button class="dchev ${hc?"closed":""}" data-side-toggle-branch="H">▾</button>
     <button class="dlabel" data-jump-branch="H">横向层</button><span class="n">${DATA.modifiers.length+DATA.content_tags.length}</span></div>`;
   if(!hc){
-    for(const gid of ["光影色调","材质","复古劣化"]){
+    for(const gid of ["光影色调","材质","复古劣化","构图"]){
       const list=DATA.modifiers.filter(m=>(m.group||"光影色调")===gid); if(!list.length) continue;
       const key="MOD|"+gid, open=state.expanded.has(key);
       html+=`<div class="drow dfam" data-famnav="${esc(key)}"><button class="dchev ${open?"":"closed"}" data-side-toggle-fam="${esc(key)}">▾</button><button class="dlabel" data-jump-fam="${esc(key)}">修饰 · ${gid}</button><span class="n">${list.length}</span></div>`;
@@ -809,7 +809,7 @@ function toggleWithAnchor(selVal, attr, set){
 function expandAll(){
   state.closedBranch.clear(); state.closedSub.clear();
   DATA.taxonomy.branches.forEach(b=>b.families.forEach(f=>state.expanded.add(famKey(b.id,f.name))));
-  ["光影色调","材质","复古劣化"].forEach(g=>state.expanded.add("MOD|"+g));
+  ["光影色调","材质","复古劣化","构图"].forEach(g=>state.expanded.add("MOD|"+g));
   [...new Set(DATA.content_tags.map(t=>t.group||"其他"))].forEach(g=>state.expanded.add("TAG|"+g));
   renderMain(); buildDrawer();
 }
