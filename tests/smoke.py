@@ -31,7 +31,7 @@ n_arch = len(A)
 n_mega = sum(1 for x in E + M + A if x.get("origin") == "MegaStyle 筛选改写")
 
 # 1. build validation
-r = subprocess.run([sys.executable, str(ROOT / "build/build.py"), "--check"], capture_output=True, text=True)
+r = subprocess.run([sys.executable, str(ROOT / "tools/build.py"), "--check"], capture_output=True, text=True)
 check("build --check passes", r.returncode == 0, r.stderr[-400:])
 
 # 2. built page in sync with data
@@ -55,7 +55,30 @@ check("README states MegaStyle research-only carve-out", "仅限研究与教育�
 check("commercial-use clause is scoped to original content only", readme.count("可以复制、改编与商用") == 1 and re.search(r"原创编辑内容[^\n]*可以复制、改编与商用", readme) is not None)
 check("MegaStyle-origin count is 125 as documented", n_mega == 125, f"computed {n_mega}")
 
-# 5. inline JS parses
+# 5. reference images: provenance is enforced, not promised
+gm = json.loads(read("data/gallery_map.json"))["map"]
+orig = {k: v for k, v in gm.items() if v.get("kind") == "original"}
+man = json.loads(read("img/manifest.json"))
+check("original images >= 80", len(orig) >= 80, f"computed {len(orig)}")
+check("manifest covers exactly the originals", set(man) == set(orig), f"manifest {len(man)} vs gallery {len(orig)}")
+check("every original carries licence + credit + source page + accession",
+      all(v.get("license") in ("CC0", "Public domain") and v.get("credit") and v.get("page") and v.get("accession")
+          for v in orig.values()))
+check("every original has a local fallback on disk",
+      all((ROOT / v["local"]).is_file() for v in orig.values()))
+check("local fallbacks are small (no full-res pulls)",
+      max((ROOT / v["local"]).stat().st_size for v in orig.values()) <= 60_000)
+check("img/ total stays under 2 MB", sum(f.stat().st_size for f in (ROOT / "img").glob("*.webp")) < 2_000_000)
+check("images are lazy-loaded with reserved space",
+      'loading="lazy"' in html and 'data-local=' in html and 'decoding="async"' in html)
+n_render = sum(1 for v in gm.values() if v.get("kind") == "render")
+n_keyword = sum(1 for v in gm.values() if v.get("kind") == "keyword")
+check("README image counts match data",
+      f"（82 条，`kind=original`" in readme and f"（{n_render} 条，`同风格`" in readme
+      and f"（{n_keyword} 条，`关键词首条`" in readme,
+      f"render {n_render} keyword {n_keyword}")
+
+# 6. inline JS parses
 node = shutil.which("node")
 if node and (ROOT / "index.html").exists():
     m = re.search(r"<script>(.*?)</script>", html, re.S)

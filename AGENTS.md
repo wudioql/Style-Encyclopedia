@@ -14,7 +14,7 @@
 ## 2. 技术栈与关键依赖
 
 - 页面：原生 HTML / CSS / JavaScript，全部内联在构建产物中；无前端框架、无 CDN、无后端。
-- 构建：Python 3 标准库脚本（`build/build.py`），无第三方依赖、无包管理文件；CI 见 `.github/workflows/ci.yml`（构建校验 + 冒烟测试）。
+- 构建：Python 3 标准库脚本（`tools/build.py`），无第三方依赖、无包管理文件；CI 见 `.github/workflows/ci.yml`（构建校验 + 冒烟测试）。
 - Node.js 仅用于可选的产物 JS 语法检查（见 §6）；没有 Node 时可跳过并说明。
 
 ## 3. 项目结构
@@ -23,11 +23,11 @@
 index.html                  构建产物（生成，勿手改；改后会被下次构建覆盖）
 data/taxonomy.json          分类结构事实源：大类/子类/家族的名称、顺序与说明；计数由构建生成
 data/styles.json            内容事实源：entries / modifiers / content_tags / variant_archive
-build/build.py              校验 + 分类计数同步 + 页面生成
+tools/build.py              校验 + 分类计数同步 + 页面生成
 tests/smoke.py               冒烟测试：构建校验、产物与数据同步、文档计数、许可范围、内联 JS 语法
 tests/audit_data.py         数据审计（报告）；tests/coverage_probe.py 覆盖率探针（报告）
 tests/browser_ui.py          浏览器界面检查（需先启动 8010 端口服务）；tests/browser_search.py 搜索与详情检查；tests/browser_p2.py 参考图、收藏、深链、断网降级；tests/browser_search_cases.py 搜索基准（tests/search_cases.json，门槛 90%）；tests/lighthouse_gate.py Lighthouse 门槛（需 CHROME_PATH）
-build/template.html         页面模板与样式（仅版式与交互，不硬编码条目数据）
+tools/template.html         页面模板与样式（仅版式与交互，不硬编码条目数据）
 docs/ROADMAP.md              路线图、状态、决策日志与验证命令（长期计划的唯一位置）
 docs/provenance.md          数据来源说明：构成、方法、边界与引用
 docs/production.md          条目生产全流程：下载/切桶/路由/筛选/物化与合并补充细则
@@ -40,16 +40,16 @@ LICENSE                     CC BY 4.0 许可证
 .gitignore                  忽略规则（work_data/、__pycache__/ 等）
 ```
 
-数据流：改 `data/styles.json` 与 `data/taxonomy.json` → 运行 `build/build.py` → 校验通过后同步生成 `index.html` 并回写分类计数。
+数据流：改 `data/styles.json` 与 `data/taxonomy.json` → 运行 `tools/build.py` → 校验通过后同步生成 `index.html` 并回写分类计数。
 
 ## 4. 常用命令（在仓库根目录执行）
 
 ```bash
 # 完整构建（校验 + 同步计数 + 生成页面）
-python3 build/build.py
+python3 tools/build.py
 
 # 只校验不写文件
-python3 build/build.py --check
+python3 tools/build.py --check
 
 # 本地预览
 python3 -m http.server 8000
@@ -89,8 +89,8 @@ python3 scripts/materialize_specs.py
 
 每次交付前必须运行并通过：
 
-1. `python3 build/build.py --check` —— 字段完整、三池与档案 id 全局唯一、条目家族存在于分类文件、每家族 ≥4 条、子类计数与大类总数对平。
-2. `python3 build/build.py` —— 重新生成 `index.html` 并同步 `data/taxonomy.json` 计数；检查输出条数与预期一致。
+1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、条目家族存在于分类文件、每家族 ≥4 条、子类计数与大类总数对平。
+2. `python3 tools/build.py` —— 重新生成 `index.html` 并同步 `data/taxonomy.json` 计数；检查输出条数与预期一致。
 3. `python3 tests/smoke.py` —— 冒烟测试（文档计数与数据一致、MegaStyle 来源 125 项与许可范围声明在位、产物与数据同步）。
 4. （可选）产物 JS 语法检查：把 `index.html` 中 `<script>` 内容落盘为临时 `.js` 后 `node --check`；不要用进程替换。
 
@@ -122,8 +122,12 @@ python3 scripts/materialize_specs.py
 
 - 构建脚本仅用 Python 标准库，路径一律相对仓库根（`Path(__file__).resolve().parent.parent`）。
 - 页面模板只负责版式与交互，禁止把条目数据硬编码进模板；数据经 `__DATA_JSON__` 占位符注入，且必须转义 `</` 防止脚本注入（构建脚本已处理，改模板时不要破坏该占位符）。
-- `index.html` 不引 CDN、外部字体或外部脚本。外链图片只允许 `data/gallery_map.json` 声明的两个来源：clio-style-preview 图库，以及 Wikimedia Commons（仅「关键词首条」，许可须为 CC0/公有领域/CC BY/CC BY-SA，逐张核对）。必须可在页面关闭、断网时自动隐藏，且不得下载或复制进仓库。新增其他图源须用户确认。
-- 改版式只动 `build/template.html`；改内容只动 `data/`；改完重跑构建，禁止直接编辑 `index.html` 作为交付手段。
+- `index.html` 不引 CDN、外部字体或外部脚本。参考图只允许 `data/gallery_map.json` 声明的三类来源，新增图源须用户确认：
+  - `kind=original`：公有领域原作，**只允许** Cleveland Open Access 与 Art Institute of Chicago 两个接口，许可仅限 CC0/公有领域。必须同时给远程 URL 与仓库内缩略图（`img/<id>.webp`，宽度 400、WebP、≤60 KB），并记录来源页、馆藏号、作者、年代、材质、许可；`tools/build.py --check` 强制校验，缺项即失败。这是唯一允许入库的图片。
+  - `kind=render`：clio-style-preview 图库渲染图，仅外链，标注「图片许可未声明」。
+  - `kind=keyword`：Wikimedia Commons 关键词首条，仅外链，许可须为 CC0/公有领域/CC BY/CC BY-SA，逐张核对。
+- 图片必须 `loading="lazy"` + 显式宽高 + `decoding="async"`，并且能在页面关闭、断网时隐藏或回落本地副本；打开首页不得请求任何图片。
+- 改版式只动 `tools/template.html`；改内容只动 `data/`；改完重跑构建，禁止直接编辑 `index.html` 作为交付手段。
 
 ## 9. Git 工作流与提交规范
 
@@ -163,8 +167,8 @@ python3 scripts/materialize_specs.py
 | `LICENSE` | CC BY 4.0（原创内容）。`origin = MegaStyle 筛选改写` 的 125 项仅限研究与教育用途，见 README「许可」与 `docs/provenance.md` |
 | `data/taxonomy.json` | 分类结构事实源（大类/子类/家族/说明，计数生成） |
 | `data/styles.json` | 内容事实源（条目/修饰/标签/变体档案） |
-| `build/build.py` | 校验与生成脚本 |
-| `build/template.html` | 页面版式与交互模板 |
+| `tools/build.py` | 校验与生成脚本 |
+| `tools/template.html` | 页面版式与交互模板 |
 | `.agents/skills/neat-freak/` | 文档与记忆同步 skill |
 
 <!-- neat-freak: initialized at 2026-12-25 -->

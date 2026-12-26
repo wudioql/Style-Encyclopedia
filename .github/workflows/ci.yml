@@ -16,10 +16,10 @@ jobs:
         with:
           node-version: "20"
       - name: Build validation (fail-closed)
-        run: python3 build/build.py --check
+        run: python3 tools/build.py --check
       - name: Rebuild and confirm index.html and taxonomy.json are committed in sync
         run: |
-          python3 build/build.py
+          python3 tools/build.py
           git diff --exit-code -- index.html data/taxonomy.json
       - name: Smoke tests (counts, docs, licence scope, inline JS)
         run: python3 tests/smoke.py
@@ -42,7 +42,7 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: Build page and serve it
         run: |
-          python3 build/build.py
+          python3 tools/build.py
           (python3 -m http.server 8010 --bind 127.0.0.1 >/tmp/http.log 2>&1 &)
           sleep 2
       - name: Browser UI checks (sticky header, search, detail, mobile)
@@ -72,7 +72,7 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: Build page and serve it
         run: |
-          python3 build/build.py
+          python3 tools/build.py
           (python3 -m http.server 8010 --bind 127.0.0.1 >/tmp/http.log 2>&1 &)
           sleep 2
       - name: Lighthouse gate (a11y, best-practices, seo >= 0.9)

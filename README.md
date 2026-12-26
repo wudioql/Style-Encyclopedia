@@ -6,7 +6,7 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 
 ## 快速开始
 
-- 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图是可选外链（来自 clio-style-preview 图库，或 Wikimedia Commons 的关键词首条并逐张核对，均注明作者与许可，默认开启，可在页面关闭；断网时自动隐藏），见下文「参考图与许可」。
+- 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图默认开启、可关闭、按需加载：优先用公有领域原作（CC0，在线优先 + 仓库内 13 KB 缩略图兜底），其余条目用 clio-style-preview 渲染图或 Wikimedia Commons 关键词首条（外链），均注明作者与许可，见下文「参考图与许可」。
 - 或本地起服务：`python3 -m http.server 8000`，然后访问 `http://localhost:8000/`。
 
 ## 怎么用
@@ -72,13 +72,13 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 ## 构建与维护
 
 ```bash
-python3 build/build.py           # 校验 + 同步分类计数 + 生成 index.html
-python3 build/build.py --check   # 只校验，不写文件
+python3 tools/build.py           # 校验 + 同步分类计数 + 生成 index.html
+python3 tools/build.py --check   # 只校验，不写文件
 ```
 
 - `data/taxonomy.json` 是分类结构事实源（大小类、子类、家族名称与顺序、说明文字）；计数由构建脚本生成，不要手改数字。
 - `data/styles.json` 是内容事实源（条目、修饰、题材标签、变体档案）。
-- `index.html` 是构建产物，**不要手改**——改内容改两个数据文件，改版式改 `build/template.html`，然后重新运行构建。
+- `index.html` 是构建产物，**不要手改**——改内容改两个数据文件，改版式改 `tools/template.html`，然后重新运行构建。
 - 协作与维护规则见 [`AGENTS.md`](AGENTS.md)。
 
 ## 仓库结构
@@ -91,8 +91,13 @@ data/bucket_map.json            桶名到家族的显式路由映射（生产用
 index.html                      构建产物（单文件站点，GitHub Pages 可直接发布根目录）
 data/taxonomy.json              分类骨架：大类 / 子类 / 家族 / 说明（计数由构建生成）
 data/styles.json                内容：条目、修饰、题材标签、变体档案
-build/build.py                  校验、计数同步与页面生成（仅 Python 标准库）
-build/template.html             页面模板（数据经占位符注入）
+tools/build.py                  校验、计数同步与页面生成（仅 Python 标准库）
+tools/template.html             页面模板（数据经占位符注入）
+scripts/fetch_style_images.py   参考图抓取：按 data/image_queries.json 取公有领域原作并压成 400px WebP
+data/image_queries.json         参考图查询规格：关键词 + 必须命中的证据 / 手挑馆藏号 / 留空理由
+data/gallery_map.json           每条条目的参考图声明（原作 / clio 渲染 / Commons 关键词首条）
+img/<id>.webp                   公有领域原作的仓库兜底缩略图（82 张，共 1.1 MB）
+img/manifest.json               逐张来源记录：接口、来源页、馆藏号、作者、年代、材质、许可
 .agents/skills/neat-freak/      文档与记忆同步 skill（会话收尾时使用）
 AGENTS.md                       维护规则与硬边界
 LICENSE                         CC BY 4.0 许可证
@@ -105,6 +110,16 @@ LICENSE                         CC BY 4.0 许可证
 ## 发布到 GitHub Pages
 
 将仓库推送到 GitHub 后，在仓库 `Settings → Pages` 选择从默认分支根目录部署即可，站点入口为 `index.html`，无构建步骤。
+
+## 参考图与许可
+
+详情页的参考图默认开启、可关闭，全部 `loading="lazy"`：详情页是折叠的，打开首页不会请求任何图片，打开某条详情才拉那一张。131/327 条有图，分三类，均由 `data/gallery_map.json` 逐条声明，`python3 tools/build.py --check` 会校验来源域名、许可、来源页与本地文件：
+
+- **公有领域原作**（82 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**在线优先** → **仓库兜底**（`img/<id>.webp`，宽 400 的 WebP，平均 13 KB）→ 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
+- **clio-style-preview 图库**（45 条，`同风格`/`近似参考`）：固定测试主体的渲染，仅外链。样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
+- **Wikimedia Commons 关键词首条**（4 条，`关键词首条`）：`scripts/gallery_commons.py` 只取关键词搜索的第一条；逐张目视核对，与技法不符的整条去掉、不换用后面的结果（理由记入 `rejected_commons`）。只接受 CC0、公有领域、CC BY、CC BY-SA。
+
+图片是逐张目视核对后才留下的：`require` 关键词过滤能让「剪纸」返回「毛毡片」、「木刻」返回「木匣」，所以每条都要人看一眼。核对后确认公共领域库里没有合适原作的 12 条直接留空（理由记入 `data/image_queries.json` 的 `dropped`），不换用第二候选。许可细节见 [`docs/provenance.md`](docs/provenance.md)。
 
 ## 许可
 

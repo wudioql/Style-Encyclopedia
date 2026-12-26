@@ -88,5 +88,5 @@
 
 - 新增题材标签 6 条：`dark-academia-aesthetic`、`cottagecore-aesthetic`、`fairycore-aesthetic`、`grunge-aesthetic`、`dreamcore-aesthetic`、`liminal-space-atmosphere`（backrooms 为别名）。
 - 新增修饰 2 条：`lofi-low-fidelity-texture`、`blue-hour-twilight-lighting`。
-- `build/build.py` 的 `TAG_GROUPS` 枚举新增「氛围与亚文化」，这是唯一的结构改动；可以随时撤回，撤回时需要同步移除这一组的标签。
+- `tools/build.py` 的 `TAG_GROUPS` 枚举新增「氛围与亚文化」，这是唯一的结构改动；可以随时撤回，撤回时需要同步移除这一组的标签。
 - 新增题材标签的 origin 为「项目补写」，因此 `docs/provenance.md` 的题材标签行新增了项目补写一列的计数。

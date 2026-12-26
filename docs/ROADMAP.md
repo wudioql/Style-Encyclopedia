@@ -3,11 +3,11 @@
 > 本文件是仓库内的长期计划与决策日志。每项写明状态、证据与验证命令。完成一项就更新它的状态，不另起文档。
 > 更早的审读与证据原文保留在仓库外（作者本地），这里只记录结论与可复现的命令。
 
-## 0. 当前快照（2026-12-25）
+## 0. 当前快照（2026-12-26）
 
 | 项 | 数值 | 复现命令 |
 |---|---|---|
-| 条目 / 家族 | 327 / 43 | `python3 build/build.py --check` |
+| 条目 / 家族 | 327 / 43 | `python3 tools/build.py --check` |
 | 大类分布 | A 156 · B 49 · C 101 · D 21 | 同上 |
 | 修饰 / 题材标签 | 67 / 73 | 同上 |
 | 变体别名 / 变体档案 | 76 / 77 | `python3 tests/smoke.py` |
@@ -15,8 +15,11 @@
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
 | 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 86 / 88（97.7%） | `python3 tests/coverage_probe.py` |
 | 独立广度检查（clio 414 个风格名称，仅名称） | 165 / 414 按词元粗匹配（40%），其余需人工分类 | `python3 tests/independent_coverage.py` |
-| 搜索基准 | 76 / 76（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
-| 参考图图库映射 | 72 / 314 条目（同风格 28 · 近似参考 44），72 个图片 URL 全部 HTTP 200 | `python3 build/build.py --check` |
+| 搜索基准 | 78 / 78（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
+| 参考图 | 131 / 327 条目有图：公有领域原作 82 · clio 渲染 45 · Commons 关键词首条 4 | `python3 tools/build.py --check` |
+| 原作缓存体积 | `img/` 82 个 WebP（400px q72）共 1.1 MB，平均 13 KB/张 | `du -sh img` |
+| 搜索零结果率（332 条基准） | 36% → 17%（中英混输 28% → 11%，错字 50% → 0%，clio 长句描述 90% → 48%） | `python3 ../audit2/bench_new.py`（脚本在仓库外） |
+| 检索耗时 | 平均 4.7 ms/次（最好 0.6 ms，最差 20 ms/多词模糊扩展） | 同上，`runQuery` ×50 取均值 |
 | 浏览器检查 | UI 31 / 31；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
 | Lighthouse（本地） | 无障碍 1.0 · 最佳实践 1.0 · SEO 1.0 | `python3 tests/lighthouse_gate.py` |
 
@@ -27,8 +30,10 @@
 | P0-1 ~ P0-3 | 顶栏偏移、家族吸顶（去掉 `.fam` 的 `overflow:hidden`）、搜索态收起与回顶 | 浏览器实测通过 |
 | P0-4 | 审计脚本转正进仓库（`tests/`）；冒烟测试与 CI | 冒烟测试本地通过；CI 尚未在 GitHub 实跑 |
 | P1-1 | 检索：分词 AND、同义词、复合词切分、自有字段优先、家族名回退、高亮、拼音可搜 | 「水彩 透明」11 条、「日系动画」10 条、「shuicai」7 条 |
+| P0-1′ | 检索重做：字段加权 BM25（8 字段，名称权重 4.0）+ 中文二元组（不分词）+ 同义词降权扩展（×0.45）+ 拼音子串命中 + 编辑距离兜底 + 覆盖率加成；结果按家族相关度排序，不再按 A/B/C/D 目录序；零结果时自动降级为「部分命中」 | 332 条基准零结果率 36% → 17%；`browser_search_cases.py` 仍 78/78；单次 4.7 ms | 
+| P0-2′ | 原作层：`scripts/fetch_style_images.py` 从 Cleveland/AIC 的公有领域接口取 82 张原作（人工逐张目视核对，剔除 12 条无合适原作的条目），400px WebP 缓存进 `img/`；详情页在线优先、仓库兜底、都失败就整块移除；`loading="lazy"` + 宽高属性，冷启动 0 张图片请求 | 131/327 条目有图（原 83）；`--check` 校验许可/来源页/本地文件；断网实测回落本地副本 |
 | P1-1 余项（覆盖） | 覆盖率由 78/90 提到 83/90：为 13 个条目补 16 个别名（黏土定格、孟菲斯设计、无描线、丁达尔光、浮世绘风景、墨比斯、儿童绘本、矢量扁平、swiss style、rembrandt、ghibli、pixar 等） | 无碰撞；只改别名，不新增条目、不改结构（2026-12-25 由 agent 判定，见第 5 节） |
-| P1-1 余项（基准） | 搜索基准集 `tests/search_cases.json`，46 条（计划原为 60 条，已建 53 条，待补至 60） | 46 / 46 通过 |
+| P1-1 余项（基准） | 搜索基准集 `tests/search_cases.json`，原计划 60 条；现为 78 条（2026-12-25 补齐） | 78 / 78 通过 |
 | P1-2 | 别名：51 条无别名条目全部补齐；主流叫法补进别名；全部条目补拼音 | 无别名条目 0 |
 | P1-3 | 悬空 `from_family` 117 → 0；近义对 6 组合并（3 组保留并写明理由）；25 个画风化标签裁决 | `audit_data.py` 悬空引用 0 |
 | P1-4 | 补写 11 条（蒸汽朋克、白描、唐卡、羊毛毡、衍纸、景泰蓝、湿版、锡版、色域、硬边、至上主义） | 条目 303 → 314 |
@@ -49,7 +54,7 @@
 | 覆盖·广度 | 独立检查的未命中里，多数是人名、IP、游戏与品牌名（按 AGENTS 只进别名，不必全补）。真正的概念缺口集中在两类：①摄影技法与镜头类（halation 光晕、cross process 交叉冲洗、bleach bypass 漂白旁路、kodachrome、fish-eye 鱼眼、dutch angle 荷兰角、butterfly lighting 蝴蝶光、backlit 逆光人像、night photography、selfie、vogue 杂志、cosplay、sitcom still）；②复古 3D 与游戏视觉（PS1 / N64 风格、partial wireframe、Unreal 渲染感）；另有 lowbrow / pop surrealism、caricature 漫画、hyperrealism 超写实、blacklight 黑光、lithography 石版画、topographic 等高线、tessellation 镶嵌、marble 大理石雕塑、giallo 与 grindhouse 海报、pin-up 女郎画、Corporate Memphis、kintsugi 金缮、Soviet poster | `tests/independent_coverage.py` | 逐项分类：别名 / 新条目候选（需确认）/ 不收录（IP、人名单独） |
 | 覆盖·方法 | 探针 90 条是作者凭记忆写的，问的是作者已经想到的风格，所以结论有循环偏差；不能说是"社区常用"。下一步：以外部清单（clio 名称、3549 标题）为主，人工分类，而不是继续扩展手写探针 | 同上 | 决定是否把人工分类结果写入 `tests/search_cases.json` 作为基准 |
 | 覆盖 | 探针中 `criança`（葡萄牙语「儿童」）与 `脏辫`（发型）不是画风词，按口径应剔除，剔除后为 83/88（94.3%） | 同上 | 调整探针口径时再改；目前仍报告 83/90 |
-| 基准 | 搜索基准 46 条，计划为 60 条 | `tests/search_cases.json` | 补充 14 条（建议覆盖更多英文叫法与修饰词） |
+| 基准 | 搜索基准 78 条，已超过原计划 60 条 | `tests/search_cases.json` | 已补齐（2026-12-25）；后续新增条目时同步补用例 |
 | P1-3 余项 | 同族高重叠对 3 组（名称词元 Jaccard 0.5） | `audit_data.py` 第 10 节 | 人工复核，不机械合并 |
 | P1-3 余项 | 题材标签 `light-novel-illustration` 的 name_en 仍被标记为含画风词 | `audit_data.py` 第 7 节 | 复核后决定是否改写 |
 | 构建警告（已清零） | 6 条 name_en 色彩词已去掉：cyberpunk-neon-noir、neon-grid-vaporwave-art、neon-particle-urban-art、lacquer-painting、high-key-studio-photography、albumen-print；旧名写入 aliases，搜索基准 46/46 不变 | `build.py --check` 警告 0 | 无 |
@@ -107,6 +112,10 @@
 | 2026-12-25 | 新增 `pvc-collectible-rendering`（手办收藏光泽，A3，origin 项目补写，tags 补写）：用户确认；现有玩具类条目未覆盖带底座的 PVC/树脂收藏手办质感；无图 | 用户确认；别名含 手办、公仔、figure |
 | 2026-12-25 | 3549 图源暂不采用（用户要求重新斟酌后复核）：两者都是为 Krea 2 Turbo 做的提示词库。clio：414 条，固定主体与种子，可直接对照，图片由 clio 作者用 Krea 2 Turbo 渲染，代码 MIT，描述文字归 u/Dear-Spend-2865。3549：Krea AI 公开 moodboard 目录的缩略图（CDN optim-images.krea.ai），主题各不相同，无法统一对照；文字由 Andro-Meta 重写（声明非官方）；图片无许可声明。按标题词元只能与 242 条无图条目中的 8 条对上，补充价值有限。结论：clio 仍是唯一外链图源；3549 若要用，须逐条人工核对。
 | 2026-12-25 | 第二图源 Wikimedia Commons 落地（用户授权由 agent 选定来源）：`scripts/gallery_commons.py` 只取关键词搜索的第一条；取到后逐张目视核对，与技法不符的整条去掉、不换用后面的结果（剔除 8 条，理由记入 `gallery_map.rejected_commons`）；无结果或许可不合规的 25 条留空。保留 11 条，标注「关键词首条」，写明作者、许可与来源页 | 与 2026-12-25 第二轮规则一致（“直接取第一张不符合规则”，因此逐张核对）；首条的价值在于可复现，核对的价值在于不误导；Commons 的许可是逐文件标注的，所以可以机器核对 |
+| 2026-12-26 | 原作缩略图提交进仓库（首次突破「图片不入库」）：仅限 CC0/公有领域的博物馆开放接口（Cleveland Open Access、Art Institute of Chicago），只存 400px WebP 缩略图（平均 13 KB），在线优先、仓库兜底；每条在 `img/manifest.json` 与 `gallery_map.json` 里记录来源接口、来源页、馆藏号、作者、年代、材质、许可，`build.py --check` 强制校验，缺一项即构建失败 | 用户批准（第二轮）：在线资源会失效，需要兜底；同时要求来源可追溯，因此把 provenance 变成构建门槛而不是文档承诺 |
+| 2026-12-26 | 图片按需加载：`loading="lazy"` + `decoding="async"` + 显式宽高；详情页默认折叠，冷启动实测 0 个图片请求 | 用户要求可见内容按需加载（尤其图片），不得一开站就拉几 MB |
+| 2026-12-26 | 图源只加不减：clio 渲染与 Commons 关键词首条保留（未获得原作的条目仍用它们），新增的 `kind=original` 覆盖同一条目的旧渲染 | 原作优先是因为许可明确、可核对；旧来源仍能覆盖 49 条无处取原作的条目 |
+| 2026-12-26 | 宁缺勿滥：12 条目视核对后确认公共领域库里没有合适的原作，直接留空，不换用第二候选 | 关键词检索的 `require` 过滤仍会让「木匣」「瓷碗」冒充「木刻」「瓷绘」；视觉核对是唯一可靠的闸门 |
 | 2026-12-25 | 手办：不新增题材标签。`pvc-collectible-rendering` 已存在，并已在别名中收录“手办”，再建一条标签会与之重复 | 用户选了“题材标签”，但选项基于“尚无手办条目”的前提；前提不成立，因此保持现状 |
 | 2026-12-25 | 复古未来英文名 `retrofuturism illustration` 改为 `retrofuturist aesthetic`；条目 id 不变（id 永不变更） | AGENTS：name_en 不含媒介词 |
 | 2026-12-25 | C 类题材标签的英文名（如 cottagecore、fairycore、dreamcore、grunge）保留 | 题材标签的名称就是题材名词，“aesthetic”仅作名词补语，不构成完整画风定义（AGENTS 只禁止 `... style rendering` 式写法）；这些名称要靠题材词被搜到，改掉会丢失检索依据 |
@@ -117,8 +126,8 @@
 ## 6. 验证命令（统一入口）
 
 ```bash
-python3 build/build.py --check        # 结构与引用校验（失败即阻断）
-python3 build/build.py                # 生成 index.html 并同步分类计数
+python3 tools/build.py --check        # 结构与引用校验（失败即阻断）
+python3 tools/build.py                # 生成 index.html 并同步分类计数
 python3 tests/smoke.py                # 文档计数、许可范围、产物同步、内联 JS 语法
 python3 tests/audit_data.py           # 数据审计（报告）
 python3 tests/coverage_probe.py       # 覆盖率探针（报告）

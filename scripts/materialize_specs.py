@@ -5,7 +5,7 @@
 Specs come from scripts/screen_candidates.py (human/LLM fills the text
 fields). This script is fail-closed: it validates EVERY spec first, applies
 the batch to a copy of the data, re-runs the site validation
-(build/build.py rules) on the result, and only then writes. On any failure
+(tools/build.py rules) on the result, and only then writes. On any failure
 nothing is written.
 
 Actions:

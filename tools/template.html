@@ -213,36 +213,171 @@ function copyText(txt,msg){
   const fb=()=>{const ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity=0;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){toast("复制失败，请长按选中文本");}ta.remove();};
   if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done).catch(fb);}else fb();
 }
-/* ---------- 搜索：分词 AND、自有字段优先、家族名回退 ---------- */
-/* 同义词：查询词命中任一即算命中（中英/别称/大类口语） */
+/* ---------- 检索：字段加权 BM25 + 中文二元组 + 同义扩展 + 编辑距离兜底 ----------
+   327 条规模不需要倒排表：一次线性打分 1 ms 量级（含模糊扩展约 4 ms）。
+   要调排序只动两处：FIELDS 权重表、SYN/EXTRA 同义词表。 */
 const SYN = {"日系":["日式","日本","japanese"],"动画":["动漫","anime","二次元"],"动漫":["动画","anime","二次元"],"二次元":["动漫","anime"],
-  "anime":["动画","动漫","二次元"],"水墨":["国画","ink"],"油画":["oil"],"水彩":["watercolor"],"像素":["pixel"],"赛博":["cyber"],
+  "anime":["动画","动漫","二次元"],"水墨":["ink","国画"],"油画":["oil"],"水彩":["watercolor"],"像素":["pixel"],"赛博":["cyber"],
   "漫画":["manga","comic"],"线稿":["线描","线条"],"厚涂":["impasto"],"平涂":["flat","cel"],"赛璐璐":["cel"],"国风":["中国","古风"],
   "复古":["retro","vintage"],"胶片":["film"],"霓虹":["neon"],"黑白":["monochrome","灰度"],"立体":["3d","立体派"],"卡通":["cartoon","toon"]};
-const SYN_KEYS = Object.keys(SYN).sort((a,b)=>b.length-a.length);
-/* 查询解析为「组」：每个组内任一词命中即可，组与组之间 AND。segment=true 时把未整词命中的复合词按已知词切分 */
-function parseQ(q, segment){
-  const out=[];
-  for(const tok of q.trim().toLowerCase().split(/\s+/).filter(Boolean)){
-    if(!segment){ out.push([tok,...(SYN[tok]||[])]); continue; }
-    let i=0; const pieces=[];
-    while(i<tok.length){
-      const k=SYN_KEYS.find(key=>tok.startsWith(key,i));
-      if(k){ pieces.push([k,...SYN[k]]); i+=k.length; } else i++;
-    }
-    if(pieces.length) out.push(...pieces); else out.push([tok]);
+const EXTRA = {"恐怖":["horror","macabre"],"horror":["恐怖"],"电影感":["cinematic"],"胶片感":["film look","analog"],
+  "游戏立绘":["game character","splash art"],"主视觉":["key visual","splash art"],"分镜":["storyboard"],
+  "角色设定":["character design"],"暖光":["warm light"],"冷调":["cool tone"],"chiaroscuro":["明暗对照"],
+  "liminal":["阈限","过渡空间"],"storyboard":["分镜"],"splash art":["主视觉","立绘"]};
+const FIELDS = [
+  ["name_zh", 4.0], ["name_en", 4.0], ["aliases", 2.5], ["variants", 1.8],
+  ["tags", 1.2], ["texture", 1.0], ["ctx", 0.8], ["impression", 0.7],
+];
+const fieldText = (d,f) => {
+  switch(f){
+    case "name_zh": return d.name_zh||"";
+    case "name_en": return d.name_en||"";
+    case "aliases": return (d.aliases||[]).join(" ");
+    case "variants": return (d.variants||[]).map(v=>v.name_zh+" "+(v.name_en||"")).join(" ");
+    case "tags": return (d.tags||[]).join(" ")+" "+(d.group||"");
+    case "texture": return d.texture_phrase_en||"";
+    case "ctx": return [d.family,d.sub_label,d.from_family].filter(Boolean).join(" ");
+    case "impression": return d.impression_zh||"";
+  }
+  return "";
+};
+/* 中文不分词：整段 + 字符二元组；英文按词。*/
+function qtokens(s){
+  const out=[]; const re=/[\u4e00-\u9fff]+|[a-z0-9][a-z0-9.'-]*/g; let m;
+  while((m=re.exec((s||"").toLowerCase()))){
+    const w=m[0];
+    if(!/[\u4e00-\u9fff]/.test(w)){ out.push(w); continue; }
+    out.push(w);
+    for(let i=0;i<w.length-1;i++) out.push(w.slice(i,i+2));
   }
   return out;
 }
-function toks(){ return parseQ(state.q); }
-function ownHay(e){return [e.name_zh,e.name_en,e.id,(e.aliases||[]).join(" "),(e.variants||[]).map(v=>v.name_zh+" "+(v.name_en||"")).join(" "),(e.tags||[]).join(" "),e.group||""].join(" ").toLowerCase();}
-function ctxHay(e){return [e.family||"",e.sub_label||"",e.from_family||""].join(" ").toLowerCase();}
-function matchOwn(e,ts){const h=ownHay(e);return ts.every(g=>g.some(t=>h.includes(t)));}
-function matchFull(e,ts){const h=ownHay(e)+" "+ctxHay(e);return ts.every(g=>g.some(t=>h.includes(t)));}
-function nameScore(e,ts){const n=(e.name_zh+" "+e.name_en).toLowerCase();return ts.some(g=>g.some(t=>n.includes(t)))?2:1;}
-function hl(text){ /* 搜索高亮（先 esc 再标记） */
+const DOCS = [...DATA.entries,...DATA.modifiers,...DATA.content_tags];
+const IDX = FIELDS.map(([f,w])=>({f,w,post:[],df:new Map(),len:[],sum:0,avg:1}));
+DOCS.forEach((d,di)=>{
+  IDX.forEach(F=>{
+    const ts=qtokens(fieldText(d,F.f)), tf=new Map();
+    ts.forEach(t=>tf.set(t,(tf.get(t)||0)+1));
+    tf.forEach((_,t)=>F.df.set(t,(F.df.get(t)||0)+1));
+    F.post[di]=tf; F.len[di]=ts.length; F.sum+=ts.length;
+  });
+});
+IDX.forEach(F=>{ F.avg=Math.max(1,F.sum/Math.max(1,DOCS.length)); });
+const VOCAB=new Set(); IDX.forEach(F=>F.df.forEach((n,t)=>{ if(/[a-z]/.test(t)&&t.length>=4) VOCAB.add(t); }));
+const VOCAB_ARR=[...VOCAB];
+const K1=1.2, B=0.5;
+const isCJK = c => c>='\u4e00'&&c<='\u9fff';
+/* 编辑距离 ≤1 的候选；只对英文、长度≥4 做，避免噪声 */
+function nearMiss(t){
+  if(t.length<4 || isCJK(t[0])) return [];
+  const out=[];
+  for(const v of VOCAB_ARR){
+    if(Math.abs(v.length-t.length)>1) continue;
+    let i=0,j=0,diff=0,ok=true;
+    while(i<t.length&&j<v.length){
+      if(t[i]===v[j]){ i++;j++;continue; }
+      if(++diff>1){ ok=false; break; }
+      if(t.length>v.length) i++;
+      else if(t.length<v.length) j++;
+      else { i++;j++; }
+    }
+    if(ok){ out.push(v); if(out.length>=6) break; }
+  }
+  return out;
+}
+let lastTerms=[];
+function queryGroups(q){
+  const raw=(q||"").trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return raw.map(t=>{
+    const g=new Set([t]);
+    (SYN[t]||[]).forEach(x=>g.add(x));
+    (EXTRA[t]||[]).forEach(x=>g.add(x));
+    return [...g];
+  });
+}
+/* 拼音别名是整串（shihuafayunranshuicai），用户只会打 shuicai → 用子串命中兜底 */
+const PY = DOCS.map(d => (d.aliases||[]).filter(a=>/^[a-z ]+$/.test(a)).join("|"));
+const PY_W = 5.0;
+function scoreGroups(groups){
+  const lit = groups.map(g=>[...new Set(qtokens(g[0]))]);
+  const scored=[];
+  for(let di=0;di<DOCS.length;di++){
+    let total=0, matched=0, litN=0;
+    for(let gi=0; gi<groups.length; gi++){
+      let synOnly=false;
+      const g=groups[gi];
+      const fieldBest = cands => {
+        let best=0;
+        IDX.forEach(F=>{
+          const tf=F.post[di];
+          for(const t of cands){
+            const n=tf.get(t); if(!n) continue;
+            const df=F.df.get(t)||0;
+            const idf=Math.log(1+(DOCS.length-df+0.5)/(df+0.5));
+            const norm=1-B+B*(F.len[di]/F.avg);
+            const v=idf*(n*(K1+1))/(n+K1*norm)*F.w;
+            if(v>best) best=v;
+          }
+        });
+        return best;
+      };
+      /* 1) 字面词优先 */
+      let best = fieldBest(lit[gi]);
+      /* 2) 拼音整串里含这个片段（只用英文、长度≥4） */
+      if(!best){
+        for(const t of lit[gi]){
+          if(t.length>=4 && /^[a-z]+$/.test(t) && PY[di].includes(t)){ best = PY_W*(0.6+Math.min(4,t.length)/10); break; }
+        }
+      }
+      /* 3) 同义词 / 扩展词，降权使用（只影响排序，标题里没有字面命中时排在后面） */
+      if(!best){
+        const syn = fieldBest(g.slice(1).flatMap(x=>qtokens(x)));
+        if(syn){ best = syn*0.45; synOnly = true; }
+      }
+      /* 4) 最后才做编辑距离兜底（错字） */
+      if(!best){
+        const fz = fieldBest(lit[gi].flatMap(t=>nearMiss(t)));
+        if(fz) best = fz*0.8;
+      }
+      if(best>0){ matched++; if(!synOnly) litN++; total+=best; }
+    }
+    /* 命中词覆盖率：同时命中“赛博/朋克”两条二元组的条目，要排在只蹭到“朋克”的前面 */
+    if(matched){
+      let cov=lit[0] ? 0 : 1;
+      if(lit[0]){
+        const hit=lit[0].filter(t=>IDX.some(F=>F.post[di].has(t))).length;
+        cov=hit/Math.max(1,lit[0].length);
+      }
+      total*=0.6+0.4*cov;
+      scored.push({doc:DOCS[di],score:total,matched,litN});
+    }
+  }
+  scored.sort((a,b)=>b.score-a.score);
+  return scored;
+}
+function runQuery(q){
+  const groups=queryGroups(q);
+  lastTerms=[...new Set(groups.flat().flatMap(x=>qtokens(x)))];
+  if(!groups.length) return {ranked:[],mode:"and"};
+  const trim = list => {
+    const litList = list.filter(r=>r.litN>0);
+    if(!litList.length) return list;
+    const cut = Math.max(...litList.map(r=>r.score))*0.5;
+    return list.filter(r=>r.litN>0 || r.score>=cut);
+  };
+  let ranked=trim(scoreGroups(groups).filter(r=>r.matched===groups.length));
+  let mode="and";
+  if(!ranked.length){
+    const partial=trim(scoreGroups(groups).filter(r=>r.matched/groups.length>=0.5));
+    if(partial.length){ ranked=partial; mode="partial"; }
+  }
+  return {ranked,mode};
+}
+/* 高亮：先 esc 再标记；只标长度≥2 的词，避免单个汉字把整页刷黄 */
+function hl(text){
   let out=esc(text);
-  for(const t of toks().flat()){ if(!t) continue;
+  for(const t of lastTerms.slice().sort((a,b)=>b.length-a.length)){
+    if(t.length<2) continue;
     const re=new RegExp("("+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig");
     out=out.replace(re,"<mark>$1</mark>");
   }
@@ -365,23 +500,44 @@ function applyHash(){
   const row = document.querySelector(`[data-entry="${CSS.escape(e.id)}"]`);
   if(row){ row.scrollIntoView({block:"start"}); window.scrollBy(0,-(54+43+6)); }
 }
-/* external reference image (clio-style-preview gallery). Hot-linked, never copied into the repo. */
+/* ---------- 参考图 ----------
+   kind=original：公有领域原作。在线优先（remote），失败回落到仓库内缓存（local，仅 ~10 KB/张），
+   两者都失败就整块移除。全部带 loading="lazy" + 宽高属性：默认折叠的详情页不会请求任何图片，
+   打开详情时才拉当前这一张。 */
+function shotImg(g, alt){
+  const dim=(g.w&&g.h)?` width="${g.w}" height="${g.h}"`:"";
+  const local=g.local?` data-local="${esc(g.local)}"`:"";
+  return `<img src="${esc(g.remote||g.url)}"${local} alt="${esc(alt)}"${dim} loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+}
 function shotHtml(e){
   const g = DATA.gallery && DATA.gallery[e.id];
   if(!g || !memo.shots) return "";
+  const host = DATA.gallery_source || {};
+  if(g.kind==="original"){
+    return `<figure class="shot">${shotImg(g, e.name_zh+"参考原作")}
+    <figcaption><b>原作</b> · ${esc(g.credit||"")}<br>
+    ${g.medium?esc(g.medium)+"；":""}公有领域（${esc(g.license||"")}），可自由使用与再分发；本站另存一份缩略图，外链失效或断网时自动改用本地副本。<br>
+    <a href="${esc(g.page||"#")}" target="_blank" rel="noopener noreferrer">来源页：${esc((host[g.source]||{}).name||g.holding||"博物馆开放接口")}</a></figcaption></figure>`;
+  }
   if(g.source==="commons"){
-    return `<figure class="shot"><img src="${esc(g.url)}" alt="${esc(e.name_zh)}参考图（Wikimedia Commons 关键词首条）" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">
+    return `<figure class="shot">${shotImg(g, e.name_zh+"参考图（Wikimedia Commons 关键词首条）")}
     <figcaption><b>关键词首条</b> · Wikimedia Commons 搜索「${esc(g.query||"")}」的第一条结果，未核对是否为同一风格<br>
     作者：${esc(g.credit||"见来源页")} · 许可：${esc(g.license||"见来源页")}<br>
     <a href="${esc(g.page||"#")}" target="_blank" rel="noopener noreferrer">图源页（Wikimedia Commons）</a>；仅外链引用，不下载、不复制</figcaption></figure>`;
   }
-  const src = DATA.gallery_source || {};
-  return `<figure class="shot"><img src="${esc(g.url)}" alt="${esc(e.name_zh)}参考图（图库风格：${esc(g.style)}）" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">
-    <figcaption><b>${g.match==="同风格"?"同风格参考":"近似参考"}</b> · 图库风格「${esc(g.style)}」<br>
+  return `<figure class="shot">${shotImg(g, e.name_zh+"参考图（图库风格："+(g.style||"")+"）")}
+    <figcaption><b>${g.match==="同风格"?"同风格参考":"近似参考"}</b> · 图库风格「${esc(g.style||"")}」<br>
     固定测试主体的渲染，仅供对照，不代表本条目的标准样张。<br>
-    <a href="${esc(src.page||"#")}" target="_blank" rel="noopener noreferrer">图源：clio-style-preview 图库</a>（图片许可未声明，仅外链引用）</figcaption></figure>`;
+    <a href="${esc(host.page||"#")}" target="_blank" rel="noopener noreferrer">图源：clio-style-preview 图库</a>（图片许可未声明，仅外链引用）</figcaption></figure>`;
 }
-
+/* 在线优先 → 本地缓存兜底 → 都失败就移除（不留破图） */
+document.addEventListener("error", ev => {
+  const img = ev.target;
+  if(!img || img.tagName !== "IMG") return;
+  const local = img.dataset.local;
+  if(local && !img.dataset.fallback){ img.dataset.fallback="1"; img.src=local; return; }
+  const box = img.closest("figure"); if(box) box.remove();
+}, true);
 /* ---------- main render ---------- */
 function renderMain(){
   const main=$("main");
@@ -442,44 +598,43 @@ function renderMain(){
   updateCrumb();
 }
 function searchHtml(){
-  let ts=toks();
-  let styles=DATA.entries.filter(e=>matchOwn(e,ts));
-  let mods=DATA.modifiers.filter(m=>matchOwn(m,ts));
-  let tags=DATA.content_tags.filter(t=>matchOwn(t,ts));
-  let fallback=false;
-  if(!styles.length&&!mods.length&&!tags.length){
-    /* 复合词切分：「日系动画」→「日系」AND「动画」 */
-    ts=parseQ(state.q,true);
-    styles=DATA.entries.filter(e=>matchOwn(e,ts));
-    mods=DATA.modifiers.filter(m=>matchOwn(m,ts));
-    tags=DATA.content_tags.filter(t=>matchOwn(t,ts));
-  }
-  if(!styles.length&&!mods.length&&!tags.length){
-    styles=DATA.entries.filter(e=>matchFull(e,ts));
-    mods=DATA.modifiers.filter(m=>matchFull(m,ts));
-    tags=DATA.content_tags.filter(t=>matchFull(t,ts));
-    fallback=!!(styles.length||mods.length||tags.length);
-  }
-  const byScore=(a,b)=>nameScore(b,ts)-nameScore(a,ts);
-  styles=styles.slice().sort(byScore);
+  const {ranked,mode}=runQuery(state.q);
+  const styles=ranked.filter(r=>DATA.entries.includes(r.doc));
+  const mods=ranked.filter(r=>DATA.modifiers.includes(r.doc));
+  const tags=ranked.filter(r=>DATA.content_tags.includes(r.doc));
   let html=`<div class="reshead"><b>找到 ${styles.length} 条风格 · ${mods.length} 项修饰 · ${tags.length} 个题材</b><button data-act="clearQ">✕ 清除搜索回大纲</button></div>`;
-  if(fallback) html+=`<p class="hintline">名称/别名中未直接命中，以下是分类/家族名相关的结果。</p>`;
-  if(!styles.length&&!mods.length&&!tags.length) return html+`<div class="empty">没有匹配「${esc(state.q)}」的内容。换个短关键词试试，如「水彩」「像素」「cel」「shuicai」。</div>`;
+  if(!styles.length&&!mods.length&&!tags.length)
+    return html+`<div class="empty">没有匹配「${esc(state.q)}」的内容。换个短关键词试试，如「水彩」「像素」「cel」「shuicai」。</div>`;
+  if(mode==="partial")
+    html+=`<p class="hintline">没有全部命中的条目，以下是部分词命中的结果（按相关度排序，越靠前越接近）。</p>`;
+  const scoreOf=new Map(ranked.map(r=>[r.doc,r.score]));
+  /* 按“最相关的一条”给家族和分支排序：先给你最想要的那一类，而不是按 A/B/C/D 的目录顺序 */
+  const fams=[];
   for(const b of DATA.taxonomy.branches){
-    const bList=styles.filter(e=>e.branch===b.id); if(!bList.length) continue;
-    html+=`<div class="subhead" style="cursor:default"><h3>${esc(b.label)}</h3><span class="cnt">${bList.length} 条命中</span><span class="bar"></span></div><div class="famgrid">`;
+    const bList=styles.filter(r=>r.doc.branch===b.id); if(!bList.length) continue;
     for(const sg of branchGroups(b)){
-      const byFam={}; bList.filter(e=>e.sub_id===sg.id).forEach(e=>{(byFam[e.family]=byFam[e.family]||[]).push(e);});
+      const byFam={};
+      bList.filter(r=>r.doc.sub_id===sg.id).forEach(r=>{(byFam[r.doc.family]=byFam[r.doc.family]||[]).push(r.doc);});
       for(const [fname,list] of Object.entries(byFam)){
-        list.sort(byScore);
-        const key=famKey(b.id,fname);
-        html+=famBlock(key,fname,list.length,searchClosed.has(key)?"":list.map(e=>styleRow(e,true)).join(""),!searchClosed.has(key),list.map(e=>e.name_zh),`${b.id} › ${sg.label} › ${fname}（搜索）`);
+        list.sort((x,y)=>(scoreOf.get(y)||0)-(scoreOf.get(x)||0));
+        fams.push({bId:b.id,bLabel:b.label,sgLabel:sg.label,fname,list,top:scoreOf.get(list[0])||0});
       }
+    }
+  }
+  fams.sort((x,y)=>y.top-x.top);
+  const order=[]; fams.forEach(f=>{ if(!order.includes(f.bId)) order.push(f.bId); });
+  order.sort((x,y)=>Math.max(...fams.filter(f=>f.bId===y).map(f=>f.top))-Math.max(...fams.filter(f=>f.bId===x).map(f=>f.top)));
+  for(const bid of order){
+    const own=fams.filter(f=>f.bId===bid);
+    html+=`<div class="subhead" style="cursor:default"><h3>${esc(own[0].bLabel)}</h3><span class="cnt">${own.reduce((n,f)=>n+f.list.length,0)} 条命中</span><span class="bar"></span></div><div class="famgrid">`;
+    for(const f of own){
+      const key=famKey(f.bId,f.fname);
+      html+=famBlock(key,f.fname,f.list.length,searchClosed.has(key)?"":f.list.map(e=>styleRow(e,true)).join(""),!searchClosed.has(key),f.list.map(e=>e.name_zh),`${f.bId} › ${f.sgLabel} › ${f.fname}（搜索）`);
     }
     html+=`</div>`;
   }
-  if(mods.length) html+=`<div class="subhead" style="cursor:default"><h3>修饰 Modifier</h3><span class="cnt">${mods.length} 项命中</span><span class="bar"></span></div><div class="famgrid">`+famBlock("MOD|search","命中修饰",mods.length,searchClosed.has("MOD|search")?"":mods.map(m=>modRow(m,true)).join(""),!searchClosed.has("MOD|search"),null,"修饰（搜索）")+`</div>`;
-  if(tags.length) html+=`<div class="subhead" style="cursor:default"><h3>题材标签</h3><span class="cnt">${tags.length} 项命中</span><span class="bar"></span></div><div class="famgrid">`+famBlock("TAG|search","命中题材",tags.length,searchClosed.has("TAG|search")?"":tags.map(t=>tagRow(t,true)).join(""),!searchClosed.has("TAG|search"),null,"题材（搜索）")+`</div>`;
+  if(mods.length) html+=`<div class="subhead" style="cursor:default"><h3>修饰 Modifier</h3><span class="cnt">${mods.length} 项命中</span><span class="bar"></span></div><div class="famgrid">`+famBlock("MOD|search","命中修饰",mods.length,searchClosed.has("MOD|search")?"":mods.map(r=>modRow(r.doc,true)).join(""),!searchClosed.has("MOD|search"),null,"修饰（搜索）")+`</div>`;
+  if(tags.length) html+=`<div class="subhead" style="cursor:default"><h3>题材标签</h3><span class="cnt">${tags.length} 项命中</span><span class="bar"></span></div><div class="famgrid">`+famBlock("TAG|search","命中题材",tags.length,searchClosed.has("TAG|search")?"":tags.map(r=>tagRow(r.doc,true)).join(""),!searchClosed.has("TAG|search"),null,"题材（搜索）")+`</div>`;
   return html;
 }
 /* ---------- sidebar tree with per-level expand/collapse ---------- */

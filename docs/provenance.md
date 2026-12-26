@@ -64,12 +64,28 @@ Style Encyclopedia 的条目不是凭空列出的名称清单。它们来自一�
 - 本站不收录具体作品、角色或在世艺术家风格的仿作条目；相关名称只可能以检索别名出现。
 - 覆盖范围是人工精选而非全量穷举：目标是“常见风格可找到、近义不刷屏”，不追求与数据集规模对齐。
 
-### 外链参考图（图源）
+### 参考图（图源）
 
-详情页的参考图只做外链，不下载、不复制进仓库，每张都注明图源与许可状态。目前两个来源，均由 `data/gallery_map.json` 声明：
+参考图分三类，均由 `data/gallery_map.json` 逐条声明。**只有第一类入库**，另外两类只做外链。
 
-- **clio-style-preview 图库**（72 条，`同风格` 28 条、`近似参考` 44 条）：固定测试主体的渲染。样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
-- **Wikimedia Commons，关键词首条**（11 条，`关键词首条`）：`scripts/gallery_commons.py` 只取关键词搜索的第一条结果；取到后逐张目视核对，与技法不符的整条去掉，不换用后面的结果（剔除理由记入 `rejected_commons`）。只接受 CC0、公有领域、CC BY、CC BY-SA，逐张标注作者与许可，页面标注「未核对是否为同一风格」。
+**1. 公有领域原作（`kind=original`，82 条）** —— 唯一允许复制进仓库的图片。
+
+| 项 | 规则 |
+|---|---|
+| 接口 | Cleveland Museum of Art Open Access（`share_license_status=CC0`）· Art Institute of Chicago（`is_public_domain=true` 且有 `image_id`） |
+| 许可 | 仅 CC0 / Public domain；`--check` 用正则强制 |
+| 仓库副本 | `img/<id>.webp`，宽 400、q72、平均 13 KB，全库 1.1 MB |
+| 逐张记录 | `img/manifest.json`：`source, remote, page, title, creator, date, medium, license, holding, accession, w, h` |
+| 加载策略 | 在线优先（`remote`）→ 仓库副本（`local`）→ 整块移除；`loading="lazy"`，首页 0 请求 |
+| 选择过程 | `scripts/fetch_style_images.py` + `data/image_queries.json`（每条给关键词、必须命中的字面证据 `require`，或人工确认的馆藏号 `accession`） |
+
+为什么要复制进仓库：外链会失效（博物馆换 CDN、改路径），而这是一份要能用几年的离线单文件站点。为什么可以复制：这些作品本身已进入公有领域，馆方以 CC0 释放其数字化影像，复制与再分发不需要额外许可；代价是必须逐张记录来源，这由构建校验兜住。取舍见 `ROADMAP.md` 2026-12-26 决策行。
+
+**2. clio-style-preview 渲染图（`kind=render`，45 条）** —— 只外链。固定测试主体的渲染；样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
+
+**3. Wikimedia Commons 关键词首条（`kind=keyword`，4 条）** —— 只外链。`scripts/gallery_commons.py` 只取关键词搜索的第一条；逐张目视核对，与技法不符的整条去掉、不换用后面的结果（理由记入 `rejected_commons`）。许可仅限 CC0/公有领域/CC BY/CC BY-SA。
+
+核对方式：`fetch_style_images.py` 的 `require` 过滤能挡掉大部分主题漂移，但挡不住「同词不同物」（剪纸→毛毡片、木刻→木匣），所以每张都生成拼版图人工过目，不合格的换馆藏号或留空。
 
 ## 6. 引用
 

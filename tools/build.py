@@ -3,8 +3,8 @@
 """Build the single-file site (index.html) from data/styles.json + data/taxonomy.json.
 
 Usage:
-    python3 build/build.py            # validate, sync taxonomy counts, write index.html
-    python3 build/build.py --check    # validate only, write nothing
+    python3 tools/build.py            # validate, sync taxonomy counts, write index.html
+    python3 tools/build.py --check    # validate only, write nothing
 
 Standard library only. taxonomy.json is the structural source of truth
 (branch / subgroup / family names and order, labels and notes); this script
@@ -23,7 +23,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STYLES = ROOT / "data" / "styles.json"
 TAXONOMY = ROOT / "data" / "taxonomy.json"
-TEMPLATE = ROOT / "build" / "template.html"
+TEMPLATE = ROOT / "tools" / "template.html"
 OUT = ROOT / "index.html"
 
 REQUIRED = ("id", "name_zh", "name_en", "impression_zh", "texture_phrase_en")
@@ -34,7 +34,14 @@ MOD_GROUPS = {"光影色调", "材质", "复古劣化"}
 VISUAL_KEYS = ("构图", "色彩", "光线", "质感")
 GALLERY_PATH = ROOT / "data" / "gallery_map.json"
 GALLERY_BASE = "https://lumenastrum.github.io/clio-style-preview/gallery/"
-MATCH_LEVELS = {"同风格", "近似参考", "关键词首条"}
+MATCH_LEVELS = {"同风格", "近似参考", "关键词首条", "原作"}
+IMAGE_KINDS = {"original", "render", "keyword"}
+# 公有领域原作图源：只允许这两个接口，且只允许其 CDN 与作品页域名
+ORIGINAL_HOSTS = {
+    "cma": ("https://openaccess-cdn.clevelandart.org/", "https://clevelandart.org/art/"),
+    "aic": ("https://www.artic.edu/iiif/", "https://www.artic.edu/artworks/"),
+}
+ORIGINAL_LICENSES = re.compile(r"^(CC0( 1\.0)?|Public domain|PD-.*)$")
 # second source (scripts/gallery_commons.py): first Commons hit only, links only, licence-checked
 COMMONS_THUMB_HOSTS = ("https://thumb.wikimedia.org/", "https://upload.wikimedia.org/")
 COMMONS_PAGE_HOST = "https://commons.wikimedia.org/"
@@ -153,8 +160,12 @@ def validate_and_sync(data, taxonomy):
     return fresh, errors, warnings
 
 
-def validate_gallery(gallery, entry_ids):
-    """Gallery map is optional. If present: ids exist, match enum, URLs only from the declared source."""
+def validate_gallery(gallery, entry_ids, check_files=True):
+    """Gallery map is optional. If present: ids exist, match enum, URLs only from the declared source.
+
+    kind="original" 指可再分发的公有领域原作：必须带 credit/license/page，外链与本地缓存
+    必须同时存在（在线优先 + 仓库兜底），本地文件缺失即构建失败。
+    """
     errors = []
     if not gallery:
         return errors
@@ -163,6 +174,33 @@ def validate_gallery(gallery, entry_ids):
             errors.append(f"gallery_map: unknown entry {eid}")
         if v.get("match") not in MATCH_LEVELS:
             errors.append(f"gallery_map/{eid}: match {v.get('match')!r} not in {sorted(MATCH_LEVELS)}")
+        kind = v.get("kind") or ("keyword" if v.get("source") == "commons" else "render")
+        if kind not in IMAGE_KINDS:
+            errors.append(f"gallery_map/{eid}: kind {kind!r} not in {sorted(IMAGE_KINDS)}")
+        if kind == "original":
+            src = v.get("source")
+            if src not in ORIGINAL_HOSTS:
+                errors.append(f"gallery_map/{eid}: original source {src!r} not in {sorted(ORIGINAL_HOSTS)}")
+            else:
+                img_host, page_host = ORIGINAL_HOSTS[src]
+                if not str(v.get("remote", "")).startswith(img_host):
+                    errors.append(f"gallery_map/{eid}: remote url outside {img_host}")
+                if not str(v.get("page", "")).startswith(page_host):
+                    errors.append(f"gallery_map/{eid}: page url outside {page_host}")
+            if not ORIGINAL_LICENSES.match(str(v.get("license", ""))):
+                errors.append(f"gallery_map/{eid}: original licence not public domain: {v.get('license')!r}")
+            for f in ("credit", "title", "holding"):
+                if not str(v.get(f, "")).strip():
+                    errors.append(f"gallery_map/{eid}: original missing {f}")
+            if v.get("match") != "原作":
+                errors.append(f"gallery_map/{eid}: original must use match 原作")
+            local = str(v.get("local", ""))
+            if local != f"img/{eid}.webp":
+                errors.append(f"gallery_map/{eid}: original local must be img/{eid}.webp, got {local!r}")
+            elif check_files and not (ROOT / local).exists():
+                errors.append(f"gallery_map/{eid}: local fallback image missing: {local}")
+            if not (isinstance(v.get("w"), int) and isinstance(v.get("h"), int)):
+                errors.append(f"gallery_map/{eid}: original needs integer w/h (avoids layout shift)")
         if v.get("source") == "commons":
             if not str(v.get("url", "")).startswith(COMMONS_THUMB_HOSTS):
                 errors.append(f"gallery_map/{eid}: commons url outside {COMMONS_THUMB_HOSTS}")
@@ -172,10 +210,11 @@ def validate_gallery(gallery, entry_ids):
                 errors.append(f"gallery_map/{eid}: commons licence not allowed: {v.get('license')!r}")
             if v.get("match") != "关键词首条":
                 errors.append(f"gallery_map/{eid}: commons entries must be 关键词首条")
-        elif not str(v.get("url", "")).startswith(GALLERY_BASE):
-            errors.append(f"gallery_map/{eid}: url outside declared source {GALLERY_BASE}")
-        if not v.get("style"):
-            errors.append(f"gallery_map/{eid}: missing style name")
+        elif kind == "render":
+            if not str(v.get("url", "")).startswith(GALLERY_BASE):
+                errors.append(f"gallery_map/{eid}: url outside declared source {GALLERY_BASE}")
+            if not v.get("style"):
+                errors.append(f"gallery_map/{eid}: missing style name")
     return errors
 
 
@@ -189,6 +228,18 @@ def main(argv=None):
     fresh, errors, warnings = validate_and_sync(data, taxonomy)
     gallery = load_json(GALLERY_PATH) if GALLERY_PATH.exists() else None
     errors += validate_gallery(gallery, {e["id"] for e in data.get("entries", [])})
+    if gallery:
+        seen_url, kinds = {}, collections.Counter()
+        for eid, v in gallery.get("map", {}).items():
+            kinds[v.get("kind") or ("keyword" if v.get("source") == "commons" else "render")] += 1
+            u = v.get("remote") or v.get("url")
+            if u in seen_url:
+                warnings.append(f"gallery_map: {eid} reuses the image of {seen_url[u]}")
+            else:
+                seen_url[u] = eid
+        gallery_counts = dict(kinds)
+    else:
+        gallery_counts = {}
     for w in warnings:
         print("WARN:", w, file=sys.stderr)
     if errors:
@@ -225,7 +276,8 @@ def main(argv=None):
         json.dumps(payload, ensure_ascii=False).replace("</", "<\\/"),
     )
     if args.check:
-        print(f"check OK: {payload['meta']['counts']} by_branch={payload['meta']['by_branch']} warnings={len(warnings)}")
+        print(f"check OK: {payload['meta']['counts']} by_branch={payload['meta']['by_branch']} "
+              f"images={gallery_counts} warnings={len(warnings)}")
         return 0
     TAXONOMY.write_text(json.dumps(fresh, ensure_ascii=False, indent=1), encoding="utf-8")
     OUT.write_text(html, encoding="utf-8")

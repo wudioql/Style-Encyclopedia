@@ -1,0 +1,504 @@
+{
+ "policy": "每条一个手挑关键词；require 为该条目必须命中的字面证据（标题/技法/类型/文化），不满足就换下一个候选；accession 为人工上看过、确认为该画风的馆藏号（首选路径）；取不到就留空——宁可没有图，也不放无关图。移除项见 dropped。",
+ "queries": {
+  "wet-on-wet-watercolor": {
+   "query": "watercolor landscape",
+   "require": [
+    "watercolor"
+   ]
+  },
+  "dry-layered-watercolor": {
+   "query": "watercolor figure study",
+   "require": [
+    "watercolor"
+   ]
+  },
+  "wet-bleed-wash-painting": {
+   "query": "watercolor wash",
+   "require": [
+    "watercolor"
+   ]
+  },
+  "water-bloom-watercolor-painting": {
+   "query": "watercolor flowers",
+   "require": [
+    "watercolor"
+   ]
+  },
+  "translucent-wash-watercolor-painting": {
+   "accession": "1954.128"
+  },
+  "layered-drybrush-watercolor-painting": {
+   "query": "watercolor",
+   "require": [
+    "watercolor"
+   ]
+  },
+  "paper-grain-watercolor-painting": {
+   "accession": "1930.849"
+  },
+  "loose-broad-watercolor-painting": {
+   "accession": "1930.851"
+  },
+  "watercolor-ink-painting": {
+   "accession": "1954.129"
+  },
+  "chinese-ink-freehand": {
+   "query": "chinese ink landscape",
+   "require": [
+    "ink",
+    "china"
+   ]
+  },
+  "east-asian-ink-wash-painting": {
+   "query": "ink painting landscape",
+   "require": [
+    "ink"
+   ]
+  },
+  "monochrome-ink-wash-painting": {
+   "query": "ink painting monochrome",
+   "require": [
+    "ink"
+   ]
+  },
+  "sumi-ink-splatter-painting": {
+   "query": "ink painting",
+   "require": [
+    "ink"
+   ]
+  },
+  "baimiao-ink-line-drawing": {
+   "query": "ink drawing",
+   "require": [
+    "ink"
+   ]
+  },
+  "gongbi-meticulous": {
+   "accession": "1971.132"
+  },
+  "layered-calligraphy-painting": {
+   "query": "calligraphy",
+   "require": [
+    "calligraph"
+   ]
+  },
+  "sparse-ink-calligraphy-painting": {
+   "query": "calligraphy",
+   "require": [
+    "calligraph"
+   ]
+  },
+  "gilded-ink-wash-painting": {
+   "query": "screen gold painting",
+   "require": [
+    "screen",
+    "gold"
+   ]
+  },
+  "mineral-pigment-painting": {
+   "accession": "1948.128.2"
+  },
+  "ukiyo-e-woodblock": {
+   "query": "ukiyo-e",
+   "require": [
+    "ukiyo"
+   ]
+  },
+  "gilded-ukiyo-e-painting": {
+   "query": "surimono",
+   "require": [
+    "surimono",
+    "print"
+   ]
+  },
+  "woodblock-engraved-line-painting": {
+   "query": "japanese woodblock print mountain",
+   "require": [
+    "woodblock"
+   ]
+  },
+  "woodcut-carving-print": {
+   "accession": "1950.72"
+  },
+  "woodcut-relief-print": {
+   "accession": "1926.112"
+  },
+  "thangka-buddhist-painting": {
+   "query": "thangka",
+   "require": [
+    "thangka",
+    "thang-kha"
+   ]
+  },
+  "mandala-geometric-line-painting": {
+   "query": "mandala",
+   "require": [
+    "mandala"
+   ]
+  },
+  "persian-miniature": {
+   "accession": "1956.10"
+  },
+  "pigment-paper-miniature-painting": {
+   "query": "indian miniature painting",
+   "require": [
+    "miniature"
+   ]
+  },
+  "etching-intaglio": {
+   "query": "etching",
+   "require": [
+    "etching"
+   ]
+  },
+  "burin-engraving-print": {
+   "query": "engraving",
+   "require": [
+    "engrav"
+   ]
+  },
+  "fine-layered-line-print": {
+   "query": "engraving",
+   "require": [
+    "engrav"
+   ]
+  },
+  "crosshatch-ink-print": {
+   "query": "crosshatch engraving",
+   "require": [
+    "engrav",
+    "etching"
+   ]
+  },
+  "graphite-hatching-print": {
+   "query": "engraving hatching",
+   "require": [
+    "engrav",
+    "etching"
+   ]
+  },
+  "ink-on-paper-print": {
+   "query": "pen and ink drawing",
+   "require": [
+    "ink"
+   ]
+  },
+  "uniform-line-doodle-print": {
+   "accession": "1961.38.a"
+  },
+  "screen-print-halftone-print": {
+   "query": "screen print",
+   "require": [
+    "screen print",
+    "serigraph",
+    "silkscreen"
+   ]
+  },
+  "pop-art-screenprint": {
+   "query": "serigraph",
+   "require": [
+    "serigraph",
+    "screen print",
+    "silkscreen"
+   ]
+  },
+  "blueprint-technical-print": {
+   "accession": "1924.587"
+  },
+  "charcoal-tonal-drawing": {
+   "query": "charcoal drawing",
+   "require": [
+    "charcoal"
+   ]
+  },
+  "charcoal-smudge-print": {
+   "accession": "1973.35"
+  },
+  "graphite-pencil-sketch": {
+   "query": "pencil drawing study",
+   "require": [
+    "pencil",
+    "graphite"
+   ]
+  },
+  "soft-pastel-drawing": {
+   "query": "pastel drawing portrait",
+   "require": [
+    "pastel"
+   ]
+  },
+  "chalky-pastel-painting": {
+   "query": "pastel drawing",
+   "require": [
+    "pastel"
+   ]
+  },
+  "oil-pastel-painting": {
+   "query": "pastel",
+   "require": [
+    "pastel"
+   ]
+  },
+  "colored-pencil-painting": {
+   "query": "colored pencil drawing",
+   "require": [
+    "crayon",
+    "pencil",
+    "drawing"
+   ]
+  },
+  "crayon-texture-painting": {
+   "accession": "1947.2609"
+  },
+  "opaque-gouache-painting": {
+   "query": "gouache painting",
+   "require": [
+    "gouache"
+   ]
+  },
+  "baroque-oil-painting": {
+   "query": "baroque oil painting",
+   "require": [
+    "baroque",
+    "oil"
+   ]
+  },
+  "rococo-decorative": {
+   "query": "rococo painting",
+   "require": [
+    "rococo"
+   ]
+  },
+  "neoclassical-academic": {
+   "query": "neoclassical painting",
+   "require": [
+    "classic",
+    "neoclassic"
+   ]
+  },
+  "impasto-oil-technique": {
+   "query": "impasto oil",
+   "require": [
+    "impasto"
+   ]
+  },
+  "impasto-acrylic-painting": {
+   "query": "impasto",
+   "require": [
+    "impasto"
+   ]
+  },
+  "impressionist-broken-color": {
+   "query": "impressionist landscape",
+   "require": [
+    "impressionis"
+   ]
+  },
+  "pointillist-divisionism": {
+   "query": "pointillism",
+   "require": [
+    "pointill",
+    "divisionis"
+   ]
+  },
+  "cubist-fragmentation": {
+   "query": "cubist painting",
+   "require": [
+    "cubis"
+   ]
+  },
+  "fauvist-flat-brush-painting": {
+   "query": "fauvism",
+   "require": [
+    "fauv"
+   ]
+  },
+  "expressive-brushstroke-painting": {
+   "query": "german expressionist print",
+   "require": [
+    "expressionis"
+   ]
+  },
+  "pre-raphaelite-painting": {
+   "query": "pre-raphaelite",
+   "require": [
+    "pre-raphaelite",
+    "pre raphaelite"
+   ]
+  },
+  "genre-oil-painting": {
+   "accession": "1938.392"
+  },
+  "academic-panel-oil-painting": {
+   "query": "oil painting panel",
+   "require": [
+    "oil"
+   ]
+  },
+  "plein-air-brushwork-painting": {
+   "accession": "1993.236"
+  },
+  "tempera-egg-painting": {
+   "accession": "1954.834"
+  },
+  "gilded-manuscript-painting": {
+   "query": "illuminated manuscript",
+   "require": [
+    "manuscript",
+    "illuminat"
+   ]
+  },
+  "mosaic-tile-art": {
+   "query": "mosaic",
+   "require": [
+    "mosaic"
+   ]
+  },
+  "stained-glass-mosaic": {
+   "query": "stained glass",
+   "require": [
+    "stained glass"
+   ]
+  },
+  "lead-came-stained-glass-art": {
+   "query": "stained glass window",
+   "require": [
+    "stained glass"
+   ]
+  },
+  "glazed-porcelain-ceramic-art": {
+   "query": "blue and white porcelain",
+   "require": [
+    "porcelain"
+   ]
+  },
+  "cloisonne-enamel-craft": {
+   "query": "cloisonne",
+   "require": [
+    "cloisonn"
+   ]
+  },
+  "lacquer-painting": {
+   "query": "lacquer",
+   "require": [
+    "lacquer"
+   ]
+  },
+  "batik-wax-resist": {
+   "query": "batik",
+   "require": [
+    "batik"
+   ]
+  },
+  "embroidery-textile-craft": {
+   "query": "embroidery",
+   "require": [
+    "embroider"
+   ]
+  },
+  "embroidery-thread-art": {
+   "query": "embroidery silk",
+   "require": [
+    "embroider"
+   ]
+  },
+  "wood-carved-relief-art": {
+   "accession": "1921.1144"
+  },
+  "felted-wool-craft": {
+   "accession": "1954.70.f"
+  },
+  "geometric-origami-art": {
+   "query": "origami",
+   "require": [
+    "origami"
+   ]
+  },
+  "layered-paper-cutout-art": {
+   "query": "paper cut silhouette",
+   "require": [
+    "paper",
+    "cut"
+   ]
+  },
+  "mixed-media-collage": {
+   "query": "collage",
+   "require": [
+    "collage"
+   ]
+  },
+  "torn-paper-mixed-media-art": {
+   "query": "collage paper",
+   "require": [
+    "collage"
+   ]
+  },
+  "botanical-dreamscape-painting": {
+   "query": "botanical illustration",
+   "require": [
+    "botanic",
+    "flower"
+   ]
+  },
+  "daguerreotype-plate-art": {
+   "query": "daguerreotype",
+   "require": [
+    "daguerreotype"
+   ]
+  },
+  "cyanotype-blueprint-art": {
+   "query": "cyanotype",
+   "require": [
+    "cyanotype"
+   ]
+  },
+  "tintype-ferrotype-portrait": {
+   "query": "tintype",
+   "require": [
+    "tintype",
+    "ferrotype"
+   ]
+  },
+  "albumen-print": {
+   "query": "albumen print",
+   "require": [
+    "albumen"
+   ]
+  },
+  "wet-collodion-wet-plate": {
+   "query": "collodion",
+   "require": [
+    "collodion",
+    "wet plate"
+   ]
+  },
+  "split-toning-darkroom": {
+   "query": "toned photograph",
+   "require": [
+    "ton"
+   ]
+  },
+  "plaster-fresco-painting": {
+   "query": "fresco mural",
+   "require": [
+    "fresco",
+    "mural"
+   ]
+  }
+ },
+ "dropped": {
+  "baroque-ceiling-fresco-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "dunhuang-mural-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "felt-plush-toy-art": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "folk-paper-cut-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "layered-paper-cut": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "op-art-swirl-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "quilled-paper-filigree": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "paper-craft-fold-art": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "minimalist-geometric-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "victorian-gothic-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "loose-splatter-watercolor": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空",
+  "gongbi-wash-detail-painting": "人工目视核对后判为不符，且公共领域库中无可替代原作；留空"
+ }
+}

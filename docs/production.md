@@ -4,7 +4,7 @@ Style Encyclopedia 的 327 条条目按本文流程生产：MegaStyle 候选池 
 
 范围说明：
 
-- 日常查词与发布只需要 `build/build.py`，不下载任何大数据；
+- 日常查词与发布只需要 `tools/build.py`，不下载任何大数据；
 - 生产脚本是可选研究层，工作目录 `work_data/`（已加入 `.gitignore`，原始大文件与中间产物不入仓库）；
 - 全部脚本仅用 Python 标准库，可逐个复制运行；每一步的输入、输出、失败方式见下文。
 
