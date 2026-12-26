@@ -40,7 +40,9 @@ with sync_playwright() as p:
     check("tag rows present", tag.count() == 1)
     tag.click(); pg.wait_for_timeout(120)
     check("tag detail opens with copy button", pg.locator(".edetail.open [data-copy]").count() >= 1)
-    # sidebar family jump
+    # sidebar family jump（默认大纲只到子类一级，先展开 A1 才渲染家族行）
+    pg.evaluate("document.querySelector(\"[data-side-toggle-sub='A1']\").click()")
+    pg.wait_for_timeout(150)
     pg.locator("#dtree [data-jump-fam]").nth(3).click()
     pg.wait_for_timeout(300)
     check("sidebar family jump opens the family in body", pg.locator(".fam.open").count() >= 1)

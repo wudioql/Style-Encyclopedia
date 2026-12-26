@@ -272,8 +272,9 @@ body{touch-action:manipulation;-webkit-tap-highlight-color:rgba(15,118,110,.14)}
 
 <script>
 const DATA = __DATA_JSON__;
-const state = { q:"", expanded:new Set([window.innerWidth<1024?"A|数字绘画与概念设定":"A|赛璐璐与平涂"]), closedBranch:new Set(), closedSub:new Set() };
-const sideClosedBranch = new Set(), sideClosedSub = new Set();
+const state = { q:"", expanded:new Set(), closedBranch:new Set(), closedSub:new Set() }; /* 默认不展开任何家族：正文只展开到子类一级，家族全为收起磁贴（2026-12-26 按所有者反馈） */
+const sideClosedBranch = new Set(["H"]), sideClosedSub = new Set(); /* 大纲同理默认只到子类一级；横向层（H）没有子类层、其直接子项已是最小级别组，故默认收起 */
+DATA.taxonomy.branches.forEach(b=>branchGroups(b).forEach(sg=>sideClosedSub.add(sg.id))); /* 所有子类默认收起（家族行不渲染）；branchGroups 为函数声明、提升可用 */
 let openEntry = null, baseEntry = null;
 const pickedMods = new Set();
 const searchClosed = new Set();   /* 搜索结果里被收起的家族块 */

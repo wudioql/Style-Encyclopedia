@@ -24,6 +24,10 @@ with sync_playwright() as p:
     check("h1 present", pg.locator("h1").count() == 1)
     check("meta description present", pg.locator('meta[name=description]').count() == 1)
     check("aria-live toast", pg.get_attribute("#toast", "aria-live") == "polite")
+    # 默认展开状态（2026-12-26 所有者反馈）：正文不展开任何家族；大纲只到子类一级（家族行不渲染、横向层收起）
+    check("default: no family expanded on load", pg.locator(".fam.open").count() == 0 and pg.locator(".erow[data-entry]").count() == 0)
+    dfl = pg.evaluate("[document.querySelectorAll('#dtree .dfam').length, document.querySelectorAll('#dtree .dsubrow').length, document.querySelectorAll('#dtree .dbranchrow').length]")
+    check("default drawer shallow: sub rows shown, no family rows, H collapsed", dfl[0] == 0 and dfl[1] >= 10 and dfl[2] == 5, dfl)
 
     # A1 sticky family header: open a family, scroll, header must stick under contextbar
     pg.evaluate("document.querySelector('[data-toggle-fam]').click()")
@@ -98,9 +102,10 @@ with sync_playwright() as p:
     pg.fill("#q", "")
     pg.wait_for_timeout(300)
 
-    # visual_zh rendering + detail
-    pg.evaluate("document.querySelector('[data-toggle-fam]').click()")
-    pg.wait_for_timeout(150)
+    # visual_zh rendering + detail（默认无展开家族：尚无 .fam.open 时才展开第一个家族，避免把已展开的关掉）
+    if pg.locator(".fam.open").count() == 0:
+        pg.evaluate("document.querySelector('[data-toggle-fam]').click()")
+        pg.wait_for_timeout(150)
     first = pg.locator(".erow[data-entry]").first
     first.click()
     pg.wait_for_timeout(150)
@@ -115,16 +120,19 @@ with sync_playwright() as p:
     # reclassification: D-merge toggle removed; A4 digital-native lives under A; D standalone
     check("D-merge toggle removed", pg.locator("#dmergeBar").count() == 0)
     check("A4 subgroup present in outline", pg.locator("#dtree", has_text="A4 · 数字原生").count() == 1)
+    pg.evaluate("document.querySelector(\"[data-side-toggle-sub='A4']\").click()")  # 默认大纲只到子类一级，展开 A4 才渲染其家族行
+    pg.wait_for_timeout(150)
     check("A4 family 像素艺术 present", pg.locator("#dtree", has_text="像素艺术").count() >= 1)
     check("D branch standalone heading", pg.locator("h2", has_text="D 平面装饰与图形").count() == 1)
 
-    # sidebar: expand/collapse one level
-    pg.wait_for_timeout(100)
+    # sidebar: 默认只到子类一级（无家族行）；展开 A1 子类后家族行出现，收起 A 支后消失
+    pg.evaluate("document.querySelector(\"[data-side-toggle-sub='A1']\").click()")
+    pg.wait_for_timeout(150)
     before = pg.locator("#dtree .dfam").count()
-    pg.locator("#dtree [data-side-toggle-branch='B']").first.click()
+    pg.locator("#dtree [data-side-toggle-branch='A']").first.click()
     pg.wait_for_timeout(150)
     after = pg.locator("#dtree .dfam").count()
-    check("sidebar per-level collapse hides families", after < before, f"{before}->{after}")
+    check("sidebar per-level collapse hides families", before > 0 and after == 0, f"{before}->{after}")
     pg.screenshot(path=os.path.join(SHOT, "v2_desktop_sidebar.png"))
 
     # skills 审计批（2026-12-26）：焦点可见/减动效/键盘可达/URL 状态/搜索播报
@@ -183,10 +191,11 @@ with sync_playwright() as p:
     check("mobile branch chips scroll horizontally (not clipped)", ctl["stripOx"] == "auto", ctl.get("stripOx"))
     docw = m.evaluate("document.documentElement.scrollWidth")
     check("mobile no page horizontal scroll", docw <= 391, docw)
+    check("mobile default: no family expanded", m.locator(".fam.open").count() == 0)
+    m.evaluate("document.querySelector('[data-toggle-fam]').click()")
+    m.wait_for_timeout(200)
     first_top = m.evaluate("""() => { const el=document.querySelector('[data-entry]'); return el ? el.getBoundingClientRect().top : -1; }""")
     check("mobile first entry above 450px (first screen not eaten by nav)", 0 <= first_top < 450, f"top={first_top:.0f}")
-    m.evaluate("document.querySelector('[data-toggle-fam]').click()")
-    m.wait_for_timeout(150)
     m.screenshot(path=os.path.join(SHOT, "v2_mobile.png"))
     check("mobile page errors none", not merr, merr[:2])
     m.close()
