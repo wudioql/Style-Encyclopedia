@@ -1,16 +1,12 @@
 # 研究与归档脚本
 
-这里的脚本是**一次性生产链**的存档，用来把 MegaStyle 候选池加工成当前这份数据。它们不参与日常构建，也不需要每次改动后重跑：
+这里只保留仍在用的一个脚本。原 MegaStyle 候选池生产链（下载/切桶/路由/筛选，共 7 个一次性脚本）已于 2026-12-26 移除，需要时从 git 历史恢复；完整流程见 `docs/production.md`。
 
 | 脚本 | 作用 |
 |---|---|
-| `download_sources.py` | 下载候选池原始文件到 `work_data/`（已 gitignore） |
-| `extract_buckets.py` | 按关键词把候选切成桶 |
-| `analyze_buckets.py` | 统计桶分布，产出家族候选 |
-| `screen_candidates.py` | 按显式规则筛选候选成规格（Spec） |
-| `materialize_specs.py` | 把规格物化成条目，并入 `data/styles.json` |
+| `materialize_specs.py` | 把手写规格（Spec）校验后物化进 `data/styles.json` 并重建站点；失败闭合（任一校验失败则什么都不写），`--dry-run` 先预检 |
 
-**仍在用的脚本留在 `scripts/`**（会随站点更新而重跑）：
+**仍在用的图源脚本留在 `scripts/`**（会随站点更新而重跑）：
 
 | 脚本 | 作用 |
 |---|---|
@@ -18,4 +14,4 @@
 | `build_clio_gallery_map.py` | 重建 clio-style-preview 渲染图的映射 |
 | `gallery_commons.py` | 取 Wikimedia Commons 关键词首条（逐张人工核对） |
 
-完整流程说明见 `docs/production.md`。归档脚本保留是为了「这套数据是怎么来的」可复现，不是为了继续跑。
+`data/bucket_map.json`（桶名显式路由表）是历史配置，随仓库保留作记录，不再有脚本消费它。

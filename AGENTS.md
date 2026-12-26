@@ -36,7 +36,7 @@ docs/ROADMAP.md             路线图、状态、决策日志与验证命令（�
 docs/provenance.md          数据来源说明：构成、方法、边界与引用
 docs/production.md          条目生产全流程：下载/切桶/路由/筛选/物化/合并补充
 docs/reports/               过程记录：原始方案、复审与实施报告（md 与自包含 html 并存）+ 配图联系表
-research/                   一次性生产链脚本存档（下载/切桶/筛选/物化，不参与日常构建）
+research/                   仅留 materialize_specs.py（规格物化入闸）；原候选池生产链脚本已移除，见 docs/production.md 路线②
 scripts/                    仍在用的图源脚本（fetch_style_images 等，仅标准库）
 data/bucket_map.json        桶名显式路由映射（生产用配置，入仓库）
 .agents/skills/neat-freak/  会话收尾的文档/记忆同步 skill
@@ -61,12 +61,7 @@ python3 tools/serve_gzip.py . 8000      # 同上，但按需 gzip（复现线上
 # 检索度量（需先起本地服务；SE_URL 指向页面）
 SE_URL=http://127.0.0.1:8000/index.html python3 tests/bench_zero_result.py
 
-# 条目生产链（可选研究层，工作在 work_data/，见 docs/production.md）
-python3 research/download_sources.py
-python3 research/extract_buckets.py
-python3 research/analyze_buckets.py
-python3 research/screen_candidates.py
-# 填写 work_data/candidate_specs.json 后：
+# 条目扩充：写好规格后物化入闸（可选研究层，工作在 work_data/，见 docs/production.md）
 python3 research/materialize_specs.py --dry-run
 python3 research/materialize_specs.py
 ```
@@ -159,7 +154,7 @@ python3 research/materialize_specs.py
 - 交付时说明校验结果、条目数变化与结构变更点；未完成的复核项要明说，不得用“已完成”代替验证。
 - 用户的最新纠正立即生效并同步到数据与文档；长期决定沉淀进本文件或 README，过程流水写 `docs/reports/` 或 `docs/ROADMAP.md`，不进规则手册。
 - 会话收尾用 neat-freak skill 同步文档与记忆（`.agents/skills/neat-freak/SKILL.md`）。
-- 扩条有两条路（2026-12-26 修订，与现实对齐）：① 项目补写直入——按准入六问（`docs/coverage_candidates.md` §4）逐条判定，写全字段后过 `tools/build.py --check` 入闸，`origin` 如实标 `项目补写`；② MegaStyle 候选池路线——走 `docs/production.md`（桶路由只认 `data/bucket_map.json` 显式映射，规格先行，物化脚本失败闭合）。禁止绕过构建校验直接交付。
+- 扩条有两条路（2026-12-26 修订，与现实对齐）：① 项目补写直入——按准入六问（`docs/coverage_candidates.md` §4）逐条判定，写全字段后过 `tools/build.py --check` 入闸，`origin` 如实标 `项目补写`；② MegaStyle 候选池路线（历史，脚本已移除）——见 `docs/production.md` 路线②概要；规格先行、物化脚本失败闭合的入闸方式不变。禁止绕过构建校验直接交付。
 - 中文行文中「大类」不要缩写。
 
 ## 11. 常见陷阱

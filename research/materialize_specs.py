@@ -2,8 +2,9 @@
 # -*- coding: utf-8 -*-
 """Validate candidate specs and merge approved ones into data/styles.json.
 
-Specs come from scripts/screen_candidates.py (human/LLM fills the text
-fields). This script is fail-closed: it validates EVERY spec first, applies
+Specs are written directly (human/LLM fills every field; see
+docs/production.md). The former MegaStyle bucket pipeline that used to
+generate spec templates was removed 2026-12-26 (see git history). This script is fail-closed: it validates EVERY spec first, applies
 the batch to a copy of the data, re-runs the site validation
 (tools/build.py rules) on the result, and only then writes. On any failure
 nothing is written.
@@ -183,7 +184,7 @@ def apply_specs(specs, data, taxonomy):
 
 
 def load_site_builder():
-    spec = importlib.util.spec_from_file_location("site_build", ROOT / "build" / "build.py")
+    spec = importlib.util.spec_from_file_location("site_build", ROOT / "tools" / "build.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -217,7 +218,7 @@ def main(argv=None):
 
     mutated, summary = apply_specs(specs, data, taxonomy)
     builder = load_site_builder()
-    _fresh, site_errors = builder.validate_and_sync(mutated, taxonomy)
+    _fresh, site_errors, _site_warnings = builder.validate_and_sync(mutated, taxonomy)
     if site_errors:
         print("SITE VALIDATION FAILED (nothing written):", file=sys.stderr)
         for e in site_errors:

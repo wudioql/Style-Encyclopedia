@@ -88,7 +88,7 @@ docs/provenance.md              数据来源与制作方法说明
 docs/production.md              条目生产流程：下载、切桶、筛选、合并与补充（含脚本）
 dataset/                        公开数据集（构建产物，experimental 已冻结）：styles / schema / presets / styles-commercial
 mcp/server.py                   MCP server（stdio，5 个工具，零依赖；experimental 已冻结，检索规则不再随网页端同步）
-research/                       一次性生产链脚本存档（见 research/README.md）
+research/                       仅留 materialize_specs.py（规格物化入闸，见 research/README.md）
 scripts/                        仍在用的图源脚本（fetch_style_images 等）
 data/bucket_map.json            桶名到家族的显式路由映射（生产用配置）
 index.html                      构建产物（单文件站点，经 .github/workflows/pages.yml 以 Actions 发布到 GitHub Pages）
@@ -111,7 +111,7 @@ LICENSE                         CC BY 4.0 许可证
 
 ## 扩充条目（生产链，可选）
 
-条目从 MegaStyle 候选池筛选改写而来，完整流程（下载来源文件 → 切桶 → 显式路由 → 筛选规格 → 校验物化）与脚本用法见 [`docs/production.md`](docs/production.md)。日常查词与发布不需要运行这些脚本。
+当前扩条走规格直入：按准入标准写规格 → `research/materialize_specs.py` 校验物化入闸（见 [`docs/production.md`](docs/production.md) 路线①）。MegaStyle 候选池路线是历史生产链（脚本已移除，仅留概要）。日常查词与发布不需要运行这些脚本。
 
 ## 发布到 GitHub Pages
 
