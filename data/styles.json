@@ -11740,6 +11740,99 @@
    ],
    "group": "构图",
    "from_family": ""
+  },
+  {
+   "id": "speed-lines-motion-effect",
+   "name_zh": "速度线与运动线",
+   "name_en": "speed lines effect",
+   "impression_zh": "无数条细线顺着运动方向拉出，或从画面中心放射开来，主体本身没动，速度感已经先到了。",
+   "texture_phrase_en": "radiating speed lines converging on the focal point, tapered parallel streaks trailing the direction of movement, sharp graphic line bursts, drawn motion trails with clean parallel rhythm",
+   "origin": "项目补写",
+   "aliases": [
+    "速度线",
+    "运动线",
+    "集中线",
+    "速度线动效",
+    "speed lines",
+    "motion lines",
+    "suduxian"
+   ],
+   "group": "构图",
+   "from_family": ""
+  },
+  {
+   "id": "afterimage-motion-trail",
+   "name_zh": "残影拖影",
+   "name_en": "afterimage motion trail",
+   "impression_zh": "主体身后留下一串越来越淡的影子，前一个还留在原地，下一个已经冲出去了。",
+   "texture_phrase_en": "repeated ghosted copies trailing along the movement path, progressively fading echo silhouettes, translucent afterimages dissolving in sequence, layered motion echoes behind the moving form",
+   "origin": "项目补写",
+   "aliases": [
+    "残影",
+    "残像",
+    "拖影残像",
+    "运动残影",
+    "afterimage",
+    "afterimages",
+    "motion trail",
+    "canying"
+   ],
+   "group": "构图",
+   "from_family": ""
+  },
+  {
+   "id": "chromatic-aberration",
+   "name_zh": "光学色差",
+   "name_en": "chromatic aberration",
+   "impression_zh": "高对比边缘镶了一道错位的彩边，像镜头光学没合好时留下的瑕疵，美在它不完美。",
+   "texture_phrase_en": "chromatic fringing along sharp high-contrast edges, slight color channel offset at contours, prismatic edge bleed, mild optical dispersion softness",
+   "origin": "项目补写",
+   "aliases": [
+    "色差",
+    "镜头色差",
+    "边缘色散",
+    "chromatic aberration",
+    "secha"
+   ],
+   "group": "光影色调",
+   "from_family": "纪实·时尚·光学实验"
+  },
+  {
+   "id": "candlelight-illumination",
+   "name_zh": "烛光照明",
+   "name_en": "candlelight lighting",
+   "impression_zh": "光只够点亮烛火周围一小圈，越往外越暗，整个画面像被那一簇火苗拽着呼吸。",
+   "texture_phrase_en": "candlelight illumination with soft flickering falloff, gentle pooled glow around flame sources, steep falloff into surrounding shadow, warm tonal cast on nearby surfaces",
+   "origin": "项目补写",
+   "aliases": [
+    "烛光",
+    "烛光照明",
+    "烛光氛围",
+    "candlelight",
+    "candlelight lighting",
+    "zhuguang"
+   ],
+   "group": "光影色调",
+   "from_family": "人像与棚拍光"
+  },
+  {
+   "id": "atmospheric-fog",
+   "name_zh": "雾气氛围",
+   "name_en": "atmospheric fog",
+   "impression_zh": "远处的轮廓被雾一层一层吃掉，只有近处的东西是实的，像隔着一层纱看世界。",
+   "texture_phrase_en": "depth-graded fog haze between planes, distant forms dissolving into mist, progressively softened contrast with distance, layered mist banks swallowing far edges",
+   "origin": "项目补写",
+   "aliases": [
+    "雾气",
+    "雾感",
+    "雾气氛围",
+    "大气透视",
+    "atmospheric fog",
+    "atmospheric perspective",
+    "wuqi"
+   ],
+   "group": "光影色调",
+   "from_family": "剧场动画与背景光感"
   }
  ],
  "content_tags": [

@@ -696,6 +696,38 @@
   [
    "三分法",
    "mod:rule-of-thirds-composition"
+  ],
+  [
+   "速度线",
+   "mod:speed-lines-motion-effect"
+  ],
+  [
+   "speed lines",
+   "mod:speed-lines-motion-effect"
+  ],
+  [
+   "残影",
+   "mod:afterimage-motion-trail"
+  ],
+  [
+   "色差",
+   "mod:chromatic-aberration"
+  ],
+  [
+   "chromatic aberration",
+   "mod:chromatic-aberration"
+  ],
+  [
+   "烛光",
+   "mod:candlelight-illumination"
+  ],
+  [
+   "candlelight",
+   "mod:candlelight-illumination"
+  ],
+  [
+   "雾气",
+   "mod:atmospheric-fog"
   ]
  ]
 }
