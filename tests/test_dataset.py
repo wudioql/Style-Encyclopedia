@@ -73,5 +73,12 @@ check("schema requires id/name/impression/texture on styles",
       all(f in sch["$defs"]["style"]["required"] for f in
           ("id", "name_zh", "name_en", "impression_zh", "texture_phrase_en")))
 
+rd = (ROOT / "dataset" / "README.md").read_text(encoding="utf-8")
+check("dataset/README.md states the real entry count",
+      f"全部 {len(ds['styles'])} 条风格" in rd, f"expects {len(ds['styles'])}")
+check("dataset/README.md states the real commercial split",
+      f"362 → {len(com['styles'])}" in rd or f"{len(ds['styles'])} → {len(com['styles'])}" in rd,
+      f"commercial has {len(com['styles'])}")
+
 print(f"\n{'FAILED' if fails else 'OK'}: {len(fails)} failing")
 sys.exit(1 if fails else 0)
