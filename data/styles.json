@@ -678,7 +678,7 @@
    ],
    "branch": "B",
    "family": "长曝光与运动",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [
     {
@@ -711,7 +711,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -738,7 +738,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3537,7 +3537,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [
     {
@@ -3579,7 +3579,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3605,7 +3605,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3631,7 +3631,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3657,7 +3657,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -3683,7 +3683,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4097,7 +4097,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -4125,7 +4125,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -4152,7 +4152,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -4180,7 +4180,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -4587,7 +4587,7 @@
    ],
    "branch": "B",
    "family": "长曝光与运动",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4615,7 +4615,7 @@
    ],
    "branch": "B",
    "family": "长曝光与运动",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4643,7 +4643,7 @@
    ],
    "branch": "B",
    "family": "长曝光与运动",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4669,7 +4669,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4696,7 +4696,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4723,7 +4723,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4751,7 +4751,7 @@
    ],
    "branch": "B",
    "family": "长曝光与运动",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4779,7 +4779,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4807,7 +4807,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4833,7 +4833,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4861,7 +4861,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4888,7 +4888,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4915,7 +4915,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -4942,7 +4942,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [],
    "variants": [],
    "visual_zh": {
@@ -7443,7 +7443,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -7471,7 +7471,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -7499,7 +7499,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -7527,7 +7527,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -7556,7 +7556,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -7584,7 +7584,7 @@
    ],
    "branch": "B",
    "family": "长曝光与运动",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -7613,7 +7613,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8037,7 +8037,7 @@
    ],
    "branch": "B",
    "family": "题材摄影",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8065,7 +8065,7 @@
    ],
    "branch": "B",
    "family": "题材摄影",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8093,7 +8093,7 @@
    ],
    "branch": "B",
    "family": "题材摄影",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8120,7 +8120,7 @@
    ],
    "branch": "B",
    "family": "题材摄影",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8148,7 +8148,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8176,7 +8176,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8204,7 +8204,7 @@
    ],
    "branch": "B",
    "family": "人像与棚拍光",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8232,7 +8232,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8260,7 +8260,7 @@
    ],
    "branch": "B",
    "family": "胶片与颗粒",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8288,7 +8288,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8315,7 +8315,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8342,7 +8342,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -8369,7 +8369,7 @@
    ],
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -9071,7 +9071,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -9099,7 +9099,7 @@
    ],
    "branch": "B",
    "family": "暗房与古典工艺",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -9381,7 +9381,7 @@
     "duochongbaoguang"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9408,7 +9408,7 @@
     "chaoguangjiaotoushi"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9434,7 +9434,7 @@
     "zhenkongsheying"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9461,7 +9461,7 @@
     "bojinyinxiang"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -9487,7 +9487,7 @@
     "huayisheyingroujiao"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10082,7 +10082,7 @@
     "jiankongshijiao"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10109,7 +10109,7 @@
     "kedakeluo"
    ],
    "branch": "B",
-   "sub_id": "B",
+   "sub_id": "B1",
    "origin": "常识补全",
    "tags": [],
    "variants": [],
@@ -10374,7 +10374,7 @@
   {
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -10401,7 +10401,7 @@
   {
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
@@ -10429,7 +10429,7 @@
   {
    "branch": "B",
    "family": "纪实·时尚·光学实验",
-   "sub_id": "B",
+   "sub_id": "B1",
    "tags": [
     "补写"
    ],
