@@ -1301,7 +1301,9 @@
     "日本版画",
     "锦绘",
     "fushihuimubanhua",
-    "浮世绘风景"
+    "浮世绘风景",
+    "浮世绘师",
+    "fushihuishi"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",
@@ -8667,7 +8669,9 @@
     "矿物色",
     "日本画",
     "岩彩画",
-    "yancaikuangwuyanliaohua"
+    "青绿山水",
+    "yancaikuangwuyanliaohua",
+    "qinglvshanshui"
    ],
    "branch": "C",
    "branch_label": "传统绘画与手作",

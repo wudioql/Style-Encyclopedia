@@ -13,7 +13,7 @@
 | 变体别名 / 变体档案 | 76 / 77 | `python3 tests/smoke.py` |
 | 来源（条目） | 常识补全 142 · MegaStyle 筛选改写 110 · 项目补写 75 | `python3 tests/audit_data.py` |
 | MegaStyle 来源记录（许可受限） | 125（条目 110 + 修饰 7 + 档案 8） | `python3 tests/smoke.py` |
-| 覆盖率探针（90 条，由作者手写，非社区调查，有循环偏差） | 83 / 90（92.2%） | `python3 tests/coverage_probe.py` |
+| 覆盖率探针（88 条，由作者手写，非社区调查，有循环偏差） | 86 / 88（97.7%） | `python3 tests/coverage_probe.py` |
 | 独立广度检查（clio 414 个风格名称，仅名称） | 165 / 414 按词元粗匹配（40%），其余需人工分类 | `python3 tests/independent_coverage.py` |
 | 搜索基准 | 76 / 76（100%），门槛 90% | `python3 tests/browser_search_cases.py` |
 | 参考图图库映射 | 72 / 314 条目（同风格 28 · 近似参考 44），72 个图片 URL 全部 HTTP 200 | `python3 build/build.py --check` |
@@ -111,6 +111,7 @@
 | 2026-12-25 | 复古未来英文名 `retrofuturism illustration` 改为 `retrofuturist aesthetic`；条目 id 不变（id 永不变更） | AGENTS：name_en 不含媒介词 |
 | 2026-12-25 | C 类题材标签的英文名（如 cottagecore、fairycore、dreamcore、grunge）保留 | 题材标签的名称就是题材名词，“aesthetic”仅作名词补语，不构成完整画风定义（AGENTS 只禁止 `... style rendering` 式写法）；这些名称要靠题材词被搜到，改掉会丢失检索依据 |
 | 2026-12-25 | clio 映射脚本迁入仓库 `scripts/build_clio_gallery_map.py`；清单从公开地址取得并缓存到 `work_data/`（已忽略），不再依赖 /tmp | 产物可复现；输出与旧映射逐条一致（83 条） |
+| 2026-12-25 | 探针剩余未命中的处理：青绿山水补到岩彩矿物颜料画（石青石绿设色，同一矿物色配方）；浮世绘师补到浮世绘木版画（画师身份，指向同一流派）；琉璃（无对应画风，彩色玻璃镶嵌不同工艺）、渐变网格（矢量工具功能，不是画风）、纸箱手工（材料工艺，无稳定视觉配方）不补，硬凑会误导搜索；criança 与脏辫不是风格词，已从探针中剔除 | agent 判定：别名只在指向的配方确实相同时补；不新增条目（新条目需 4 个可区分配方）；搜索用例 +2（78 条） |
 | 2026-12-25 | Lighthouse 门槛 ≥0.9（无障碍、最佳实践、SEO）；修复 `.etag` 对比度 | 本地实测三项 1.0 |
 
 ## 6. 验证命令（统一入口）

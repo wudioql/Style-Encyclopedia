@@ -1,6 +1,8 @@
 {
  "description": "搜索基准：查询词 -> 期望命中的条目（mod:=修饰，tag:=题材）。通过率目标 ≥90%。",
  "cases": [
+    ["青绿山水", "mineral-pigment-painting"],
+    ["浮世绘师", "ukiyo-e-woodblock"],
   [
    "赛璐璐",
    "cel-shaded-anime"

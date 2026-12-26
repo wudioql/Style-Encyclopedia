@@ -8,6 +8,7 @@ d = json.load(open(str(ROOT)+'/data/styles.json'))
 entries = d['entries']; mods = d['modifiers']; tags = d['content_tags']
 
 print("== A. 知名风格词覆盖率测试（社区/平台常见说法） ==")
+# criança / 脏辫 removed: not style terms (2026-12-25). Remaining known misses are judged not to need coverage (see docs/ROADMAP.md).
 probe = [
  ("水彩","watercolor"),("油画","oil painting"),("版画","woodcut"),("素描","sketch"),("水墨","ink wash"),
  ("浮世绘","ukiyo-e"),("赛璐璐","cel shading"),("像素","pixel art"),("低多边形","low poly"),("体素","voxel"),
@@ -24,12 +25,12 @@ probe = [
  ("胶片颗粒","film grain"),("宝丽来","polaroid"),("蓝晒","cyanotype"),("锡版","tintype"),
  ("工笔","gongbi"),("写意","xieyi"),("白描","baimiao"),("青绿山水",None),("浮世绘风景",None),
  ("吉卜力","ghibli"),("新海诚",None),("皮克斯","pixar"),("迪士尼","disney"),
- ("墨比斯","mobius"),("莫比斯漫画",None),(" criança",None),
+ ("墨比斯","mobius"),("莫比斯漫画",None),
  ("厚涂风景",None),("儿童绘本","children's book"),("矢量扁平","flat vector"),("渐变网格",None),
  ("纸箱手工",None),("羊毛毡","felt"),("针织","knit"),("折纸","origami"),("衍纸","quilling"),
  ("景泰蓝",None),("漆器","lacquerware"),("青花瓷","blue and white porcelain"),("唐卡","thangka"),
  ("湿版","wet plate"),("达盖尔","daguerreotype"),("色域绘画","color field"),("硬边绘画","hard edge"),
- ("脏辫",None),("涂鸦","graffiti"),("街头艺术","street art"),("浮世绘师",None),
+ ("涂鸦","graffiti"),("街头艺术","street art"),("浮世绘师",None),
 ]
 def hay_all(e): return " ".join([e['name_zh'],e['name_en']]+" ".join(e.get('aliases',[])) if False else [e['name_zh'],e['name_en']]+e.get('aliases',[])).lower()
 allrec = entries+mods+tags
