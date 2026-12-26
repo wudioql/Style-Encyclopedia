@@ -80,7 +80,7 @@ python3 research/materialize_specs.py
 | `entries` | 风格条目（当前 360） | 大纲树钻取的主体，复制风格名 / 完整提示 |
 | `modifiers` | 可叠加修饰（光影、材质、复古劣化、构图，当前 76） | 横向层，与任一条目组合成提示词 |
 | `content_tags` | 题材/用途标签（当前 74） | 横向层，拼在风格之后表题材 |
-| `variant_archive` | 已折叠变体与被合并条目的全文档案（当前 77，`disposition` 取值 `variant` / `merged` / `tag_alias`） | 不渲染进页面；条目上只保留变体名称索引供搜索 |
+| `variant_archive` | 已折叠变体与被合并条目的全文档案（当前 86，`disposition` 取值 `variant` / `merged` / `tag_alias`） | 不渲染进页面；条目上只保留变体名称索引供搜索 |
 
 条目字段：`id`（kebab-case，发布后永不变更）、`name_zh`、`name_en`、`impression_zh`、`texture_phrase_en`、`origin`（`MegaStyle 筛选改写` / `常识补全` / `项目补写`，定义见 `docs/provenance.md`）、`aliases`、`branch` / `branch_label` / `family` / `sub_id` / `sub_label`、`tags`、`variants`（元素为 `{id, name_zh, name_en}`）。
 
@@ -96,10 +96,12 @@ python3 research/materialize_specs.py
 
 每次交付前必须运行并通过：
 
-1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、家族存在于分类文件、每家族 ≥4 条、子类计数与大类总数对平。
+1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、家族存在于分类文件、家族证据制（≥3 条可区分配方，恰好 3 条须在 `FAMILY_EXEMPTIONS` 登记）、子类计数与大类总数对平。
 2. `python3 tools/build.py` —— 重新生成 `index.html` 并同步 `data/taxonomy.json` 计数；检查输出条数与预期一致。
 3. `python3 tests/smoke.py` —— 冒烟测试（文档计数与数据一致、MegaStyle 来源 125 项与许可范围声明在位、产物与数据同步）。
-4. （可选）产物 JS 语法检查：把 `index.html` 里的 `<script>` 落盘为临时 `.js` 再 `node --check`；不要用进程替换。
+4. `SE_URL=http://127.0.0.1:8010/index.html python3 tests/bench_zero_result.py` —— 零结果率（≤15%）+ 首条相关率门禁（Top1 ≥85% / Top3 ≥95%），需先起本地服务（`python3 -m http.server 8010`）。
+5. `tests/browser_ui.py` / `tests/browser_search.py` / `tests/browser_search_cases.py` / `tests/browser_p2.py`（同上 `SE_URL`）—— 浏览器套件，搜索基准通过率 ≥90%。
+6. （可选）产物 JS 语法检查：把 `index.html` 里的 `<script>` 落盘为临时 `.js` 再 `node --check`；不要用进程替换。
 
 内容验收标准（不需要生图实测，按内容与逻辑判断）：
 

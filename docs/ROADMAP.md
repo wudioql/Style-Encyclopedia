@@ -20,7 +20,7 @@
 | 原作缓存体积 | `img/` 94 个 WebP（400px q72）共 1.1 MB，平均 12 KB/张 | `du -sh img` |
 | 搜索零结果率（332 条基准） | 当前 14%（英文 6% · 中文 7% · 中英混输 11% · 错字 0% · clio 长句 45%），门禁上限 15%；P0-1′ 之前为 36% |
 | 首条相关率（57 条人工标注集，P0-A） | Top1 93%（53/57，门禁 ≥85%）· Top3 98%（56/57，门禁 ≥95%）；已知未命中：二次元/错拼 shuicai/马赛克（第2）、果冻半透修饰（第9）。泛词接受集按「条目中文名含查询词」口径扩收（厚涂/漫画，2026-12-26） |
-| 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `python3 tests/bench_zero_result.py`（需 `SE_URL` 指向页面，上限 25%） |
+| 独立覆盖（clio 414 名，词元口径） | 353 / 414（85%）；剩余 61 名为已裁定不收录项为主（fluff/品牌/拍摄类，见 coverage_candidates §6.6） | `tests/independent_coverage.py` |
 | 检索耗时 | 页面内 `runQuery` 中位约 7 ms，最慢约 90 ms（2026-12-26 复测，每次运行小幅浮动） | `python3 tests/bench_zero_result.py` 末尾两行 |
 | 测试总量 | smoke 24 · dataset 19 · mcp 12 · UI 32 · 搜索用例 170 · 零结果+首条门禁 1（332+57 条） | `tests/` |
 | 浏览器检查 | UI 32 / 32；搜索 ALL PASS；P2 20 项 ALL PASS | `tests/browser_ui.py`、`tests/browser_search.py`、`tests/browser_p2.py` |
@@ -39,7 +39,7 @@
 | P0-1′ | 检索重做：字段加权 BM25（8 字段，名称权重 4.0）+ 中文二元组（不分词）+ 同义词降权扩展（×0.45）+ 拼音子串命中 + 编辑距离兜底 + 覆盖率加成；结果按家族相关度排序，不再按 A/B/C/D 目录序；零结果时自动降级为「部分命中」 | 332 条基准零结果率 36% → 17%；`browser_search_cases.py` 仍 78/78；单次 4.7 ms | 
 | P2-2′ | 许可流：网页详情给 125 项受限记录加红色「许可受限」标记；数据集每条记录带 `commercial_ok`，顶层出 `restricted_ids` / `restricted_counts`；构建同时导出 `dataset/styles-commercial.json`（剔净后 252 风格 + 60 修饰，零受限记录），两份文件用同一份 schema 校验 | `tests/test_dataset.py` 12 项全绿；实测受限条目详情页可见标记 |
 | P2-1′ | 数据集发布：`tools/build.py` 导出 `dataset/`（styles + schema + presets + commercial）、零依赖 MCP server（5 工具）、CI 增两步（dataset / MCP） | `tests/test_dataset.py`、`tests/test_mcp.py` 全绿；MCP 实测 initialize/tools/list/5 个工具返回正常 |
-| P8′ | 工作区归并：项目外的散落物全部收进仓库或删除——四份报告的 md/html 与作者原始方案进 `docs/reports/`（html 内嵌截图由 JPEG 转 WebP，1711 KB → 918 KB），`gzserve.py` → `tools/serve_gzip.py`，332 条检索基准脚本转正为 `tests/bench_zero_result.py`（零结果率与耗时首次可从仓库内复现），随后删除 `audit/`、`audit2/`、`proto/`、`proto2/`、`work/` 共约 48 MB 一次性脚本、原型与截图；仓库外只余 Playwright 缓存（不入快照） | 仓库排除 `.git` 后 5.5 MB（含 `docs/reports/` 的 1.0 MB）；`/home/user` 顶层只剩 `Style-Encyclopedia/`；全量测试绿 |
+| P8′ | 工作区归并：项目外的散落物全部收进仓库或删除——四份报告的 md/html 与作者原始方案进 `docs/reports/`（html 内嵌截图由 JPEG 转 WebP，1711 KB → 918 KB），`gzserve.py` → `tools/serve_gzip.py`，332 条检索基准脚本转正为 `tests/bench_zero_result.py`（零结果率与耗时首次可从仓库内复现），随后删除 `audit/`、`audit2/`、`proto/`、`proto2/`、`work/` 共约 48 MB 一次性脚本、原型与截图；仓库外只余 Playwright 缓存（不入快照） | 仓库排除 `.git` 后 5.5 MB（含 `docs/reports/` 的 1.0 MB）；`/home/user` 顶层只剩 `Style-Encyclopedia/`；全量测试绿；2026-12-26 neat-freak 复核：`/home/user` 顶层另有原始 zip 备份与本次审计截图目录，均在项目文件夹外、不入仓，项目运行不依赖它们 |
 | P7′ | **数据集定位拍板**：`dataset/` 就是「站点内容的机器可读副本」，随仓库走、不单独发文、不发 Release、不维护版本号；只在 `data/` 改动导致体积或结构变化时才回头看它（判据见 `dataset/README.md`） | `tests/test_dataset.py` 增加 README 计数漂移检查（本次即抓到 `352` / `242` 两处过期数字）；仓库排除 `.git` 后 3.6 MB |
 | P6′ | 数据集去重：`presets.json` 从 246 KB 收到 1.2 KB——不再逐条抄 `texture_phrase_en`（那是第二个真相源），只保留拼接约定与 4 套平台模板 | `tests/test_dataset.py` 断言 presets < 8 KB 且含四个平台；有图 143/362，原作 94 |
 | P5′ | 开纯手写条目的口子：新增 10 条无可核对公共领域图、但确实存在且常用的风格（少女漫画、金缮、密铺、等高线线描、负空间、监控视角、柯达克罗姆、石版画、像素立体景深、黑光荧光海报），搜索用例 111 → 128 | `--check` 362/67/73/77/77，128/128 通过；石版画补到原作 1926.140.6 |
@@ -156,7 +156,7 @@ pip install playwright && python3 -m playwright install chromium
 python3 tests/browser_ui.py
 python3 tests/browser_search.py
 python3 tests/browser_p2.py           # P2：参考图、收藏、最近复制、深链、断网降级、移动端
-python3 tests/browser_search_cases.py # 搜索基准（138 条，门槛 90%）
+python3 tests/browser_search_cases.py # 搜索基准（170 条，门槛 90%）
 SE_URL=http://127.0.0.1:8010/index.html python3 tests/bench_zero_result.py # 零结果率（≤15%）+ 首条相关率（Top1≥85%/Top3≥95%）
 CHROME_PATH=/path/to/chrome python3 tests/lighthouse_gate.py   # 需要 npx 与 Chrome
 ```
