@@ -7,7 +7,7 @@ Style Encyclopedia 的条目以 MegaStyle 的风格与质感候选为基底，�
 ## 快速开始
 
 - 直接用浏览器打开根目录的 `index.html` 即可使用（单文件、数据内嵌，离线可用）。详情页的参考图默认开启、可关闭、按需加载：优先用公有领域原作（CC0，在线优先 + 仓库内 13 KB 缩略图兜底），其余条目用 clio-style-preview 渲染图或 Wikimedia Commons 关键词首条（外链），均注明作者与许可，见下文「参考图与许可」。
-- 或本地起服务：`python3 -m http.server 8000`，然后访问 `http://localhost:8000/`。
+- 或本地起服务：`python3 -m http.server 8000`，然后访问 `http://localhost:8000/`（想看 gzip 后的真实传输体积：`python3 tools/serve_gzip.py . 8000`）。
 
 ## 怎么用
 
@@ -96,10 +96,13 @@ data/taxonomy.json              分类骨架：大类 / 子类 / 家族 / 说明
 data/styles.json                内容：条目、修饰、题材标签、变体档案
 tools/build.py                  校验、计数同步与页面生成（仅 Python 标准库）
 tools/template.html             页面模板（数据经占位符注入）
+tools/serve_gzip.py             本地预览服务器（按需 gzip，用来复现线上传输体积）
+tests/bench_zero_result.py      检索度量：332 条零结果率与检索耗时（tests/ref/zero_result_queries.json）
+docs/reports/                   过程记录：原始方案 + 四份实施报告（md 与自包含 html）+ 配图联系表
 scripts/fetch_style_images.py   参考图抓取：按 data/image_queries.json 取公有领域原作并压成 400px WebP
 data/image_queries.json         参考图查询规格：关键词 + 必须命中的证据 / 手挑馆藏号 / 留空理由
 data/gallery_map.json           每条条目的参考图声明（原作 / clio 渲染 / Commons 关键词首条）
-img/<id>.webp                   公有领域原作的仓库兜底缩略图（94 张，共 1.3 MB）
+img/<id>.webp                   公有领域原作的仓库兜底缩略图（94 张，共 1.1 MB，平均 12 KB）
 img/manifest.json               逐张来源记录：接口、来源页、馆藏号、作者、年代、材质、许可
 .agents/skills/neat-freak/      文档与记忆同步 skill（会话收尾时使用）
 AGENTS.md                       维护规则与硬边界
@@ -118,7 +121,7 @@ LICENSE                         CC BY 4.0 许可证
 
 详情页的参考图默认开启、可关闭，全部 `loading="lazy"`：详情页是折叠的，打开首页不会请求任何图片，打开某条详情才拉那一张。143/362 条有图，分三类，均由 `data/gallery_map.json` 逐条声明，`python3 tools/build.py --check` 会校验来源域名、许可、来源页与本地文件：
 
-- **公有领域原作**（94 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**在线优先** → **仓库兜底**（`img/<id>.webp`，宽 400 的 WebP，平均 13 KB）→ 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
+- **公有领域原作**（94 条，`kind=original`，页面标「原作」）：Cleveland Museum of Art Open Access 与 Art Institute of Chicago 的公有领域馆藏，脚本 `scripts/fetch_style_images.py`，查询规格 `data/image_queries.json`。**在线优先** → **仓库兜底**（`img/<id>.webp`，宽 400 的 WebP，平均 12 KB）→ 都失败就整块移除。接口、来源页、馆藏号、作者、年代、材质、许可逐张记在 `img/manifest.json`。这是唯一复制进仓库的图片；理由是这些作品已在公有领域、馆方以 CC0 释放数字化影像，而外链会失效，一份要能用几年的离线站点必须有兜底。
 - **clio-style-preview 图库**（45 条，`同风格`/`近似参考`）：固定测试主体的渲染，仅外链。样图未声明许可，页面标注「图片许可未声明」。映射由 `scripts/build_clio_gallery_map.py` 生成。
 - **Wikimedia Commons 关键词首条**（4 条，`关键词首条`）：`scripts/gallery_commons.py` 只取关键词搜索的第一条；逐张目视核对，与技法不符的整条去掉、不换用后面的结果（理由记入 `rejected_commons`）。只接受 CC0、公有领域、CC BY、CC BY-SA。
 
@@ -130,7 +133,7 @@ LICENSE                         CC BY 4.0 许可证
 
 **例外：MegaStyle 来源记录不适用上述商用许可。** 来源标记为 `MegaStyle 筛选改写` 的记录共 **125 项**（条目 110 条、修饰 7 项、变体档案 8 条），源自 MegaStyle 数据集。MegaStyle 官方许可条款（[LICENSE.txt](https://github.com/Tencent/MegaStyle/blob/main/LICENSE.txt)）规定：仅限研究与教育用途，不得用于任何商业或生产用途。因此这 125 项仅可在研究与教育用途下使用；任何商业或生产用途须先去除这些记录。项目当前决定为暂不商用，这 125 项仅用于研究与教育。清单与理由见 `docs/provenance.md` 第 1 节「许可受限范围」。
 
-**怎么用才算合规**：详情页里 125 项受限记录都带红色「许可受限 · 仅研究与教育用途」标记；数据集里每条记录带 `commercial_ok` 布尔字段与 `restricted_ids` 清单，构建时另出一份 `dataset/styles-commercial.json`——只有 242 条风格 + 60 项修饰，已剔除全部受限记录，可整体商用：
+**怎么用才算合规**：详情页里 125 项受限记录都带红色「许可受限 · 仅研究与教育用途」标记；数据集里每条记录带 `commercial_ok` 布尔字段与 `restricted_ids` 清单，构建时另出一份 `dataset/styles-commercial.json`——只有 252 条风格 + 60 项修饰，已剔除全部受限记录，可整体商用：
 
 ```bash
 python3 tools/build.py            # 同时导出 dataset/styles.json（全量）与 dataset/styles-commercial.json（可商用）

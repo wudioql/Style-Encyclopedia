@@ -1,0 +1,1330 @@
+[
+{
+"kind": "en",
+"q": "watercolor"
+},
+{
+"kind": "en",
+"q": "oil painting"
+},
+{
+"kind": "en",
+"q": "cyberpunk"
+},
+{
+"kind": "en",
+"q": "anime"
+},
+{
+"kind": "en",
+"q": "ghibli"
+},
+{
+"kind": "en",
+"q": "pixel art"
+},
+{
+"kind": "en",
+"q": "vaporwave"
+},
+{
+"kind": "en",
+"q": "art nouveau"
+},
+{
+"kind": "en",
+"q": "ukiyo-e"
+},
+{
+"kind": "en",
+"q": "impressionism"
+},
+{
+"kind": "en",
+"q": "surrealism"
+},
+{
+"kind": "en",
+"q": "pop art"
+},
+{
+"kind": "en",
+"q": "art deco"
+},
+{
+"kind": "en",
+"q": "bauhaus"
+},
+{
+"kind": "en",
+"q": "minimalism"
+},
+{
+"kind": "en",
+"q": "baroque"
+},
+{
+"kind": "en",
+"q": "rococo"
+},
+{
+"kind": "en",
+"q": "film noir"
+},
+{
+"kind": "en",
+"q": "long exposure"
+},
+{
+"kind": "en",
+"q": "double exposure"
+},
+{
+"kind": "en",
+"q": "macro photography"
+},
+{
+"kind": "en",
+"q": "tilt-shift"
+},
+{
+"kind": "en",
+"q": "infrared photography"
+},
+{
+"kind": "en",
+"q": "claymation"
+},
+{
+"kind": "en",
+"q": "stop motion"
+},
+{
+"kind": "en",
+"q": "pencil sketch"
+},
+{
+"kind": "en",
+"q": "charcoal drawing"
+},
+{
+"kind": "en",
+"q": "ink wash"
+},
+{
+"kind": "en",
+"q": "gouache"
+},
+{
+"kind": "en",
+"q": "pastel drawing"
+},
+{
+"kind": "en",
+"q": "linocut"
+},
+{
+"kind": "en",
+"q": "screen printing"
+},
+{
+"kind": "en",
+"q": "risograph"
+},
+{
+"kind": "en",
+"q": "cyanotype"
+},
+{
+"kind": "en",
+"q": "tintype"
+},
+{
+"kind": "en",
+"q": "daguerreotype"
+},
+{
+"kind": "en",
+"q": "knitted"
+},
+{
+"kind": "en",
+"q": "paper cut"
+},
+{
+"kind": "en",
+"q": "stained glass"
+},
+{
+"kind": "en",
+"q": "mosaic"
+},
+{
+"kind": "en",
+"q": "3d render"
+},
+{
+"kind": "en",
+"q": "voxel art"
+},
+{
+"kind": "en",
+"q": "isometric"
+},
+{
+"kind": "en",
+"q": "low poly"
+},
+{
+"kind": "en",
+"q": "cel shading"
+},
+{
+"kind": "en",
+"q": "chibi"
+},
+{
+"kind": "en",
+"q": "mecha"
+},
+{
+"kind": "en",
+"q": "storyboard"
+},
+{
+"kind": "en",
+"q": "concept art"
+},
+{
+"kind": "en",
+"q": "matte painting"
+},
+{
+"kind": "en",
+"q": "anime screencap"
+},
+{
+"kind": "en",
+"q": "retro game"
+},
+{
+"kind": "en",
+"q": "8-bit"
+},
+{
+"kind": "en",
+"q": "16-bit"
+},
+{
+"kind": "en",
+"q": "glitch art"
+},
+{
+"kind": "en",
+"q": "pixel sorting"
+},
+{
+"kind": "en",
+"q": "ascii art"
+},
+{
+"kind": "en",
+"q": "blueprint"
+},
+{
+"kind": "en",
+"q": "technical drawing"
+},
+{
+"kind": "en",
+"q": "botanical illustration"
+},
+{
+"kind": "en",
+"q": "children book illustration"
+},
+{
+"kind": "en",
+"q": "comic book"
+},
+{
+"kind": "en",
+"q": "manga panel"
+},
+{
+"kind": "en",
+"q": "webtoon"
+},
+{
+"kind": "en",
+"q": "manhwa"
+},
+{
+"kind": "en",
+"q": "web novel illustration"
+},
+{
+"kind": "en",
+"q": "splash art"
+},
+{
+"kind": "en",
+"q": "gacha card"
+},
+{
+"kind": "en",
+"q": "vtuber"
+},
+{
+"kind": "en",
+"q": "stick figure"
+},
+{
+"kind": "en",
+"q": "doodle"
+},
+{
+"kind": "en",
+"q": "line art"
+},
+{
+"kind": "en",
+"q": "flat design"
+},
+{
+"kind": "en",
+"q": "memphis design"
+},
+{
+"kind": "en",
+"q": "swiss style"
+},
+{
+"kind": "en",
+"q": "psychedelic poster"
+},
+{
+"kind": "en",
+"q": "collage"
+},
+{
+"kind": "en",
+"q": "mixed media"
+},
+{
+"kind": "en",
+"q": "scratchboard"
+},
+{
+"kind": "en",
+"q": "woodcut"
+},
+{
+"kind": "en",
+"q": "mezzotint"
+},
+{
+"kind": "en",
+"q": "etching"
+},
+{
+"kind": "en",
+"q": "lithograph"
+},
+{
+"kind": "en",
+"q": "fresco"
+},
+{
+"kind": "en",
+"q": "tempera"
+},
+{
+"kind": "en",
+"q": "egg tempera"
+},
+{
+"kind": "en",
+"q": "encaustic"
+},
+{
+"kind": "en",
+"q": "grisaille"
+},
+{
+"kind": "en",
+"q": "chiaroscuro"
+},
+{
+"kind": "en",
+"q": "tenebrism"
+},
+{
+"kind": "en",
+"q": "pointillism"
+},
+{
+"kind": "en",
+"q": "fauvism"
+},
+{
+"kind": "en",
+"q": "expressionism"
+},
+{
+"kind": "en",
+"q": "cubism"
+},
+{
+"kind": "en",
+"q": "futurism"
+},
+{
+"kind": "en",
+"q": "dada"
+},
+{
+"kind": "en",
+"q": "constructivism"
+},
+{
+"kind": "en",
+"q": "suprematism"
+},
+{
+"kind": "en",
+"q": "de stijl"
+},
+{
+"kind": "en",
+"q": "abstract expressionism"
+},
+{
+"kind": "en",
+"q": "color field"
+},
+{
+"kind": "en",
+"q": "op art"
+},
+{
+"kind": "en",
+"q": "hard edge"
+},
+{
+"kind": "en",
+"q": "photorealism"
+},
+{
+"kind": "en",
+"q": "hyperrealism"
+},
+{
+"kind": "en",
+"q": "magic realism"
+},
+{
+"kind": "en",
+"q": "steampunk"
+},
+{
+"kind": "en",
+"q": "solarpunk"
+},
+{
+"kind": "en",
+"q": "dieselpunk"
+},
+{
+"kind": "en",
+"q": "biopunk"
+},
+{
+"kind": "en",
+"q": "afrofuturism"
+},
+{
+"kind": "en",
+"q": "cottagecore"
+},
+{
+"kind": "en",
+"q": "dark academia"
+},
+{
+"kind": "en",
+"q": "goblincore"
+},
+{
+"kind": "en",
+"q": "y2k"
+},
+{
+"kind": "en",
+"q": "frutiger aero"
+},
+{
+"kind": "en",
+"q": "weirdcore"
+},
+{
+"kind": "en",
+"q": "liminal space"
+},
+{
+"kind": "en",
+"q": "dreamcore"
+},
+{
+"kind": "en",
+"q": "vhs"
+},
+{
+"kind": "en",
+"q": "betamax"
+},
+{
+"kind": "en",
+"q": "polaroid"
+},
+{
+"kind": "en",
+"q": "lomography"
+},
+{
+"kind": "en",
+"q": "pinhole"
+},
+{
+"kind": "en",
+"q": "tilt shift miniature"
+},
+{
+"kind": "en",
+"q": "thermal imaging"
+},
+{
+"kind": "en",
+"q": "night vision"
+},
+{
+"kind": "en",
+"q": "x-ray"
+},
+{
+"kind": "en",
+"q": "microscopy"
+},
+{
+"kind": "en",
+"q": "satellite imagery"
+},
+{
+"kind": "en",
+"q": "cctv footage"
+},
+{
+"kind": "en",
+"q": "security camera"
+},
+{
+"kind": "en",
+"q": "motion blur"
+},
+{
+"kind": "en",
+"q": "panning shot"
+},
+{
+"kind": "en",
+"q": "bokeh"
+},
+{
+"kind": "en",
+"q": "sun flare"
+},
+{
+"kind": "en",
+"q": "god rays"
+},
+{
+"kind": "en",
+"q": "neon noir"
+},
+{
+"kind": "zh",
+"q": "水彩"
+},
+{
+"kind": "zh",
+"q": "水墨"
+},
+{
+"kind": "zh",
+"q": "工笔"
+},
+{
+"kind": "zh",
+"q": "白描"
+},
+{
+"kind": "zh",
+"q": "油画"
+},
+{
+"kind": "zh",
+"q": "素描"
+},
+{
+"kind": "zh",
+"q": "速写"
+},
+{
+"kind": "zh",
+"q": "版画"
+},
+{
+"kind": "zh",
+"q": "丝网印"
+},
+{
+"kind": "zh",
+"q": "烫金"
+},
+{
+"kind": "zh",
+"q": "剪纸"
+},
+{
+"kind": "zh",
+"q": "刺绣"
+},
+{
+"kind": "zh",
+"q": "陶艺"
+},
+{
+"kind": "zh",
+"q": "青花瓷"
+},
+{
+"kind": "zh",
+"q": "景泰蓝"
+},
+{
+"kind": "zh",
+"q": "唐卡"
+},
+{
+"kind": "zh",
+"q": "浮世绘"
+},
+{
+"kind": "zh",
+"q": "琳派"
+},
+{
+"kind": "zh",
+"q": "壁画"
+},
+{
+"kind": "zh",
+"q": "湿壁画"
+},
+{
+"kind": "zh",
+"q": "马赛克"
+},
+{
+"kind": "zh",
+"q": "彩绘玻璃"
+},
+{
+"kind": "zh",
+"q": "衍纸"
+},
+{
+"kind": "zh",
+"q": "羊毛毡"
+},
+{
+"kind": "zh",
+"q": "皮影"
+},
+{
+"kind": "zh",
+"q": "扎染"
+},
+{
+"kind": "zh",
+"q": "蜡染"
+},
+{
+"kind": "zh",
+"q": "像素风"
+},
+{
+"kind": "zh",
+"q": "体素"
+},
+{
+"kind": "zh",
+"q": "低多边形"
+},
+{
+"kind": "zh",
+"q": "等距"
+},
+{
+"kind": "zh",
+"q": "三渲二"
+},
+{
+"kind": "zh",
+"q": "厚涂"
+},
+{
+"kind": "zh",
+"q": "赛璐璐"
+},
+{
+"kind": "zh",
+"q": "条漫"
+},
+{
+"kind": "zh",
+"q": "韩漫"
+},
+{
+"kind": "zh",
+"q": "格子漫画"
+},
+{
+"kind": "zh",
+"q": "网络小说插画"
+},
+{
+"kind": "zh",
+"q": "游戏立绘"
+},
+{
+"kind": "zh",
+"q": "主视觉"
+},
+{
+"kind": "zh",
+"q": "角色设定"
+},
+{
+"kind": "zh",
+"q": "概念设计"
+},
+{
+"kind": "zh",
+"q": "分镜"
+},
+{
+"kind": "zh",
+"q": "电影感"
+},
+{
+"kind": "zh",
+"q": "胶片感"
+},
+{
+"kind": "zh",
+"q": "拍立得"
+},
+{
+"kind": "zh",
+"q": "长曝光"
+},
+{
+"kind": "zh",
+"q": "双重曝光"
+},
+{
+"kind": "zh",
+"q": "微距"
+},
+{
+"kind": "zh",
+"q": "红外摄影"
+},
+{
+"kind": "zh",
+"q": "蒸汽朋克"
+},
+{
+"kind": "zh",
+"q": "赛博朋克"
+},
+{
+"kind": "zh",
+"q": "太阳朋克"
+},
+{
+"kind": "zh",
+"q": "废土"
+},
+{
+"kind": "zh",
+"q": "末日"
+},
+{
+"kind": "zh",
+"q": "克苏鲁"
+},
+{
+"kind": "zh",
+"q": "哥特"
+},
+{
+"kind": "zh",
+"q": "巴洛克"
+},
+{
+"kind": "zh",
+"q": "洛可可"
+},
+{
+"kind": "zh",
+"q": "新艺术"
+},
+{
+"kind": "zh",
+"q": "装饰艺术"
+},
+{
+"kind": "zh",
+"q": "包豪斯"
+},
+{
+"kind": "zh",
+"q": "极简"
+},
+{
+"kind": "zh",
+"q": "构成主义"
+},
+{
+"kind": "zh",
+"q": "至上主义"
+},
+{
+"kind": "zh",
+"q": "风格派"
+},
+{
+"kind": "zh",
+"q": "印象派"
+},
+{
+"kind": "zh",
+"q": "后印象派"
+},
+{
+"kind": "zh",
+"q": "点彩"
+},
+{
+"kind": "zh",
+"q": "野兽派"
+},
+{
+"kind": "zh",
+"q": "立体派"
+},
+{
+"kind": "zh",
+"q": "未来主义"
+},
+{
+"kind": "zh",
+"q": "达达"
+},
+{
+"kind": "zh",
+"q": "超现实主义"
+},
+{
+"kind": "zh",
+"q": "抽象表现"
+},
+{
+"kind": "zh",
+"q": "色域绘画"
+},
+{
+"kind": "zh",
+"q": "硬边"
+},
+{
+"kind": "zh",
+"q": "欧普艺术"
+},
+{
+"kind": "zh",
+"q": "波普艺术"
+},
+{
+"kind": "zh",
+"q": "超写实"
+},
+{
+"kind": "zh",
+"q": "照相写实"
+},
+{
+"kind": "zh",
+"q": "魔幻现实主义"
+},
+{
+"kind": "zh",
+"q": "像素排序"
+},
+{
+"kind": "zh",
+"q": "故障艺术"
+},
+{
+"kind": "zh",
+"q": "蒸汽波"
+},
+{
+"kind": "zh",
+"q": "Y2K"
+},
+{
+"kind": "zh",
+"q": "千禧风"
+},
+{
+"kind": "zh",
+"q": "酸性设计"
+},
+{
+"kind": "zh",
+"q": "孟菲斯"
+},
+{
+"kind": "zh",
+"q": "瑞士风格"
+},
+{
+"kind": "zh",
+"q": "波普"
+},
+{
+"kind": "zh",
+"q": "涂鸦"
+},
+{
+"kind": "zh",
+"q": "霓虹"
+},
+{
+"kind": "zh",
+"q": "暗黑"
+},
+{
+"kind": "zh",
+"q": "国潮"
+},
+{
+"kind": "zh",
+"q": "复古未来主义"
+},
+{
+"kind": "zh",
+"q": "科幻"
+},
+{
+"kind": "zh",
+"q": "赛博国风"
+},
+{
+"kind": "zh",
+"q": "水墨武侠"
+},
+{
+"kind": "zh",
+"q": "赛博山水"
+},
+{
+"kind": "zh",
+"q": "机械昆虫"
+},
+{
+"kind": "zh",
+"q": "蒸汽机械"
+},
+{
+"kind": "zh",
+"q": "水晶质感"
+},
+{
+"kind": "zh",
+"q": "玻璃拟态"
+},
+{
+"kind": "zh",
+"q": "毛玻璃"
+},
+{
+"kind": "zh",
+"q": "镭射"
+},
+{
+"kind": "zh",
+"q": "全息"
+},
+{
+"kind": "zh",
+"q": "拉丝金属"
+},
+{
+"kind": "multi",
+"q": "水彩 透明"
+},
+{
+"kind": "multi",
+"q": "日系 动画"
+},
+{
+"kind": "multi",
+"q": "赛博 霓虹"
+},
+{
+"kind": "multi",
+"q": "黑白 素描"
+},
+{
+"kind": "multi",
+"q": "油画 厚涂"
+},
+{
+"kind": "multi",
+"q": "像素 复古"
+},
+{
+"kind": "multi",
+"q": "胶片 颗粒"
+},
+{
+"kind": "multi",
+"q": "国风 工笔"
+},
+{
+"kind": "multi",
+"q": "3D 卡通风"
+},
+{
+"kind": "multi",
+"q": "photo 黑白"
+},
+{
+"kind": "multi",
+"q": "ink 水墨"
+},
+{
+"kind": "multi",
+"q": "光 影 对比"
+},
+{
+"kind": "multi",
+"q": "少女 立绘"
+},
+{
+"kind": "multi",
+"q": "机械 装甲"
+},
+{
+"kind": "multi",
+"q": "天光 云"
+},
+{
+"kind": "multi",
+"q": "gold 金属"
+},
+{
+"kind": "multi",
+"q": "paper 纸质"
+},
+{
+"kind": "multi",
+"q": "glass 玻璃质感"
+},
+{
+"kind": "typo",
+"q": "shuicai"
+},
+{
+"kind": "typo",
+"q": "sailulu"
+},
+{
+"kind": "typo",
+"q": "cyberpank"
+},
+{
+"kind": "typo",
+"q": "anmei"
+},
+{
+"kind": "typo",
+"q": "impressionismm"
+},
+{
+"kind": "typo",
+"q": "y2k aesthetic"
+},
+{
+"kind": "typo",
+"q": "vapourwave"
+},
+{
+"kind": "typo",
+"q": "ukiyoe"
+},
+{
+"kind": "clio",
+"q": "Backlit Portraiture"
+},
+{
+"kind": "clio",
+"q": "Tex Avery Style"
+},
+{
+"kind": "clio",
+"q": "Sin City Photography"
+},
+{
+"kind": "clio",
+"q": "Contemporary Fantasy Art"
+},
+{
+"kind": "clio",
+"q": "Shindol Style"
+},
+{
+"kind": "clio",
+"q": "Anime Illustration"
+},
+{
+"kind": "clio",
+"q": "Fortnite Style"
+},
+{
+"kind": "clio",
+"q": "Crayon Shin-chan Style"
+},
+{
+"kind": "clio",
+"q": "Film Noir (2)"
+},
+{
+"kind": "clio",
+"q": "Psychedelia Style"
+},
+{
+"kind": "clio",
+"q": "Yoshitaka Amano Fine Art"
+},
+{
+"kind": "clio",
+"q": "Mixed Media"
+},
+{
+"kind": "clio",
+"q": "Ryan Benjamin Style"
+},
+{
+"kind": "clio",
+"q": "Granblue Fantasy Pin-Up Style"
+},
+{
+"kind": "clio",
+"q": "Modern Pokémon Anime Style"
+},
+{
+"kind": "clio",
+"q": "Studio Photography"
+},
+{
+"kind": "clio",
+"q": "Refined social-media  photography"
+},
+{
+"kind": "clio",
+"q": "Anime Key Visual"
+},
+{
+"kind": "clio",
+"q": "Hyperrealistic Colored-Pen Sketch"
+},
+{
+"kind": "clio",
+"q": "Naruto Style"
+},
+{
+"kind": "clio",
+"q": "Frutiger Aero"
+},
+{
+"kind": "clio",
+"q": "High-Angle Shot Photography"
+},
+{
+"kind": "clio",
+"q": "Death Note Style"
+},
+{
+"kind": "clio",
+"q": "The Mitchells vs. The Machines animation Style"
+},
+{
+"kind": "clio",
+"q": "Simpsons Style"
+},
+{
+"kind": "clio",
+"q": "Moebius-Inspired Illustration"
+},
+{
+"kind": "clio",
+"q": "Gris Grimly-Inspired Hyperrealism"
+},
+{
+"kind": "clio",
+"q": "Scribble Fine Art"
+},
+{
+"kind": "clio",
+"q": "JoJo's Bizarre Adventure Style"
+},
+{
+"kind": "clio",
+"q": "Neon-Based Drawing"
+},
+{
+"kind": "clio",
+"q": "Playmobil"
+},
+{
+"kind": "clio",
+"q": "Soft Beauty-Dish Portrait Rendering"
+},
+{
+"kind": "clio",
+"q": "Solo Leveling Art"
+},
+{
+"kind": "clio",
+"q": "Clean Line Art"
+},
+{
+"kind": "clio",
+"q": "MidJourney Niji-Inspired Digital Illustration"
+},
+{
+"kind": "clio",
+"q": "Vignette Sticker"
+},
+{
+"kind": "clio",
+"q": "Family Guy Style"
+},
+{
+"kind": "clio",
+"q": "Beatrix Potter Style"
+},
+{
+"kind": "clio",
+"q": "Cyberpunk: Edgerunners Style"
+},
+{
+"kind": "clio",
+"q": "Kurzgesagt Style"
+},
+{
+"kind": "clio",
+"q": "Invader Zim Style"
+},
+{
+"kind": "clio",
+"q": "Unreal Engine"
+},
+{
+"kind": "clio",
+"q": "Stick-Figure Child Drawing"
+},
+{
+"kind": "clio",
+"q": "Icon/Emoticon Vignette"
+},
+{
+"kind": "clio",
+"q": "Hyper-Stylized Digital Painting"
+},
+{
+"kind": "clio",
+"q": "Frank Miller Style"
+},
+{
+"kind": "clio",
+"q": "Yu-Gi-Oh! Style"
+},
+{
+"kind": "clio",
+"q": "Overwatch Concept Art"
+},
+{
+"kind": "clio",
+"q": "Bernie Wrightson Gothic"
+},
+{
+"kind": "clio",
+"q": "Franco-Belgian Ultradetailed Comics"
+},
+{
+"kind": "clio",
+"q": "Kodachrome"
+},
+{
+"kind": "clio",
+"q": "Yoshiyuki Sadamoto Style"
+},
+{
+"kind": "clio",
+"q": "Vignette-Framed Central Composition"
+},
+{
+"kind": "clio",
+"q": "MTG (Magic: The Gathering) Style"
+},
+{
+"kind": "clio",
+"q": "One Piece Style"
+},
+{
+"kind": "clio",
+"q": "Bold Painterly Impasto"
+},
+{
+"kind": "clio",
+"q": "Nintendo 64 Style"
+},
+{
+"kind": "clio",
+"q": "Milo Manara Style"
+},
+{
+"kind": "clio",
+"q": "LEGO Minifigure"
+},
+{
+"kind": "clio",
+"q": "Kay Nielsen Style"
+}
+]

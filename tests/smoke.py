@@ -29,6 +29,8 @@ n_mod, n_tag = len(M), len(T)
 n_var = sum(len(e.get("variants", [])) for e in E)
 n_arch = len(A)
 n_mega = sum(1 for x in E + M + A if x.get("origin") == "MegaStyle 筛选改写")
+n_mega_styles = sum(1 for x in E if x.get("origin") == "MegaStyle 筛选改写")
+n_mega_mod = sum(1 for x in M if x.get("origin") == "MegaStyle 筛选改写")
 
 # 1. build validation
 r = subprocess.run([sys.executable, str(ROOT / "tools/build.py"), "--check"], capture_output=True, text=True)
@@ -47,8 +49,12 @@ check("README archive count", f"全文档案 {n_arch} 条" in readme)
 prov = read("docs/provenance.md")
 prov_arch_row = [l for l in prov.splitlines() if l.startswith("| 变体档案 |")]
 check("provenance archive total", bool(prov_arch_row) and prov_arch_row[0].rstrip("|").split("|")[-1].strip() == str(n_arch), prov_arch_row)
-check("AGENTS entry count", f"（当前 {n_entries}）" in read("AGENTS.md"))
+agents = read("AGENTS.md")
+check("AGENTS entry count", f"（当前 {n_entries}）" in agents)
+check("AGENTS modifier count", f"可叠加修饰（光影、材质、复古劣化，当前 {n_mod}）" in agents)
+check("AGENTS content-tag count", f"题材/用途标签（当前 {n_tag}）" in agents)
 check("production entry count", f"{n_entries} 条条目" in read("docs/production.md"))
+check("README commercial subset size", f"只有 {n_entries - n_mega_styles} 条风格 + {len(M) - n_mega_mod} 项修饰" in readme)
 
 # 4. licence protection
 check("README states MegaStyle research-only carve-out", "仅限研究与教育用途" in readme and "125 项" in readme)

@@ -4,9 +4,9 @@
 
 ## 1. 项目简介与核心目标
 
-「画风百科」（Style Encyclopedia）是按分类钻取、快速定位画风并复制英文提示词去往 AI 图片生成工具的检索站。条目素材基底来自 MegaStyle 风格与质感候选，经筛选改写并辅以常识补全与项目补写；来源类别与制作逻辑见 `docs/provenance.md`，每条记录的 `origin` 字段必须如实填写。
+「画风百科」（Style Encyclopedia）是按分类钻取、快速定位画风并复制英文提示词去 AI 生成工具的检索站。素材基底来自 MegaStyle 候选，经筛选改写并辅以常识补全与项目补写（来源类别见 `docs/provenance.md`，`origin` 必须如实填写）。
 
-- 产出：`data/styles.json`（内容）+ `data/taxonomy.json`（分类）→ 构建为根目录单文件 `index.html`（数据内嵌；仅可选外链参考图，来源见 `data/gallery_map.json`）。
+- 产出：`data/styles.json`（内容）+ `data/taxonomy.json`（分类）→ 单文件 `index.html`（数据内嵌；参考图仅外链，来源见 `data/gallery_map.json`）。
 - 使用闭环：按大纲或搜索定位 → 看中文印象确认 → 复制英文风格名（或风格名 + 质感短语）→ 在用户自己的生成工具中使用。本站不生成图片，不替用户拼装题材内容。
 - 核心目标是**可定位、可确认、可复制、选择不过载**，而不是凑满数量或做复杂检索算法。
 - 虚拟创作（2D → 2.5D → 3D）是关注重点，精选深度可以更深；其余大类（摄影、传统、平面装饰）同样完整保留，不得因关注度差异删除或降格。
@@ -20,28 +20,30 @@
 ## 3. 项目结构
 
 ```
-index.html                  构建产物（生成，勿手改；改后会被下次构建覆盖）
-data/taxonomy.json          分类结构事实源：大类/子类/家族的名称、顺序与说明；计数由构建生成
+index.html                  构建产物（生成，勿手改，改完重跑构建）
+data/taxonomy.json          分类结构事实源：大类/子类/家族名称与顺序；计数由构建生成
 data/styles.json            内容事实源：entries / modifiers / content_tags / variant_archive
 tools/build.py              校验 + 分类计数同步 + 页面生成
-tests/smoke.py               冒烟测试：构建校验、产物与数据同步、文档计数、许可范围、内联 JS 语法
-tests/audit_data.py         数据审计（报告）；tests/coverage_probe.py 覆盖率探针（报告）
-tests/browser_ui.py          浏览器界面检查（需先启动 8010 端口服务）；tests/browser_search.py 搜索与详情检查；tests/browser_p2.py 参考图、收藏、深链、断网降级；tests/browser_search_cases.py 搜索基准（tests/search_cases.json，门槛 90%）；tests/lighthouse_gate.py Lighthouse 门槛（需 CHROME_PATH）
 tools/template.html         页面模板与样式（仅版式与交互，不硬编码条目数据）
-docs/ROADMAP.md              路线图、状态、决策日志与验证命令（长期计划的唯一位置）
+tools/serve_gzip.py         本地预览服务器（按需 gzip，用来复现线上传输体积）
+tests/smoke.py              冒烟测试：构建校验、产物同步、文档计数、许可范围、内联 JS 语法
+tests/audit_data.py         数据审计（报告）；tests/coverage_probe.py 覆盖率探针（报告）；tests/independent_coverage.py 广度检查
+tests/browser_{ui,search,p2}.py  浏览器检查：界面、搜索与详情、参考图/收藏/深链/断网降级（需先起本地服务）
+tests/browser_search_cases.py    搜索基准（tests/search_cases.json，门槛 90%）
+tests/bench_zero_result.py       332 条零结果率与检索耗时（tests/ref/zero_result_queries.json）
+tests/lighthouse_gate.py    Lighthouse 门槛（需 CHROME_PATH）
+docs/ROADMAP.md             路线图、状态、决策日志与验证命令（长期计划的唯一位置）
 docs/provenance.md          数据来源说明：构成、方法、边界与引用
-docs/production.md          条目生产全流程：下载/切桶/路由/筛选/物化与合并补充细则
-research/                   一次性生产链脚本存档（download/extract/analyze/screen/materialize）
-scripts/                    仍在用的图源脚本（fetch_style_images / build_clio_gallery_map / gallery_commons）
+docs/production.md          条目生产全流程：下载/切桶/路由/筛选/物化/合并补充
+docs/reports/               过程记录：原始方案 + 四份实施报告（md 与自包含 html）+ 配图联系表
+research/                   一次性生产链脚本存档（下载/切桶/筛选/物化，不参与日常构建）
+scripts/                    仍在用的图源脚本（fetch_style_images 等，仅标准库）
 data/bucket_map.json        桶名显式路由映射（生产用配置，入仓库）
-.agents/skills/neat-freak/  会话收尾时的文档/记忆同步 skill（流程见其 SKILL.md）
-README.md                   面向人的使用与分类说明
-AGENTS.md                   本文件：面向代理的维护规则
-LICENSE                     CC BY 4.0 许可证
-.gitignore                  忽略规则（work_data/、__pycache__/ 等）
+.agents/skills/neat-freak/  会话收尾的文档/记忆同步 skill
+README.md / AGENTS.md       面向人的说明 / 面向代理的维护规则；LICENSE + .gitignore
 ```
 
-数据流：改 `data/styles.json` 与 `data/taxonomy.json` → 运行 `tools/build.py` → 校验通过后同步生成 `index.html` 并回写分类计数。
+数据流：改 `data/*.json` → `tools/build.py` → 校验通过后生成 `index.html` 并回写分类计数。
 
 ## 4. 常用命令（在仓库根目录执行）
 
@@ -54,6 +56,10 @@ python3 tools/build.py --check
 
 # 本地预览
 python3 -m http.server 8000
+python3 tools/serve_gzip.py . 8000      # 同上，但按需 gzip（复现线上传输体积）
+
+# 检索度量（需先起本地服务；SE_URL 指向页面）
+SE_URL=http://127.0.0.1:8000/index.html python3 tests/bench_zero_result.py
 
 # 条目生产链（可选研究层，工作在 work_data/，见 docs/production.md）
 python3 research/download_sources.py
@@ -72,17 +78,17 @@ python3 research/materialize_specs.py
 | 池 | 含义 | 页面呈现 |
 |---|---|---|
 | `entries` | 风格条目（当前 362） | 大纲树钻取的主体，复制风格名 / 完整提示 |
-| `modifiers` | 可叠加修饰（光影、材质、复古劣化，当前 65） | 横向层，与任一条目组合成提示词 |
-| `content_tags` | 题材/用途标签（当前 67） | 横向层，拼在风格之后表题材 |
+| `modifiers` | 可叠加修饰（光影、材质、复古劣化，当前 67） | 横向层，与任一条目组合成提示词 |
+| `content_tags` | 题材/用途标签（当前 73） | 横向层，拼在风格之后表题材 |
 | `variant_archive` | 已折叠变体与被合并条目的全文档案（当前 77，`disposition` 取值 `variant` / `merged` / `tag_alias`） | 不渲染进页面；条目上只保留变体名称索引供搜索 |
 
 条目字段：`id`（kebab-case，发布后永不变更）、`name_zh`、`name_en`、`impression_zh`、`texture_phrase_en`、`origin`（`MegaStyle 筛选改写` / `常识补全` / `项目补写`，定义见 `docs/provenance.md`）、`aliases`、`branch` / `branch_label` / `family` / `sub_id` / `sub_label`、`tags`、`variants`（元素为 `{id, name_zh, name_en}`）。
 
 修饰与标签字段相同，另有 `group`（修饰分组）或 `from_family`（旧家族来源，须为现行家族名或留空；题材标签的 `group` 为 6 个题材域之一，用于侧栏分组）。
 
-条目可选 `visual_zh`（构图/色彩/光线/质感，各为短中文短语，现已对全部 362 条写入，构建校验为必填）。
+条目可选 `visual_zh`（构图/色彩/光线/质感，四项短中文短语，362 条全有，构建校验必填）。
 
-`variant_archive.disposition`：`variant` 与 `merged` 的 `host_id` 必须是现存条目；`tag_alias` 的 `host_id` 指向 `content_tags` 中的题材标签（表示原为标签、现已转为别名）。构建脚本会校验这三种取值与对应宿主。
+`variant_archive.disposition`：`variant`/`merged` 的 `host_id` 必须是现存条目；`tag_alias` 的 `host_id` 指向题材标签（原为标签、现转为别名）。构建校验取值与宿主。
 
 题材标签 `name_en` 的规则：用途或题材名词短语（可带轻微质感限定词），不得写成完整画风定义（如不写 `... style rendering`）。
 
@@ -90,10 +96,10 @@ python3 research/materialize_specs.py
 
 每次交付前必须运行并通过：
 
-1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、条目家族存在于分类文件、每家族 ≥4 条、子类计数与大类总数对平。
+1. `python3 tools/build.py --check` —— 字段完整、三池与档案 id 全局唯一、家族存在于分类文件、每家族 ≥4 条、子类计数与大类总数对平。
 2. `python3 tools/build.py` —— 重新生成 `index.html` 并同步 `data/taxonomy.json` 计数；检查输出条数与预期一致。
 3. `python3 tests/smoke.py` —— 冒烟测试（文档计数与数据一致、MegaStyle 来源 125 项与许可范围声明在位、产物与数据同步）。
-4. （可选）产物 JS 语法检查：把 `index.html` 中 `<script>` 内容落盘为临时 `.js` 后 `node --check`；不要用进程替换。
+4. （可选）产物 JS 语法检查：把 `index.html` 里的 `<script>` 落盘为临时 `.js` 再 `node --check`；不要用进程替换。
 
 内容验收标准（不需要生图实测，按内容与逻辑判断）：
 
@@ -109,14 +115,14 @@ python3 research/materialize_specs.py
 - **四级结构**：大类 → 子类 → 家族 → 条目。虚拟主轴为 A1 二维、A2 二点五维、A3 三维、A4 数字原生（像素/故障/复古）；其余大类按媒介出身分工（摄影=相机、传统=物理媒材、D 平面装饰=图形传达与版式约束）。
 - **家族成立规则**：不足 4 条彼此可区分的配方不成家族。处理顺序：补足真正的独立配方 → 并入相邻家族做条目（打标签区分）→ 折叠为变体（进宿主条目 `variants`，全文进 `variant_archive`）。
 - **合并与删除**：条目合并/删除必须有用户明确确认。合并保留原 `id` 与名称索引（搜索仍可命中）；删除须把全文移入 `variant_archive` 并注明 `disposition`，不得静默丢弃文本。禁止仅因“感觉重复”直接删条目。
-- **分类归属（当前决定，用户确认 2026-12-25）**：数字原生（像素/故障/复古）归入 A 支的 A4 子类；D 为独立的平面装饰与图形大类，页面不再提供并入开关。再次调整归属属于结构变更，须用户确认，并同步：条目的 `branch` / `branch_label` / `sub_id` / `sub_label`、`taxonomy.json` 的大类与子类结构、README 分类表，校验通过后才算完成。
+- **分类归属（用户确认 2026-12-25）**：数字原生（像素/故障/复古）归 A 支 A4 子类；D 为独立的平面装饰与图形大类，页面不提供并入开关。再调整归属属于结构变更，须用户确认，并同步条目的 `branch`/`branch_label`/`sub_id`/`sub_label`、`taxonomy.json` 结构、README 分类表。
 - **横向层不占家族**：修饰与题材标签不设家族、不可晋升大类；确属完整画风的修饰/标签须经确认后升格为条目并移池。
 - **写作标准**：
   - `name_en` 是可直接粘贴的英文风格短语，只写技法、质感、光影关系；不含具体对象、场景主体、品牌、作品与人名，不含具体色名（“高饱和/低对比”这类关系词可以）；
   - `texture_phrase_en` 补充材料、笔触、表面质感；
-  - `impression_zh` 一句中文观感，可以写颜色与光感，但不会进入复制文本；
-  - 品牌或作品名只允许出现在 `aliases` 作为检索入口，不进入 `name_en`；
-  - 新增条目在 `tags` 标注 `补写`，便于复核来源性质；`origin` 必须与实际来源一致，源自候选池筛选才可填 `MegaStyle 筛选改写`，不得把常识补全冒充为数据集筛选结果（定义见 `docs/provenance.md` §1，维护规则见 §8）。
+  - `impression_zh` 一句中文观感（可写颜色光感，不进复制文本）；
+  - 品牌/作品名只进 `aliases` 作检索入口，不进 `name_en`；
+  - 新增条目在 `tags` 标 `补写`；`origin` 必须与实际来源一致——源自候选池筛选才填 `MegaStyle 筛选改写`，不得把常识补全冒充为数据集结果（定义见 `docs/provenance.md` §1）。
 - **搜索友好**：新增或改名条目时同步维护 `aliases`（中英文常用同义说法）；变体折叠后宿主条目的 `variants` 必须包含变体中文名，确保原关键词仍能搜到。
 
 ## 8. 代码与模板规范
@@ -124,7 +130,7 @@ python3 research/materialize_specs.py
 - 构建脚本仅用 Python 标准库，路径一律相对仓库根（`Path(__file__).resolve().parent.parent`）。
 - 页面模板只负责版式与交互，禁止把条目数据硬编码进模板；数据经 `__DATA_JSON__` 占位符注入，且必须转义 `</` 防止脚本注入（构建脚本已处理，改模板时不要破坏该占位符）。
 - `index.html` 不引 CDN、外部字体或外部脚本。参考图只允许 `data/gallery_map.json` 声明的三类来源，新增图源须用户确认：
-  - `kind=original`：公有领域原作，**只允许** Cleveland Open Access 与 Art Institute of Chicago 两个接口，许可仅限 CC0/公有领域。必须同时给远程 URL 与仓库内缩略图（`img/<id>.webp`，宽度 400、WebP、≤60 KB），并记录来源页、馆藏号、作者、年代、材质、许可；`tools/build.py --check` 强制校验，缺项即失败。这是唯一允许入库的图片。
+  - `kind=original`：公有领域原作，**只允许** Cleveland Open Access 与 Art Institute of Chicago，许可仅 CC0/公有领域。必须同时给远程 URL 与仓库缩略图（`img/<id>.webp`，宽 400、WebP、≤60 KB）+ 来源页/馆藏号/作者/年代/材质/许可，`--check` 缺项即失败。这是唯一允许入库的图片。
   - `kind=render`：clio-style-preview 图库渲染图，仅外链，标注「图片许可未声明」。
   - `kind=keyword`：Wikimedia Commons 关键词首条，仅外链，许可须为 CC0/公有领域/CC BY/CC BY-SA，逐张核对。
 - 图片必须 `loading="lazy"` + 显式宽高 + `decoding="async"`，并且能在页面关闭、断网时隐藏或回落本地副本；打开首页不得请求任何图片。
@@ -146,38 +152,23 @@ python3 research/materialize_specs.py
 
 ## 10. AI 代理行为守则
 
-- 先读本文件、`README.md`、`data/taxonomy.json` 再动手；不确定的产品决定（分类归属、合并、删除）先向用户确认，给出证据与影响面，不要自行拍板结构变更。
-- 交付时说明：校验结果、条目数变化、结构变更点；未完成的复核项要明说，不得以“已完成”代替验证。
-- 用户的最新纠正立即生效并同步到数据与文档，不回退旧做法。
-- 会话收尾使用 neat-freak skill 同步文档与记忆（见 `.agents/skills/neat-freak/SKILL.md`）；长期决定沉淀进本文件或 README 的对应章节，不把过程流水写进规则手册。
-- 扩充/替换条目必须走 `docs/production.md` 的流程：桶路由只认 `data/bucket_map.json` 的显式映射（不按关键词猜家族），规格先过准入三问再填写，物化脚本失败闭合（校验不过不写任何文件）。禁止直接手改 `data/styles.json` 追加未经规格校验的条目来绕过流程。
+- 先读本文件、`README.md`、`data/taxonomy.json` 再动手；分类归属、合并、删除这类产品决定先向用户确认（给证据与影响面），不自行拍板结构变更。
+- 交付时说明校验结果、条目数变化与结构变更点；未完成的复核项要明说，不得用“已完成”代替验证。
+- 用户的最新纠正立即生效并同步到数据与文档；长期决定沉淀进本文件或 README，过程流水写 `docs/reports/` 或 `docs/ROADMAP.md`，不进规则手册。
+- 会话收尾用 neat-freak skill 同步文档与记忆（`.agents/skills/neat-freak/SKILL.md`）。
+- 扩充/替换条目必须走 `docs/production.md`：桶路由只认 `data/bucket_map.json` 的显式映射（不按关键词猜家族），规格先过准入三问，物化脚本失败闭合（校验不过不写任何文件）。禁止直接手改 `data/styles.json` 绕过流程。
 - 中文行文中「大类」不要缩写。
 
 ## 11. 常见陷阱
 
-- 直接改 `index.html` → 下次构建被覆盖，所有改动丢失。
-- 手改 `taxonomy.json` 计数 → 构建时被重算覆盖；要改结构改名称/归属/顺序，不要改数字。
-- 新增条目只加进数据、不在分类文件中登记家族 → 校验报错；先登记家族（且需 ≥4 条）再加条目。
-- 把修饰或标签误升为条目（或反之）→ 分层混乱；升降池须按 §7 确认流程处理并更新所在池。
-- 变体折叠后忘记同步 `variant_archive` → 全文丢失；折叠必须同时保留档案与宿主索引。
-- 构建脚本校验失败时不要绕过校验改数据，应先看错误信息修正结构或字段。
+- 直接改 `index.html` → 下次构建被覆盖；手改 `taxonomy.json` 计数 → 构建重算覆盖（要改就改名称/归属/顺序）。
+- 新增条目只写进数据、没在分类文件登记家族 → 校验报错；先登记家族（≥4 条）再加条目。
+- 修饰/标签误升为条目（或反之）→ 分层混乱；升降池按 §7 流程确认并同步所在池。
+- 变体折叠忘记同步 `variant_archive` → 全文丢失；折叠必须同时留档案与宿主索引。
+- 校验失败时不要绕过校验改数据，先看错误信息修结构或字段。
 
 ## 12. 文档指针
 
-| 文档 | 内容 |
-|---|---|
-| `README.md` | 使用方法、分类总览、数据格式、发布方式 |
-| `docs/ROADMAP.md` | 路线图、已完成与未完成项、决策日志、验证命令（后续工作从这里开始） |
-| `docs/provenance.md` | 数据来源构成、筛选改写方法、分类形成逻辑与局限 |
-| `docs/production.md` | 条目生产全流程（下载/切桶/路由/筛选/合并补充）与脚本契约 |
-| `data/bucket_map.json` | 桶名到家族的显式路由映射与抛弃留痕 |
-| `scripts/` | 仍在用的图源脚本（仅标准库；日常构建不依赖） |
-| `research/` | 一次性生产链脚本存档，见 `research/README.md` |
-| `LICENSE` | CC BY 4.0（原创内容）。`origin = MegaStyle 筛选改写` 的 125 项仅限研究与教育用途，见 README「许可」与 `docs/provenance.md` |
-| `data/taxonomy.json` | 分类结构事实源（大类/子类/家族/说明，计数生成） |
-| `data/styles.json` | 内容事实源（条目/修饰/标签/变体档案） |
-| `tools/build.py` | 校验与生成脚本 |
-| `tools/template.html` | 页面版式与交互模板 |
-| `.agents/skills/neat-freak/` | 文档与记忆同步 skill |
+每份文档的职责见 §3 结构表。要加/改条目先读 `docs/production.md`，要动分类与边界先读 §7，要查「这项工作排到哪一步、当时凭什么」看 `docs/ROADMAP.md`（后续工作从这里开始），要追决定的过程与证据看 `docs/reports/README.md`。`LICENSE` 为 CC BY 4.0（原创内容）；`origin = MegaStyle 筛选改写` 的 125 项仅限研究与教育用途，见 README「许可」与 `docs/provenance.md`。
 
 <!-- neat-freak: initialized at 2026-12-25 -->
